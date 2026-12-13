@@ -1,0 +1,26 @@
+Model,Fold,Max_Depth,Min_Samples_Leaf,Min_Samples_Split,Max_Features,Trees,Model_Source
+S0_Socioeconomic,0,3.0,3,6,1.0,500,Existing tuned model
+S0_Socioeconomic,1,3.0,3,6,1.0,500,Existing tuned model
+S0_Socioeconomic,2,3.0,3,6,1.0,500,Existing tuned model
+S0_Socioeconomic,3,3.0,10,20,1.0,500,Existing tuned model
+S0_Socioeconomic,4,3.0,15,30,1.0,500,Existing tuned model
+S2_Combined,0,5.0,3,6,0.5,500,Existing tuned model
+S2_Combined,1,8.0,3,6,0.5,500,Existing tuned model
+S2_Combined,2,,3,6,1.0,500,Existing tuned model
+S2_Combined,3,5.0,15,30,1.0,500,Existing tuned model
+S2_Combined,4,5.0,3,6,0.5,500,Existing tuned model
+SA_PM_Without_RSEI,0,5.0,3,6,0.5,500,S2 inherited parameters
+SA_PM_Without_RSEI,1,8.0,3,6,0.5,500,S2 inherited parameters
+SA_PM_Without_RSEI,2,,3,6,1.0,500,S2 inherited parameters
+SA_PM_Without_RSEI,3,5.0,15,30,1.0,500,S2 inherited parameters
+SA_PM_Without_RSEI,4,5.0,3,6,0.5,500,S2 inherited parameters
+SB_RSEI_Without_PM,0,5.0,3,6,0.5,500,S2 inherited parameters
+SB_RSEI_Without_PM,1,8.0,3,6,0.5,500,S2 inherited parameters
+SB_RSEI_Without_PM,2,,3,6,1.0,500,S2 inherited parameters
+SB_RSEI_Without_PM,3,5.0,15,30,1.0,500,S2 inherited parameters
+SB_RSEI_Without_PM,4,5.0,3,6,0.5,500,S2 inherited parameters
+SC_Neither_Pollutant,0,5.0,3,6,0.5,500,S2 inherited parameters
+SC_Neither_Pollutant,1,8.0,3,6,0.5,500,S2 inherited parameters
+SC_Neither_Pollutant,2,,3,6,1.0,500,S2 inherited parameters
+SC_Neither_Pollutant,3,5.0,15,30,1.0,500,S2 inherited parameters
+SC_Neither_Pollutant,4,5.0,3,6,0.5,500,S2 inherited parameters

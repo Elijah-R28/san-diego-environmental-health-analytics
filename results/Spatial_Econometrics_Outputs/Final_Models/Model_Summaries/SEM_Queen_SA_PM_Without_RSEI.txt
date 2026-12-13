@@ -1,0 +1,31 @@
+REGRESSION RESULTS
+------------------
+
+SUMMARY OF OUTPUT: ML SPATIAL ERROR (METHOD = ord)
+------------------------------------------------------------------------------------
+Data set            :     unknown
+Weights matrix      :       Queen
+Dependent Variable  :      asthma                Number of Observations:         318
+Mean dependent var  :     32.4621                Number of Variables   :          10
+S.D. dependent var  :     16.6022                Degrees of Freedom    :         308
+Pseudo R-squared    :      0.0001
+Log likelihood      :   -880.0949
+Sigma-square ML     :     10.6107                Akaike info criterion :    1780.190
+S.E of regression   :      3.2574                Schwarz criterion     :    1817.810
+
+------------------------------------------------------------------------------------
+            Variable     Coefficient       Std.Error     z-Statistic     Probability
+------------------------------------------------------------------------------------
+            CONSTANT        30.50142         7.41263         4.11479         0.00004
+               ozone         2.51815         1.48659         1.69390         0.09028
+                  pm         0.27292         0.93865         0.29076         0.77124
+              diesel        -0.00929         0.31405        -0.02958         0.97641
+             traffic        -0.14434         0.23627        -0.61092         0.54125
+                 edu         0.53153         0.42485         1.25109         0.21090
+                ling         0.34951         0.28769         1.21487         0.22442
+                 pov         0.63130         0.33952         1.85940         0.06297
+               unemp        -0.23196         0.19119        -1.21325         0.22504
+            housingB        -0.10773         0.25766        -0.41809         0.67588
+              lambda         0.97529         0.00880       110.82948         0.00000
+------------------------------------------------------------------------------------
+================================ END OF REPORT =====================================

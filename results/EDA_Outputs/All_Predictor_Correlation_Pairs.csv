@@ -1,0 +1,821 @@
+Variable_1,Variable_2,Category_1,Category_2,Observations,Pearson_r,Spearman_r,Max_Absolute_Correlation,Same_Category
+lack_transportation,food_insecurity,Behavioral Health and Access,Behavioral Health and Access,319,0.9814376732178894,0.9890453483691188,0.9890453483691188,True
+food_insecurity,housing_insecurity,Behavioral Health and Access,Behavioral Health and Access,319,0.987054947410467,0.9842457854895809,0.987054947410467,True
+lack_transportation,housing_insecurity,Behavioral Health and Access,Behavioral Health and Access,319,0.9650289829495754,0.986290719175575,0.986290719175575,True
+lack_health_insurance,housing_insecurity,Behavioral Health and Access,Behavioral Health and Access,319,0.9645816483358843,0.9839223696397276,0.9839223696397276,True
+lack_health_insurance,food_insecurity,Behavioral Health and Access,Behavioral Health and Access,319,0.9469511598444526,0.9716030973972604,0.9716030973972604,True
+lack_health_insurance,lack_transportation,Behavioral Health and Access,Behavioral Health and Access,319,0.8936299407861973,0.967754163837015,0.967754163837015,True
+smoking_prevalence,housing_insecurity,Behavioral Health and Access,Behavioral Health and Access,319,0.9109133200525383,0.9317750355730011,0.9317750355730011,True
+smoking_prevalence,food_insecurity,Behavioral Health and Access,Behavioral Health and Access,319,0.9177593160882539,0.9273216606081359,0.9273216606081359,True
+hisp,lack_health_insurance,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.9218418429577098,0.8725554121704951,0.9218418429577098,False
+smoking_prevalence,lack_health_insurance,Behavioral Health and Access,Behavioral Health and Access,319,0.8234163014395753,0.9167489673184301,0.9167489673184301,True
+edu,lack_health_insurance,Socioeconomic,Behavioral Health and Access,319,0.9153510734169079,0.8097330335177039,0.9153510734169079,False
+smoking_prevalence,lack_transportation,Behavioral Health and Access,Behavioral Health and Access,319,0.9078821377221851,0.9130539761969579,0.9130539761969579,True
+pov,lack_transportation,Socioeconomic,Behavioral Health and Access,319,0.8993074245525147,0.8665886814277648,0.8993074245525147,False
+pm,RSEIhaz,Environmental - Primary,Environmental - Primary,319,0.8929204915185848,0.7557790421614955,0.8929204915185848,True
+housing_insecurity,obesity_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.8836687538073047,0.8163326744350494,0.8836687538073047,False
+smoking_prevalence,obesity_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.8676171337985661,0.8455814847760402,0.8676171337985661,False
+pov,food_insecurity,Socioeconomic,Behavioral Health and Access,319,0.8632745040440574,0.844159235628577,0.8632745040440574,False
+edu,housing_insecurity,Socioeconomic,Behavioral Health and Access,319,0.8586077344504794,0.7754365986026304,0.8586077344504794,False
+lack_health_insurance,obesity_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.8555348123819443,0.8144375393585264,0.8555348123819443,False
+edu,food_insecurity,Socioeconomic,Behavioral Health and Access,319,0.8545558681516271,0.7876794644905051,0.8545558681516271,False
+hisp,housing_insecurity,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.8518510677848292,0.849366711227085,0.8518510677848292,False
+pov,smoking_prevalence,Socioeconomic,Behavioral Health and Access,319,0.842013061402454,0.8172691760513375,0.842013061402454,False
+lack_health_insurance,cvd,Behavioral Health and Access,Supplemental Health,319,0.8405737997644637,0.7660898446354604,0.8405737997644637,False
+pov,housing_insecurity,Socioeconomic,Behavioral Health and Access,319,0.8378136145696391,0.8363590983854596,0.8378136145696391,False
+pop_10_64,pop_ov64,Age Demographics,Age Demographics,319,-0.8374952156135245,-0.7746684977690503,0.8374952156135245,True
+edu,hisp,Socioeconomic,Racial/Ethnic Demographics,319,0.8339148125772494,0.7580205816284902,0.8339148125772494,False
+food_insecurity,obesity_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.8319801639274996,0.7404700832563991,0.8319801639274996,False
+lack_transportation,obesity_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.8110464447399444,0.7566011006053158,0.8110464447399444,False
+copd_prevalence,diabetes,Existing Health Outcomes,Existing Health Outcomes,319,0.8101541378026864,0.810646599711291,0.810646599711291,True
+pop_ov64,routine_checkup,Age Demographics,Behavioral Health and Access,319,0.8083657042705528,0.7823220754907778,0.8083657042705528,False
+pov,lack_health_insurance,Socioeconomic,Behavioral Health and Access,319,0.7391230399924703,0.8054609532612783,0.8054609532612783,False
+housing_insecurity,cvd,Behavioral Health and Access,Supplemental Health,319,0.8047874952078271,0.7323463713968448,0.8047874952078271,False
+hisp,obesity_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,0.8006404253046517,0.8044317845423259,0.8044317845423259,False
+hisp,food_insecurity,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.8009665223225387,0.8035642055023972,0.8035642055023972,False
+hisp,cvd,Racial/Ethnic Demographics,Supplemental Health,319,0.8021189304468808,0.689482892930914,0.8021189304468808,False
+hisp,lack_transportation,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.7340228001907153,0.8012287232324389,0.8012287232324389,False
+white,cvd,Racial/Ethnic Demographics,Supplemental Health,319,-0.7975420327076378,-0.7115380213040391,0.7975420327076378,False
+food_insecurity,cvd,Behavioral Health and Access,Supplemental Health,319,0.791022675495226,0.7436313887738721,0.791022675495226,False
+edu,smoking_prevalence,Socioeconomic,Behavioral Health and Access,319,0.7598502695756858,0.784113872116055,0.784113872116055,False
+white,food_insecurity,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.7582843016044674,-0.7838563574972449,0.7838563574972449,False
+ozone,RSEIhaz,Environmental - Primary,Environmental - Primary,319,-0.348175465077732,-0.7783340480274442,0.7783340480274442,True
+edu,cvd,Socioeconomic,Supplemental Health,319,0.7760446888551957,0.7452776020708268,0.7760446888551957,False
+hisp,smoking_prevalence,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.6623047958524616,0.7746661625801532,0.7746661625801532,False
+edu,lack_transportation,Socioeconomic,Behavioral Health and Access,319,0.7660195865919328,0.7376330350009123,0.7660195865919328,False
+white,lack_health_insurance,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.7628634393004543,-0.7347874904365294,0.7628634393004543,False
+pop_10_64,routine_checkup,Age Demographics,Behavioral Health and Access,319,-0.7538481052889193,-0.707818211522295,0.7538481052889193,False
+edu,white,Socioeconomic,Racial/Ethnic Demographics,319,-0.7528604955012218,-0.7394488001151667,0.7528604955012218,False
+white,housing_insecurity,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.7527441871418714,-0.7399862243383555,0.7527441871418714,False
+hisp,white,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,-0.7410265487603285,-0.6710609625260647,0.7410265487603285,True
+edu,ling,Socioeconomic,Socioeconomic,319,0.7383572184515458,0.6086814636264293,0.7383572184515458,True
+RSEIhaz,obesity_prevalence,Environmental - Primary,Existing Health Outcomes,319,0.5009613529785106,0.73483451371109,0.73483451371109,False
+edu,diabetes,Socioeconomic,Existing Health Outcomes,319,0.7347392967339383,0.6588259737404997,0.7347392967339383,False
+edu,obesity_prevalence,Socioeconomic,Existing Health Outcomes,319,0.7328048826894993,0.6497592721780875,0.7328048826894993,False
+pov,obesity_prevalence,Socioeconomic,Existing Health Outcomes,319,0.7299296595029511,0.6961893727660385,0.7299296595029511,False
+pov,housingB,Socioeconomic,Socioeconomic,318,0.7255517317300437,0.687862317303286,0.7255517317300437,True
+smoking_prevalence,copd_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.7236627605916068,0.6150978146172442,0.7236627605916068,False
+white,lack_transportation,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.6763603794909419,-0.7217825937452097,0.7217825937452097,False
+lack_transportation,cvd,Behavioral Health and Access,Supplemental Health,319,0.7200142762135685,0.6900620422345339,0.7200142762135685,False
+cleanups,gwthreats,Environmental - Supplemental,Environmental - Supplemental,319,0.7110198452013785,0.4748755861561207,0.7110198452013785,True
+routine_checkup,lack_transportation,Behavioral Health and Access,Behavioral Health and Access,319,-0.5897985450625128,-0.7068203110932363,0.7068203110932363,True
+smoking_prevalence,cvd,Behavioral Health and Access,Supplemental Health,319,0.6620034639211584,0.7027542095771687,0.7027542095771687,False
+pm,hisp,Environmental - Primary,Racial/Ethnic Demographics,319,0.7019194679685894,0.6990972166102138,0.7019194679685894,False
+housingB,lack_transportation,Socioeconomic,Behavioral Health and Access,318,0.7016859728685342,0.6486017741455825,0.7016859728685342,False
+pm,obesity_prevalence,Environmental - Primary,Existing Health Outcomes,319,0.5445771102918959,0.6988805360417639,0.6988805360417639,False
+RSEIhaz,hisp,Environmental - Primary,Racial/Ethnic Demographics,319,0.6978042318879276,0.6986585610424713,0.6986585610424713,False
+RSEIhaz,lack_health_insurance,Environmental - Primary,Behavioral Health and Access,319,0.6015285627425228,0.695587615411243,0.695587615411243,False
+diabetes,cvd,Existing Health Outcomes,Supplemental Health,319,0.6938936584646935,0.6456640724505919,0.6938936584646935,False
+adult_asthma_prevalence,obesity_prevalence,Existing Health Outcomes,Existing Health Outcomes,319,0.6598676255297877,0.6930195009500262,0.6930195009500262,True
+ling,white,Socioeconomic,Racial/Ethnic Demographics,319,-0.6629947548638541,-0.69100028500026,0.69100028500026,False
+routine_checkup,housing_insecurity,Behavioral Health and Access,Behavioral Health and Access,319,-0.5544487149631724,-0.6905573309273213,0.6905573309273213,True
+pm,lack_health_insurance,Environmental - Primary,Behavioral Health and Access,319,0.6183601242714424,0.6882265770451169,0.6882265770451169,False
+lead,obesity_prevalence,Environmental - Supplemental,Existing Health Outcomes,314,0.6744642151275588,0.6826490643533157,0.6826490643533157,False
+obesity_prevalence,cvd,Existing Health Outcomes,Supplemental Health,319,0.6788195059307566,0.6038605102638573,0.6788195059307566,False
+lack_health_insurance,diabetes,Behavioral Health and Access,Existing Health Outcomes,319,0.6748397199470816,0.4919478654865377,0.6748397199470816,False
+ozone,asian,Environmental - Primary,Racial/Ethnic Demographics,319,0.5749507382124718,0.6678225011593257,0.6678225011593257,False
+ling,lack_health_insurance,Socioeconomic,Behavioral Health and Access,319,0.6671950029516063,0.4781243387570578,0.6671950029516063,False
+pm,housing_insecurity,Environmental - Primary,Behavioral Health and Access,319,0.5368152755356478,0.6632881941641952,0.6632881941641952,False
+black,housing_insecurity,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.5041157852095033,0.6583392280634635,0.6583392280634635,False
+RSEIhaz,housing_insecurity,Environmental - Primary,Behavioral Health and Access,319,0.4991866973040827,0.6576912696088063,0.6576912696088063,False
+lead,housing_insecurity,Environmental - Supplemental,Behavioral Health and Access,314,0.6566312505115233,0.6188845850613544,0.6566312505115233,False
+cleanups,haz,Environmental - Supplemental,Environmental - Supplemental,319,0.6489573366087261,0.45954478015755995,0.6489573366087261,True
+black,lack_transportation,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.5045943953975263,0.6469484040039363,0.6469484040039363,False
+pov,hisp,Socioeconomic,Racial/Ethnic Demographics,319,0.5708688872118535,0.6449859058791642,0.6449859058791642,False
+black,lack_health_insurance,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.3954301155971716,0.6445339482593662,0.6445339482593662,False
+lead,lack_health_insurance,Environmental - Supplemental,Behavioral Health and Access,314,0.6389535450392174,0.6437484898466276,0.6437484898466276,False
+lack_health_insurance,routine_checkup,Behavioral Health and Access,Behavioral Health and Access,319,-0.46005061892680227,-0.6411606665819689,0.6411606665819689,True
+copd_prevalence,obesity_prevalence,Existing Health Outcomes,Existing Health Outcomes,319,0.6399748522635941,0.5795052056914588,0.6399748522635941,True
+food_insecurity,diabetes,Behavioral Health and Access,Existing Health Outcomes,319,0.6390625708504992,0.488932498194979,0.6390625708504992,False
+black,food_insecurity,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.4896471540182357,0.6388890255551667,0.6388890255551667,False
+lead,smoking_prevalence,Environmental - Supplemental,Behavioral Health and Access,314,0.6034441038507328,0.6370018540337622,0.6370018540337622,False
+routine_checkup,food_insecurity,Behavioral Health and Access,Behavioral Health and Access,319,-0.509307787955999,-0.6367554524937075,0.6367554524937075,True
+asian,adult_asthma_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,-0.6346728546311887,-0.5532550368130131,0.6346728546311887,False
+smoking_prevalence,diabetes,Behavioral Health and Access,Existing Health Outcomes,319,0.6340183049241287,0.5344185112236901,0.6340183049241287,False
+pm,cvd,Environmental - Primary,Supplemental Health,319,0.6317114767368339,0.6201836681460965,0.6317114767368339,False
+housingB,food_insecurity,Socioeconomic,Behavioral Health and Access,318,0.6308553822127775,0.6151310089096925,0.6308553822127775,False
+white,smoking_prevalence,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.6054659285666799,-0.6308490823280891,0.6308490823280891,False
+ling,food_insecurity,Socioeconomic,Behavioral Health and Access,319,0.6292817710763748,0.5311698980257911,0.6292817710763748,False
+haz,swis,Environmental - Supplemental,Environmental - Supplemental,319,0.6290896329629972,0.40986083409298574,0.6290896329629972,True
+diesel,traffic,Environmental - Primary,Environmental - Primary,319,0.09855674836770176,0.6281843319335186,0.6281843319335186,True
+lead,food_insecurity,Environmental - Supplemental,Behavioral Health and Access,314,0.6205243720782656,0.5759966281491581,0.6205243720782656,False
+white,diabetes,Racial/Ethnic Demographics,Existing Health Outcomes,319,-0.6201279173451822,-0.5614886367394538,0.6201279173451822,False
+pm,food_insecurity,Environmental - Primary,Behavioral Health and Access,319,0.4916829635357563,0.6192911941067385,0.6192911941067385,False
+housingB,housing_insecurity,Socioeconomic,Behavioral Health and Access,318,0.6123181488734732,0.6192642662456224,0.6192642662456224,False
+lead,lack_transportation,Environmental - Supplemental,Behavioral Health and Access,314,0.6163680583677041,0.5918094677492546,0.6163680583677041,False
+pov,routine_checkup,Socioeconomic,Behavioral Health and Access,319,-0.5399316298926726,-0.6151080074469194,0.6151080074469194,False
+edu,pov,Socioeconomic,Socioeconomic,319,0.6142784861939059,0.5935185699835264,0.6142784861939059,True
+lead,hisp,Environmental - Supplemental,Racial/Ethnic Demographics,314,0.6079872220724977,0.6137797976668644,0.6137797976668644,False
+pm,smoking_prevalence,Environmental - Primary,Behavioral Health and Access,319,0.3755747229234494,0.6131741243705138,0.6131741243705138,False
+RSEIhaz,lack_transportation,Environmental - Primary,Behavioral Health and Access,319,0.4085175804904103,0.6090621464421645,0.6090621464421645,False
+pm,lack_transportation,Environmental - Primary,Behavioral Health and Access,319,0.4426708887476185,0.6090226251699798,0.6090226251699798,False
+ling,housing_insecurity,Socioeconomic,Behavioral Health and Access,319,0.6056000542008869,0.4754662771613459,0.6056000542008869,False
+housing_insecurity,diabetes,Behavioral Health and Access,Existing Health Outcomes,319,0.605170753215939,0.429695279491389,0.605170753215939,False
+RSEIhaz,cvd,Environmental - Primary,Supplemental Health,319,0.6034436295805496,0.5626190882754125,0.6034436295805496,False
+housingB,smoking_prevalence,Socioeconomic,Behavioral Health and Access,318,0.6027898422075071,0.5883026910239233,0.6027898422075071,False
+hisp,diabetes,Racial/Ethnic Demographics,Existing Health Outcomes,319,0.5971982987160294,0.45130972504524897,0.5971982987160294,False
+lead,edu,Environmental - Supplemental,Socioeconomic,314,0.594077029196456,0.545749748495228,0.594077029196456,False
+obesity_prevalence,diabetes,Existing Health Outcomes,Existing Health Outcomes,319,0.5938269006231636,0.4498949715943278,0.5938269006231636,True
+RSEIhaz,food_insecurity,Environmental - Primary,Behavioral Health and Access,319,0.45276708347438344,0.5879320772581125,0.5879320772581125,False
+RSEIhaz,smoking_prevalence,Environmental - Primary,Behavioral Health and Access,319,0.310052070961817,0.5861342775191402,0.5861342775191402,False
+smoking_prevalence,adult_asthma_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.5860817026386346,0.5754043053085581,0.5860817026386346,False
+lead,cvd,Environmental - Supplemental,Supplemental Health,314,0.5860492077055365,0.5337287389554304,0.5860492077055365,False
+ling,hisp,Socioeconomic,Racial/Ethnic Demographics,319,0.5847884184839476,0.4048235481719721,0.5847884184839476,False
+black,smoking_prevalence,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.4834993702388133,0.5836012736362509,0.5836012736362509,False
+housingB,lack_health_insurance,Socioeconomic,Behavioral Health and Access,318,0.4951990964563034,0.5761899743025471,0.5761899743025471,False
+food_insecurity,copd_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.5760265787276004,0.4620167732284812,0.5760265787276004,False
+diesel,gwthreats,Environmental - Primary,Environmental - Supplemental,319,0.5750256817818369,0.4059845356274555,0.5750256817818369,False
+pm,edu,Environmental - Primary,Socioeconomic,319,0.52385538906934,0.5714927892717122,0.5714927892717122,False
+ling,diabetes,Socioeconomic,Existing Health Outcomes,319,0.5699655403778932,0.5528746160160923,0.5699655403778932,False
+pov,adult_asthma_prevalence,Socioeconomic,Existing Health Outcomes,319,0.5665177009393211,0.5379467431781517,0.5665177009393211,False
+housingB,routine_checkup,Socioeconomic,Behavioral Health and Access,318,-0.5095185589280304,-0.5639557759367441,0.5639557759367441,False
+ling,cvd,Socioeconomic,Supplemental Health,319,0.5612439505655064,0.47142671366489813,0.5612439505655064,False
+gwthreats,haz,Environmental - Supplemental,Environmental - Supplemental,319,0.5552346269601522,0.41995452717644527,0.5552346269601522,True
+lead,adult_asthma_prevalence,Environmental - Supplemental,Existing Health Outcomes,314,0.5095207519070886,0.554370160777249,0.554370160777249,False
+pop_und10,pop_10_64,Age Demographics,Age Demographics,319,-0.45988377665722163,-0.5538756209960287,0.5538756209960287,True
+asian,obesity_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,-0.5467602777700656,-0.5257877989535491,0.5467602777700656,False
+ling,lack_transportation,Socioeconomic,Behavioral Health and Access,319,0.5437810738845977,0.4647829941564949,0.5437810738845977,False
+edu,copd_prevalence,Socioeconomic,Existing Health Outcomes,319,0.539771310805209,0.5170820497348039,0.539771310805209,False
+black,cvd,Racial/Ethnic Demographics,Supplemental Health,319,0.4601306524557955,0.5359652793061938,0.5359652793061938,False
+lack_transportation,adult_asthma_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.5350815640398308,0.510835934803287,0.5350815640398308,False
+pov,copd_prevalence,Socioeconomic,Existing Health Outcomes,319,0.5343673282594266,0.47338365269813987,0.5343673282594266,False
+lack_transportation,copd_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.5303498711919472,0.4277748856159655,0.5303498711919472,False
+pov,cvd,Socioeconomic,Supplemental Health,319,0.5300983569929762,0.48840442585193894,0.5300983569929762,False
+hisp,routine_checkup,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.4119684845519178,-0.5299961165752979,0.5299961165752979,False
+lead,pov,Environmental - Supplemental,Socioeconomic,314,0.5168212633784396,0.5297748655230188,0.5297748655230188,False
+housing_insecurity,copd_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.5287859063160715,0.4238824848367429,0.5287859063160715,False
+white,black,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,-0.4772584763221856,-0.5251832919192241,0.5251832919192241,True
+hisp,black,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,0.27582129380478004,0.5242786488896297,0.5242786488896297,True
+RSEIhaz,asian,Environmental - Primary,Racial/Ethnic Demographics,319,-0.32780656828966925,-0.523953453017541,0.523953453017541,False
+gwthreats,SmATS,Environmental - Supplemental,Environmental - Supplemental,319,0.5237564098549526,0.42378149279361393,0.5237564098549526,True
+ozone,obesity_prevalence,Environmental - Primary,Existing Health Outcomes,319,-0.4985910814538135,-0.5213209837433117,0.5213209837433117,False
+smoking_prevalence,routine_checkup,Behavioral Health and Access,Behavioral Health and Access,319,-0.43067353563578104,-0.5201326963574774,0.5201326963574774,True
+haz,SmATS,Environmental - Supplemental,Environmental - Supplemental,319,0.5184126589439237,0.4778333561279342,0.5184126589439237,True
+lack_health_insurance,copd_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.5179905647529794,0.47310894903661527,0.5179905647529794,False
+housingB,obesity_prevalence,Socioeconomic,Existing Health Outcomes,318,0.5085566959445739,0.5163708234739869,0.5163708234739869,False
+pov,black,Socioeconomic,Racial/Ethnic Demographics,319,0.4106816422739325,0.5159225911169569,0.5159225911169569,False
+RSEIhaz,edu,Environmental - Primary,Socioeconomic,319,0.4829296318270102,0.5147532984431685,0.5147532984431685,False
+lack_transportation,diabetes,Behavioral Health and Access,Existing Health Outcomes,319,0.5143933794595159,0.4036100354074509,0.5143933794595159,False
+housing_insecurity,adult_asthma_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.48777834590001456,0.5089868177863642,0.5089868177863642,False
+pov,white,Socioeconomic,Racial/Ethnic Demographics,319,-0.5080482850332276,-0.508245847964553,0.508245847964553,False
+cleanups,swis,Environmental - Supplemental,Environmental - Supplemental,319,0.5040356531207453,0.4105851479136337,0.5040356531207453,True
+black,obesity_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,0.4091881065114302,0.5033590471283357,0.5033590471283357,False
+diesel,haz,Environmental - Primary,Environmental - Supplemental,319,0.366402913451951,0.5001698728259028,0.5001698728259028,False
+RSEIhaz,lead,Environmental - Primary,Environmental - Supplemental,314,0.22796198810842047,0.4972759629482122,0.4972759629482122,False
+ling,smoking_prevalence,Socioeconomic,Behavioral Health and Access,319,0.4970365559633334,0.4611633785016726,0.4970365559633334,False
+iwb,lack_health_insurance,Environmental - Supplemental,Behavioral Health and Access,319,0.49364916808517606,0.40770259941463105,0.49364916808517606,False
+housingB,adult_asthma_prevalence,Socioeconomic,Existing Health Outcomes,318,0.4925963055480622,0.45954812560401986,0.4925963055480622,False
+pm,lead,Environmental - Primary,Environmental - Supplemental,314,0.29518548999848643,0.48656934667766905,0.48656934667766905,False
+pm,white,Environmental - Primary,Racial/Ethnic Demographics,319,-0.486347281514014,-0.47945488683252957,0.486347281514014,False
+white,obesity_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,-0.48487817177021286,-0.4083577270878157,0.48487817177021286,False
+iwb,hisp,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.48407754904175354,0.42780676796699973,0.48407754904175354,False
+pm,black,Environmental - Primary,Racial/Ethnic Demographics,319,0.17037234550298191,0.4802448254564239,0.4802448254564239,False
+RSEIhaz,pov,Environmental - Primary,Socioeconomic,319,0.25501339458490097,0.47814093997132867,0.47814093997132867,False
+hisp,othmult,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,-0.47598281624413374,-0.4119710529208759,0.47598281624413374,True
+lead,copd_prevalence,Environmental - Supplemental,Existing Health Outcomes,314,0.38347414376346317,0.4759340671210735,0.4759340671210735,False
+diesel,SmATS,Environmental - Primary,Environmental - Supplemental,319,0.391829500174203,0.47450390043617086,0.47450390043617086,False
+pm,pov,Environmental - Primary,Socioeconomic,319,0.29818637604285747,0.47426064426273734,0.47426064426273734,False
+iwb,housing_insecurity,Environmental - Supplemental,Behavioral Health and Access,319,0.4730400863968498,0.39478025328728955,0.4730400863968498,False
+routine_checkup,obesity_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,-0.37645027890975263,-0.47043921159401736,0.47043921159401736,False
+pop_ov64,lack_transportation,Age Demographics,Behavioral Health and Access,319,-0.3960084828407022,-0.4675336497000805,0.4675336497000805,False
+housingB,hisp,Socioeconomic,Racial/Ethnic Demographics,318,0.3457874664240859,0.4631803319951697,0.4631803319951697,False
+edu,black,Socioeconomic,Racial/Ethnic Demographics,319,0.3290350483985394,0.4629206409780545,0.4629206409780545,False
+RSEIhaz,routine_checkup,Environmental - Primary,Behavioral Health and Access,319,-0.2556920312576155,-0.4609382786747011,0.4609382786747011,False
+iwb,obesity_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,0.4603203042089933,0.4293746510331835,0.4603203042089933,False
+gwthreats,swis,Environmental - Supplemental,Environmental - Supplemental,319,0.3560251221213309,0.45949229455330515,0.45949229455330515,True
+lack_health_insurance,adult_asthma_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.35172174201014245,0.4590439875861226,0.4590439875861226,False
+iwb,food_insecurity,Environmental - Supplemental,Behavioral Health and Access,319,0.45677971881605495,0.3789709280045976,0.45677971881605495,False
+copd_prevalence,cvd,Existing Health Outcomes,Supplemental Health,319,0.40709458603103876,0.4550570259424729,0.4550570259424729,False
+routine_checkup,adult_asthma_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,-0.40158047027656973,-0.45392113799751266,0.45392113799751266,False
+pop_ov64,housing_insecurity,Age Demographics,Behavioral Health and Access,319,-0.37540601876514385,-0.4512060675046337,0.4512060675046337,False
+ozone,adult_asthma_prevalence,Environmental - Primary,Existing Health Outcomes,319,-0.41870036267354926,-0.4497776197058596,0.4497776197058596,False
+food_insecurity,adult_asthma_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.44972028905757183,0.43566058385000067,0.44972028905757183,False
+iwb,edu,Environmental - Supplemental,Socioeconomic,319,0.4480658297356534,0.3557751874158168,0.4480658297356534,False
+ling,pov,Socioeconomic,Socioeconomic,319,0.4468086168178997,0.37543475938142856,0.4468086168178997,True
+ozone,routine_checkup,Environmental - Primary,Behavioral Health and Access,319,0.43649554070391866,0.4424631940178992,0.4424631940178992,False
+iwb,cvd,Environmental - Supplemental,Supplemental Health,319,0.44050435823741924,0.3624777489278471,0.44050435823741924,False
+othmult,lack_health_insurance,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.4371334715969528,-0.3637718378799781,0.4371334715969528,False
+RSEIhaz,black,Environmental - Primary,Racial/Ethnic Demographics,319,0.09100740113427536,0.43508174223672397,0.43508174223672397,False
+black,routine_checkup,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.3603492876521508,-0.4342534126136297,0.4342534126136297,False
+RSEIhaz,white,Environmental - Primary,Racial/Ethnic Demographics,319,-0.43392399038266666,-0.36314517372941607,0.43392399038266666,False
+white,lbw,Racial/Ethnic Demographics,Supplemental Health,314,-0.3840957025698814,-0.43289054997744814,0.43289054997744814,False
+lead,asian,Environmental - Supplemental,Racial/Ethnic Demographics,314,-0.41853175901102535,-0.43196889025244783,0.43196889025244783,False
+iwb,lack_transportation,Environmental - Supplemental,Behavioral Health and Access,319,0.4318665788495631,0.3733010422795272,0.4318665788495631,False
+ozone,haz,Environmental - Primary,Environmental - Supplemental,319,-0.26960430132245383,-0.4308075197899196,0.4308075197899196,False
+adult_asthma_prevalence,copd_prevalence,Existing Health Outcomes,Existing Health Outcomes,319,0.42510398776653646,0.3832955153206735,0.42510398776653646,True
+pop_10_64,diabetes,Age Demographics,Existing Health Outcomes,319,-0.3885586773313553,-0.4238536991943055,0.4238536991943055,False
+pm,diabetes,Environmental - Primary,Existing Health Outcomes,319,0.4213727961759637,0.4136046146559856,0.4213727961759637,False
+pm,ling,Environmental - Primary,Socioeconomic,319,0.4192541547611795,0.25674821005251114,0.4192541547611795,False
+edu,othmult,Socioeconomic,Racial/Ethnic Demographics,319,-0.41904033176978783,-0.38743050695144077,0.41904033176978783,False
+RSEIhaz,swis,Environmental - Primary,Environmental - Supplemental,319,0.14429571913869527,0.41847431503180477,0.41847431503180477,False
+ling,obesity_prevalence,Socioeconomic,Existing Health Outcomes,319,0.4162650651889099,0.26747417716479416,0.4162650651889099,False
+pov,diabetes,Socioeconomic,Existing Health Outcomes,319,0.4149237957051367,0.3423996757901693,0.4149237957051367,False
+hisp,adult_asthma_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,0.2619430157997288,0.4137990365020989,0.4137990365020989,False
+pop_ov64,food_insecurity,Age Demographics,Behavioral Health and Access,319,-0.3351904672319609,-0.4126872227034846,0.4126872227034846,False
+lead,diabetes,Environmental - Supplemental,Existing Health Outcomes,314,0.4120548488811652,0.36881258378859905,0.4120548488811652,False
+unemp,lack_transportation,Socioeconomic,Behavioral Health and Access,319,0.3930681415014959,0.4085477269398332,0.4085477269398332,False
+ozone,diesel,Environmental - Primary,Environmental - Primary,319,-0.2956255641280254,-0.4064847400485006,0.4064847400485006,True
+unemp,housing_insecurity,Socioeconomic,Behavioral Health and Access,319,0.40110418123892516,0.4000612018579953,0.40110418123892516,False
+diesel,routine_checkup,Environmental - Primary,Behavioral Health and Access,319,-0.15475442325555355,-0.4004729873023227,0.4004729873023227,False
+unemp,lack_health_insurance,Socioeconomic,Behavioral Health and Access,319,0.4003566124628637,0.39107454434816563,0.4003566124628637,False
+RSEIhaz,ling,Environmental - Primary,Socioeconomic,319,0.4002908360115774,0.14892699454585834,0.4002908360115774,False
+hisp,copd_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,0.3747534083727176,0.39910371398761174,0.39910371398761174,False
+unemp,food_insecurity,Socioeconomic,Behavioral Health and Access,319,0.3933229472682194,0.3960260091416421,0.3960260091416421,False
+cleanups,SmATS,Environmental - Supplemental,Environmental - Supplemental,319,0.39548909899466567,0.3477536755496706,0.39548909899466567,True
+iwb,smoking_prevalence,Environmental - Supplemental,Behavioral Health and Access,319,0.3946995890923741,0.3807077935714481,0.3946995890923741,False
+pov,pop_ov64,Socioeconomic,Age Demographics,319,-0.3530469262137295,-0.39356589276295945,0.39356589276295945,False
+housingB,black,Socioeconomic,Racial/Ethnic Demographics,318,0.37222606412465326,0.39283976098488793,0.39283976098488793,False
+lead,black,Environmental - Supplemental,Racial/Ethnic Demographics,314,0.3901335830536077,0.37683714799299295,0.3901335830536077,False
+housingB,pop_ov64,Socioeconomic,Age Demographics,318,-0.2999350094003931,-0.3899471443429157,0.3899471443429157,False
+unemp,hisp,Socioeconomic,Racial/Ethnic Demographics,319,0.37372356675217583,0.38716909255599996,0.38716909255599996,False
+lead,white,Environmental - Supplemental,Racial/Ethnic Demographics,314,-0.3857740384522042,-0.30647213600286655,0.3857740384522042,False
+diesel,RSEIhaz,Environmental - Primary,Environmental - Primary,319,0.20113627962390918,0.3845300762997575,0.3845300762997575,True
+pov,unemp,Socioeconomic,Socioeconomic,319,0.34389184827638525,0.3839126194840533,0.3839126194840533,True
+edu,housingB,Socioeconomic,Socioeconomic,318,0.35236025998290443,0.382039770921809,0.382039770921809,True
+RSEIhaz,gwthreats,Environmental - Primary,Environmental - Supplemental,319,0.114665040501804,0.38142170581490764,0.38142170581490764,False
+haz,routine_checkup,Environmental - Supplemental,Behavioral Health and Access,319,-0.32576599921220784,-0.37966510419766336,0.37966510419766336,False
+othmult,cvd,Racial/Ethnic Demographics,Supplemental Health,319,-0.37714831583610664,-0.3510848996351424,0.37714831583610664,False
+black,adult_asthma_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,0.3357364594149165,0.37673870551158883,0.37673870551158883,False
+RSEIhaz,adult_asthma_prevalence,Environmental - Primary,Existing Health Outcomes,319,0.04951369876751481,0.37661468676435844,0.37661468676435844,False
+lbw,cvd,Supplemental Health,Supplemental Health,314,0.329621271252505,0.3758640840244625,0.3758640840244625,True
+ozone,housing_insecurity,Environmental - Primary,Behavioral Health and Access,319,-0.3745792492528477,-0.34441279355425575,0.3745792492528477,False
+ozone,hisp,Environmental - Primary,Racial/Ethnic Demographics,319,-0.3740903692426228,-0.3711125302322094,0.3740903692426228,False
+othmult,housing_insecurity,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.371950367932893,-0.3302129663122838,0.371950367932893,False
+lead,housingB,Environmental - Supplemental,Socioeconomic,314,0.37178456181305997,0.3531537817137058,0.37178456181305997,False
+ozone,lead,Environmental - Primary,Environmental - Supplemental,314,-0.37093938981794133,-0.3357493161078762,0.37093938981794133,False
+pop_ov64,lack_health_insurance,Age Demographics,Behavioral Health and Access,319,-0.2651700391051776,-0.3697712724620511,0.3697712724620511,False
+othmult,food_insecurity,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.3696511887763751,-0.33466734416634447,0.3696511887763751,False
+diabetes,lbw,Existing Health Outcomes,Supplemental Health,314,0.33888537339439073,0.36884739096714964,0.36884739096714964,False
+RSEIhaz,diabetes,Environmental - Primary,Existing Health Outcomes,319,0.36719654162676396,0.30338212850150154,0.36719654162676396,False
+ozone,lack_health_insurance,Environmental - Primary,Behavioral Health and Access,319,-0.3646022560609295,-0.36370383682316676,0.3646022560609295,False
+white,routine_checkup,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.34707480053438433,0.3638895628368778,0.3638895628368778,False
+unemp,smoking_prevalence,Socioeconomic,Behavioral Health and Access,319,0.3542347326901999,0.363230006870237,0.363230006870237,False
+ozone,pov,Environmental - Primary,Socioeconomic,319,-0.36289999179616256,-0.34343821562797877,0.36289999179616256,False
+pm,copd_prevalence,Environmental - Primary,Existing Health Outcomes,319,0.21768740872161343,0.35957162707517004,0.35957162707517004,False
+housingB,white,Socioeconomic,Racial/Ethnic Demographics,318,-0.31048638464546335,-0.35928918875068927,0.35928918875068927,False
+diesel,pop_10_64,Environmental - Primary,Age Demographics,319,0.21940205291460066,0.3590004823277197,0.3590004823277197,False
+ozone,pm,Environmental - Primary,Environmental - Primary,319,-0.35027621540585185,-0.357151075722318,0.357151075722318,True
+lead,routine_checkup,Environmental - Supplemental,Behavioral Health and Access,314,-0.338184368604309,-0.3568575006807092,0.3568575006807092,False
+unemp,obesity_prevalence,Socioeconomic,Existing Health Outcomes,319,0.3564694955523086,0.3425530350474902,0.3564694955523086,False
+pop_ov64,diabetes,Age Demographics,Existing Health Outcomes,319,0.3061277091362896,0.35540906448961324,0.35540906448961324,False
+RSEIhaz,othmult,Environmental - Primary,Racial/Ethnic Demographics,319,-0.3550976445014386,-0.3533786272209695,0.3550976445014386,False
+RSEIhaz,iwb,Environmental - Primary,Environmental - Supplemental,319,0.35384402314903635,0.32150538696693326,0.35384402314903635,False
+pop_ov64,copd_prevalence,Age Demographics,Existing Health Outcomes,319,0.3372352191873593,0.35229371844302154,0.35229371844302154,False
+RSEIhaz,housingB,Environmental - Primary,Socioeconomic,318,0.16317836234531077,0.3508528715726874,0.3508528715726874,False
+food_insecurity,lbw,Behavioral Health and Access,Supplemental Health,314,0.2941419760801882,0.3508332768722475,0.3508332768722475,False
+iwb,pov,Environmental - Supplemental,Socioeconomic,319,0.3504167996003987,0.31865645205546955,0.3504167996003987,False
+hisp,asian,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,-0.3497692801767317,-0.3053185841076325,0.3497692801767317,True
+pm,iwb,Environmental - Primary,Environmental - Supplemental,319,0.337922827934727,0.3485301667955608,0.3485301667955608,False
+pop_10_64,copd_prevalence,Age Demographics,Existing Health Outcomes,319,-0.32775675750429356,-0.3478552071786848,0.3478552071786848,False
+ozone,lack_transportation,Environmental - Primary,Behavioral Health and Access,319,-0.34765230476223824,-0.3234895095687815,0.34765230476223824,False
+ozone,pop_10_64,Environmental - Primary,Age Demographics,319,-0.3469596700393256,-0.33964104480289803,0.3469596700393256,False
+ozone,gwthreats,Environmental - Primary,Environmental - Supplemental,319,-0.345601410929894,-0.345051711134486,0.345601410929894,False
+ozone,swis,Environmental - Primary,Environmental - Supplemental,319,-0.10910113539762542,-0.34530000344281303,0.34530000344281303,False
+pop_10_64,lack_transportation,Age Demographics,Behavioral Health and Access,319,0.28849754061788635,0.3450427508362955,0.3450427508362955,False
+ling,othmult,Socioeconomic,Racial/Ethnic Demographics,319,-0.344739287446108,-0.32399172499192386,0.344739287446108,False
+iwb,diabetes,Environmental - Supplemental,Existing Health Outcomes,319,0.34450868477818625,0.3143247640249883,0.34450868477818625,False
+edu,routine_checkup,Socioeconomic,Behavioral Health and Access,319,-0.30212709752205985,-0.3440958905850439,0.3440958905850439,False
+diesel,housing_insecurity,Environmental - Primary,Behavioral Health and Access,319,0.17613553481281435,0.34323275898395283,0.34323275898395283,False
+edu,lbw,Socioeconomic,Supplemental Health,314,0.2699989732541549,0.34233222065605146,0.34233222065605146,False
+ozone,pop_und10,Environmental - Primary,Age Demographics,319,0.26457564383202103,0.34168057864546714,0.34168057864546714,False
+diesel,pov,Environmental - Primary,Socioeconomic,319,0.19758413686856616,0.340352215461073,0.340352215461073,False
+gwthreats,obesity_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,0.23337768496121467,0.33965017362731986,0.33965017362731986,False
+pm,adult_asthma_prevalence,Environmental - Primary,Existing Health Outcomes,319,0.12793847698808195,0.3385271725244105,0.3385271725244105,False
+ozone,smoking_prevalence,Environmental - Primary,Behavioral Health and Access,319,-0.338346322616049,-0.318001593225802,0.338346322616049,False
+diesel,lack_transportation,Environmental - Primary,Behavioral Health and Access,319,0.20269647920855074,0.3375355685480075,0.3375355685480075,False
+diesel,obesity_prevalence,Environmental - Primary,Existing Health Outcomes,319,0.24252302540632203,0.337257634084244,0.337257634084244,False
+pop_und10,white,Age Demographics,Racial/Ethnic Demographics,319,-0.3041535295913574,-0.33413863223681506,0.33413863223681506,False
+diesel,lack_health_insurance,Environmental - Primary,Behavioral Health and Access,319,0.14742992806768043,0.33348848835726486,0.33348848835726486,False
+swis,lack_health_insurance,Environmental - Supplemental,Behavioral Health and Access,319,0.25281429521055937,0.3328989388324419,0.3328989388324419,False
+lead,iwb,Environmental - Supplemental,Environmental - Supplemental,314,0.3327540768607443,0.3224494981501191,0.3327540768607443,True
+othmult,lack_transportation,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.3326432103860569,-0.32608396018429164,0.3326432103860569,False
+diesel,swis,Environmental - Primary,Environmental - Supplemental,319,0.12735920359955352,0.3311940211826647,0.3311940211826647,False
+ling,copd_prevalence,Socioeconomic,Existing Health Outcomes,319,0.33116718058297284,0.30689579815361023,0.33116718058297284,False
+iwb,white,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.3305082974526141,-0.29206817917040073,0.3305082974526141,False
+swis,hisp,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.2504286237782886,0.3299171855610766,0.3299171855610766,False
+pop_ov64,black,Age Demographics,Racial/Ethnic Demographics,319,-0.27590857318738277,-0.3298093188371804,0.3298093188371804,False
+ozone,SmATS,Environmental - Primary,Environmental - Supplemental,319,-0.30696805732099275,-0.3293030360363373,0.3293030360363373,False
+ling,lbw,Socioeconomic,Supplemental Health,314,0.25837663537191397,0.32869595196681606,0.32869595196681606,False
+pov,pop_10_64,Socioeconomic,Age Demographics,319,0.30352958402757435,0.3275442684594362,0.3275442684594362,False
+othmult,diabetes,Racial/Ethnic Demographics,Existing Health Outcomes,319,-0.32043155622428515,-0.3268538108125996,0.3268538108125996,False
+edu,unemp,Socioeconomic,Socioeconomic,319,0.3168602043750807,0.326629560582427,0.326629560582427,True
+pop_ov64,white,Age Demographics,Racial/Ethnic Demographics,319,0.3216466443495717,0.3233118228455602,0.3233118228455602,False
+pop_10_64,housing_insecurity,Age Demographics,Behavioral Health and Access,319,0.23103903327221,0.3219477523931032,0.3219477523931032,False
+othmult,obesity_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,-0.32041470445179165,-0.2953335528393893,0.32041470445179165,False
+lack_health_insurance,lbw,Behavioral Health and Access,Supplemental Health,314,0.2556825695430235,0.31990746017578636,0.31990746017578636,False
+diesel,housingB,Environmental - Primary,Socioeconomic,318,0.11125877939794518,0.3193070861032159,0.3193070861032159,False
+ozone,food_insecurity,Environmental - Primary,Behavioral Health and Access,319,-0.31925010432405815,-0.26034268474815286,0.31925010432405815,False
+pm,othmult,Environmental - Primary,Racial/Ethnic Demographics,319,-0.3181219609617669,-0.2739499463976624,0.3181219609617669,False
+pm,routine_checkup,Environmental - Primary,Behavioral Health and Access,319,-0.24384715484489303,-0.3180883866709275,0.3180883866709275,False
+pop_und10,diabetes,Age Demographics,Existing Health Outcomes,319,0.21008764401621782,0.31648485575773083,0.31648485575773083,False
+iwb,copd_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,0.2749447214346978,0.31552235194275835,0.31552235194275835,False
+pop_ov64,hisp,Age Demographics,Racial/Ethnic Demographics,319,-0.24706826214750954,-0.3148020355160037,0.3148020355160037,False
+pm,housingB,Environmental - Primary,Socioeconomic,318,0.17243241050618752,0.31404262607994754,0.31404262607994754,False
+gwthreats,adult_asthma_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,0.18705756465919968,0.31223179344928664,0.31223179344928664,False
+haz,pop_10_64,Environmental - Supplemental,Age Demographics,319,0.24752465728053596,0.3113480990905165,0.3113480990905165,False
+housing_insecurity,lbw,Behavioral Health and Access,Supplemental Health,314,0.26557434750702485,0.3112344408336683,0.3112344408336683,False
+lack_transportation,lbw,Behavioral Health and Access,Supplemental Health,314,0.26374582145825387,0.3103453134712863,0.3103453134712863,False
+housingB,cvd,Socioeconomic,Supplemental Health,318,0.30808549242069017,0.27310136316661593,0.30808549242069017,False
+diesel,food_insecurity,Environmental - Primary,Behavioral Health and Access,319,0.17459630258295825,0.3078101661894484,0.3078101661894484,False
+swis,obesity_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,0.1783691362527558,0.30543713173348297,0.30543713173348297,False
+white,asian,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,-0.3001036273663201,-0.30450696097837837,0.30450696097837837,True
+gwthreats,black,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.2190078534777769,0.3041408159676947,0.3041408159676947,False
+swis,cvd,Environmental - Supplemental,Supplemental Health,319,0.2344099144548704,0.30391391133408535,0.30391391133408535,False
+RSEIhaz,unemp,Environmental - Primary,Socioeconomic,319,0.30328894822061786,0.2717123001887058,0.30328894822061786,False
+unemp,cvd,Socioeconomic,Supplemental Health,319,0.30241181844898957,0.2912062425647954,0.30241181844898957,False
+swis,housing_insecurity,Environmental - Supplemental,Behavioral Health and Access,319,0.23881018366873735,0.299557731517873,0.299557731517873,False
+RSEIhaz,copd_prevalence,Environmental - Primary,Existing Health Outcomes,319,0.15562369028614267,0.299393232027298,0.299393232027298,False
+pm,asian,Environmental - Primary,Racial/Ethnic Demographics,319,-0.2991096476072556,-0.2606746318544789,0.2991096476072556,False
+ozone,housingB,Environmental - Primary,Socioeconomic,318,-0.25529669566821767,-0.2977166855601602,0.2977166855601602,False
+lead,unemp,Environmental - Supplemental,Socioeconomic,314,0.27274842465068155,0.2973460211637506,0.2973460211637506,False
+gwthreats,housing_insecurity,Environmental - Supplemental,Behavioral Health and Access,319,0.17277634535096,0.2956728859560352,0.2956728859560352,False
+pop_ov64,adult_asthma_prevalence,Age Demographics,Existing Health Outcomes,319,-0.26172310286300693,-0.2944885433137171,0.2944885433137171,False
+traffic,haz,Environmental - Primary,Environmental - Supplemental,319,0.14606906228949262,0.2944198030328152,0.2944198030328152,False
+white,othmult,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,0.27187623603486794,0.29363403084771345,0.29363403084771345,True
+diesel,hisp,Environmental - Primary,Racial/Ethnic Demographics,319,0.13276722711428374,0.293582071758561,0.293582071758561,False
+gwthreats,smoking_prevalence,Environmental - Supplemental,Behavioral Health and Access,319,0.23358975708790508,0.29252069725672053,0.29252069725672053,False
+gwthreats,lack_transportation,Environmental - Supplemental,Behavioral Health and Access,319,0.22255594721191724,0.2921855306066339,0.2921855306066339,False
+unemp,housingB,Socioeconomic,Socioeconomic,318,0.2206840699003414,0.29161960065683823,0.29161960065683823,True
+housingB,copd_prevalence,Socioeconomic,Existing Health Outcomes,318,0.27858161850738994,0.29118154958310943,0.29118154958310943,False
+asian,routine_checkup,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.20203751284710517,0.289934995390878,0.289934995390878,False
+pop_ov64,smoking_prevalence,Age Demographics,Behavioral Health and Access,319,-0.28912387679929136,-0.2879146592900667,0.28912387679929136,False
+routine_checkup,cvd,Behavioral Health and Access,Supplemental Health,319,-0.28749961893998616,-0.268002747339008,0.28749961893998616,False
+unemp,routine_checkup,Socioeconomic,Behavioral Health and Access,319,-0.287473035955937,-0.27939450648201736,0.287473035955937,False
+gwthreats,lack_health_insurance,Environmental - Supplemental,Behavioral Health and Access,319,0.12093420464912343,0.28741538667269084,0.28741538667269084,False
+black,lbw,Racial/Ethnic Demographics,Supplemental Health,314,0.23230094208312208,0.28737382257592453,0.28737382257592453,False
+smoking_prevalence,lbw,Behavioral Health and Access,Supplemental Health,314,0.2680686589551064,0.2856114319602689,0.2856114319602689,False
+RSEIhaz,pest,Environmental - Primary,Environmental - Supplemental,319,-0.05423760194493643,-0.2840269518803058,0.2840269518803058,False
+swis,lack_transportation,Environmental - Supplemental,Behavioral Health and Access,319,0.24579367161746565,0.2837256946812736,0.2837256946812736,False
+ling,housingB,Socioeconomic,Socioeconomic,318,0.2792240543114365,0.283362454574122,0.283362454574122,True
+unemp,adult_asthma_prevalence,Socioeconomic,Existing Health Outcomes,319,0.28296545970163167,0.26933457971554625,0.28296545970163167,False
+housingB,pop_10_64,Socioeconomic,Age Demographics,318,0.19440798329497316,0.28086781951645384,0.28086781951645384,False
+lead,ling,Environmental - Supplemental,Socioeconomic,314,0.2806725014295307,0.18776206483531527,0.2806725014295307,False
+swis,food_insecurity,Environmental - Supplemental,Behavioral Health and Access,319,0.23227824738497627,0.2803332304821889,0.2803332304821889,False
+pop_10_64,food_insecurity,Age Demographics,Behavioral Health and Access,319,0.20418070987899592,0.27966727987695805,0.27966727987695805,False
+othmult,smoking_prevalence,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.25689644134193895,-0.27815542865951076,0.27815542865951076,False
+unemp,white,Socioeconomic,Racial/Ethnic Demographics,319,-0.2763375383608982,-0.27721048733620285,0.27721048733620285,False
+lead,pop_und10,Environmental - Supplemental,Age Demographics,314,0.27678443325918406,0.24648737820769537,0.27678443325918406,False
+diesel,unemp,Environmental - Primary,Socioeconomic,319,0.2746847268253306,0.2540013834934125,0.2746847268253306,False
+swis,smoking_prevalence,Environmental - Supplemental,Behavioral Health and Access,319,0.18031569432365496,0.2735747161847791,0.2735747161847791,False
+gwthreats,hisp,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.08044858202119819,0.2735385669566511,0.2735385669566511,False
+pm,unemp,Environmental - Primary,Socioeconomic,319,0.2735226756633954,0.18454595024221404,0.2735226756633954,False
+haz,asian,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.11729723009843197,-0.27209207081118925,0.27209207081118925,False
+routine_checkup,diabetes,Behavioral Health and Access,Existing Health Outcomes,319,0.26978639762252815,0.26487864909557346,0.26978639762252815,False
+iwb,ling,Environmental - Supplemental,Socioeconomic,319,0.2685599597288591,0.22043815381070644,0.2685599597288591,False
+haz,pop_und10,Environmental - Supplemental,Age Demographics,319,-0.13925887666093786,-0.2677886182461111,0.2677886182461111,False
+iwb,swis,Environmental - Supplemental,Environmental - Supplemental,319,0.19727714358157064,0.2667532387539247,0.2667532387539247,True
+ling,asian,Socioeconomic,Racial/Ethnic Demographics,319,0.1722045463070634,0.2662555690368454,0.2662555690368454,False
+RSEIhaz,haz,Environmental - Primary,Environmental - Supplemental,319,0.06489783216479604,0.2662206618544515,0.2662206618544515,False
+iwb,othmult,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.2639635832619433,-0.25838778648882055,0.2639635832619433,False
+diesel,pop_und10,Environmental - Primary,Age Demographics,319,-0.22501018589965463,-0.26377895268074036,0.26377895268074036,False
+diesel,pop_ov64,Environmental - Primary,Age Demographics,319,-0.10736027138005236,-0.2629575579085204,0.2629575579085204,False
+asian,lack_health_insurance,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.262268536263758,-0.21045730326403933,0.262268536263758,False
+pop_10_64,lack_health_insurance,Age Demographics,Behavioral Health and Access,319,0.13438964079515028,0.2622604762269662,0.2622604762269662,False
+gwthreats,food_insecurity,Environmental - Supplemental,Behavioral Health and Access,319,0.1661699510895253,0.2618780691917027,0.2618780691917027,False
+diesel,smoking_prevalence,Environmental - Primary,Behavioral Health and Access,319,0.24835688776775303,0.26086761408555087,0.26086761408555087,False
+pm,diesel,Environmental - Primary,Environmental - Primary,319,0.1845707038823702,0.26070504559422936,0.26070504559422936,True
+pop_und10,cvd,Age Demographics,Supplemental Health,319,0.21437248127218947,0.260604060500926,0.260604060500926,False
+swis,SmATS,Environmental - Supplemental,Environmental - Supplemental,319,0.20870718367365373,0.2605547706430713,0.2605547706430713,True
+white,copd_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,-0.25915635793076247,-0.23779106321602986,0.25915635793076247,False
+ozone,cleanups,Environmental - Primary,Environmental - Supplemental,319,-0.20510688141335348,-0.25719829942689093,0.25719829942689093,False
+cleanups,black,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.1671493484373393,0.25631445480566434,0.25631445480566434,False
+gwthreats,routine_checkup,Environmental - Supplemental,Behavioral Health and Access,319,-0.24703795084644878,-0.2559957555446236,0.2559957555446236,False
+swis,routine_checkup,Environmental - Supplemental,Behavioral Health and Access,319,-0.25559887107685725,-0.18819212204032065,0.25559887107685725,False
+pm,gwthreats,Environmental - Primary,Environmental - Supplemental,319,0.057330861958691665,0.25495478273743316,0.25495478273743316,False
+ozone,edu,Environmental - Primary,Socioeconomic,319,-0.25444383531860054,-0.18243940128807148,0.25444383531860054,False
+pov,othmult,Socioeconomic,Racial/Ethnic Demographics,319,-0.24674518948423924,-0.25433632852899435,0.25433632852899435,False
+asian,lbw,Racial/Ethnic Demographics,Supplemental Health,314,0.2517765082207372,0.21058004656648757,0.2517765082207372,False
+ling,pop_und10,Socioeconomic,Age Demographics,319,0.19818414990503583,0.2513264684636712,0.2513264684636712,False
+othmult,copd_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,-0.2023691188875639,-0.2508786484319755,0.2508786484319755,False
+SmATS,adult_asthma_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,0.10356804318504188,0.25083858589707775,0.25083858589707775,False
+SmATS,pop_und10,Environmental - Supplemental,Age Demographics,319,-0.2498737205397577,-0.16766994181028752,0.2498737205397577,False
+RSEIhaz,drink,Environmental - Primary,Environmental - Supplemental,319,0.249585478035274,0.09692274842906747,0.249585478035274,False
+cleanups,adult_asthma_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,0.10841681993483514,0.24919241232069397,0.24919241232069397,False
+iwb,adult_asthma_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,0.20142890138541047,0.2483380049724713,0.2483380049724713,False
+pop_10_64,adult_asthma_prevalence,Age Demographics,Existing Health Outcomes,319,0.23872354295702947,0.24633250407005644,0.24633250407005644,False
+black,diabetes,Racial/Ethnic Demographics,Existing Health Outcomes,319,0.23444659201748771,0.24568793451495224,0.24568793451495224,False
+pest,lead,Environmental - Supplemental,Environmental - Supplemental,314,-0.08579561494487493,-0.24515409587767578,0.24515409587767578,True
+haz,diabetes,Environmental - Supplemental,Existing Health Outcomes,319,-0.13354285204668925,-0.24470537511990242,0.24470537511990242,False
+diesel,cleanups,Environmental - Primary,Environmental - Supplemental,319,0.23631955798967655,0.24244897712323452,0.24244897712323452,False
+pov,lbw,Socioeconomic,Supplemental Health,314,0.22202079296757618,0.2410608037593882,0.2410608037593882,False
+lead,othmult,Environmental - Supplemental,Racial/Ethnic Demographics,314,-0.23242602281770455,-0.24023583914818356,0.24023583914818356,False
+traffic,iwb,Environmental - Primary,Environmental - Supplemental,319,0.23917655838483437,0.1831671867901056,0.23917655838483437,False
+edu,adult_asthma_prevalence,Socioeconomic,Existing Health Outcomes,319,0.23523883497647147,0.23888071770144723,0.23888071770144723,False
+ozone,pest,Environmental - Primary,Environmental - Supplemental,319,0.16939484687427964,0.23815979265794704,0.23815979265794704,False
+unemp,black,Socioeconomic,Racial/Ethnic Demographics,319,0.2363476308334602,0.22460422871891272,0.2363476308334602,False
+asian,housing_insecurity,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.2348630756936021,-0.18106393107158184,0.2348630756936021,False
+swis,edu,Environmental - Supplemental,Socioeconomic,319,0.17204971977171898,0.23465435345110514,0.23465435345110514,False
+SmATS,asian,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.15778286619279047,-0.23365677046158076,0.23365677046158076,False
+iwb,asian,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.23334184720404083,-0.19003414441009722,0.23334184720404083,False
+unemp,copd_prevalence,Socioeconomic,Existing Health Outcomes,319,0.23321296594565902,0.22694599856279662,0.23321296594565902,False
+pm,lbw,Environmental - Primary,Supplemental Health,314,0.1333516316910832,0.23308786164762807,0.23308786164762807,False
+hisp,lbw,Racial/Ethnic Demographics,Supplemental Health,314,0.1843370068933793,0.2313316768026267,0.2313316768026267,False
+swis,black,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.16127826442947985,0.2300459267067982,0.2300459267067982,False
+haz,pop_ov64,Environmental - Supplemental,Age Demographics,319,-0.19161074750944077,-0.22992037376518923,0.22992037376518923,False
+routine_checkup,copd_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.22951410523884389,0.18654903223976924,0.22951410523884389,False
+pop_10_64,black,Age Demographics,Racial/Ethnic Demographics,319,0.14525705137988507,0.22920790056068918,0.22920790056068918,False
+black,copd_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,0.210662258540149,0.22768397064760376,0.22768397064760376,False
+black,pacisl,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,0.22678826839153374,0.1372121742646594,0.22678826839153374,True
+pm,pest,Environmental - Primary,Environmental - Supplemental,319,-0.04575532673654107,-0.22631604250948853,0.22631604250948853,False
+housingB,othmult,Socioeconomic,Racial/Ethnic Demographics,318,-0.13997083244001243,-0.22612713065862367,0.22612713065862367,False
+ozone,pop_ov64,Environmental - Primary,Age Demographics,319,0.22590846546562235,0.18091964843300282,0.22590846546562235,False
+unemp,diabetes,Socioeconomic,Existing Health Outcomes,319,0.20317499057025415,0.22516278310741933,0.22516278310741933,False
+iwb,black,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.17979345473855046,0.22457517261341647,0.22457517261341647,False
+gwthreats,cvd,Environmental - Supplemental,Supplemental Health,319,0.05173498850557687,0.2242058984576136,0.2242058984576136,False
+gwthreats,pop_10_64,Environmental - Supplemental,Age Demographics,319,0.22333563776346896,0.14917432328532512,0.22333563776346896,False
+traffic,hisp,Environmental - Primary,Racial/Ethnic Demographics,319,0.22262484632863766,0.13810028584716175,0.22262484632863766,False
+RSEIhaz,pop_10_64,Environmental - Primary,Age Demographics,319,0.06249564684231118,0.22229075494898412,0.22229075494898412,False
+ozone,iwb,Environmental - Primary,Environmental - Supplemental,319,-0.22214758364382137,-0.1921867430574007,0.22214758364382137,False
+pm,swis,Environmental - Primary,Environmental - Supplemental,319,0.03506456152951513,0.22213905715561438,0.22213905715561438,False
+iwb,housingB,Environmental - Supplemental,Socioeconomic,318,0.22199921091101377,0.198935979530715,0.22199921091101377,False
+gwthreats,pov,Environmental - Supplemental,Socioeconomic,319,0.21783150642686727,0.2208739969744768,0.2208739969744768,False
+pop_ov64,obesity_prevalence,Age Demographics,Existing Health Outcomes,319,-0.21534028805356878,-0.2205796906444689,0.2205796906444689,False
+traffic,unemp,Environmental - Primary,Socioeconomic,319,0.20227924630824395,0.22025582127282822,0.22025582127282822,False
+traffic,gwthreats,Environmental - Primary,Environmental - Supplemental,319,0.066778318848352,0.21910407765824855,0.21910407765824855,False
+pest,obesity_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,-0.05729102858612526,-0.21770367765558113,0.21770367765558113,False
+SmATS,routine_checkup,Environmental - Supplemental,Behavioral Health and Access,319,-0.11261233247632355,-0.21582958600292748,0.21582958600292748,False
+copd_prevalence,lbw,Existing Health Outcomes,Supplemental Health,314,0.20756773475056906,0.21582433052660197,0.21582433052660197,False
+diesel,asian,Environmental - Primary,Racial/Ethnic Demographics,319,-0.1563075962837895,-0.21577020950599105,0.21577020950599105,False
+ling,unemp,Socioeconomic,Socioeconomic,319,0.21142034872291124,0.21443703023640495,0.21443703023640495,True
+traffic,housing_insecurity,Environmental - Primary,Behavioral Health and Access,319,0.21377448085415468,0.1729238629714623,0.21377448085415468,False
+pest,pop_ov64,Environmental - Supplemental,Age Demographics,319,0.21056141197952055,0.05173870536497658,0.21056141197952055,False
+haz,pov,Environmental - Supplemental,Socioeconomic,319,0.2104560746452125,0.20821868765193932,0.2104560746452125,False
+SmATS,obesity_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,0.13730297733790445,0.20982781242434909,0.20982781242434909,False
+pm,drink,Environmental - Primary,Environmental - Supplemental,319,0.2090488786767594,0.15396245019820745,0.2090488786767594,False
+swis,pov,Environmental - Supplemental,Socioeconomic,319,0.18157009804688323,0.20877778139705142,0.20877778139705142,False
+ozone,unemp,Environmental - Primary,Socioeconomic,319,-0.20797790477890654,-0.14396394972740484,0.20797790477890654,False
+haz,adult_asthma_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,0.031081135569058404,0.2077754411736761,0.2077754411736761,False
+traffic,lack_health_insurance,Environmental - Primary,Behavioral Health and Access,319,0.20757577912226263,0.1543510453063139,0.20757577912226263,False
+drink,diabetes,Environmental - Supplemental,Existing Health Outcomes,319,0.13253636526320975,0.20726249024440582,0.20726249024440582,False
+ozone,othmult,Environmental - Primary,Racial/Ethnic Demographics,319,0.18709584587537126,0.20539783715102536,0.20539783715102536,False
+ozone,cvd,Environmental - Primary,Supplemental Health,319,-0.20518331777866144,-0.11458255056661318,0.20518331777866144,False
+swis,othmult,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.1492367863643571,-0.20441508547470524,0.20441508547470524,False
+asian,copd_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,-0.20368441038278293,-0.17976409314414946,0.20368441038278293,False
+RSEIhaz,SmATS,Environmental - Primary,Environmental - Supplemental,319,0.05234404840238362,0.20301966857451584,0.20301966857451584,False
+pov,asian,Socioeconomic,Racial/Ethnic Demographics,319,-0.18375689941782591,-0.20140836843982143,0.20140836843982143,False
+gwthreats,asian,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.20056290834264726,-0.1954619296941664,0.20056290834264726,False
+asian,smoking_prevalence,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.1999148656778478,-0.1901965334278015,0.1999148656778478,False
+edu,pop_und10,Socioeconomic,Age Demographics,319,0.19921769336447379,0.19316384690659033,0.19921769336447379,False
+swis,white,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.19848479955010512,-0.162926644663161,0.19848479955010512,False
+gwthreats,amind,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.19800687952258744,0.10139685070771004,0.19800687952258744,False
+pest,cvd,Environmental - Supplemental,Supplemental Health,319,-0.05567241035441165,-0.1978753222391783,0.1978753222391783,False
+othmult,routine_checkup,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.1297603393736222,0.19653778702429683,0.19653778702429683,False
+pop_10_64,hisp,Age Demographics,Racial/Ethnic Demographics,319,0.12362884678100043,0.19651587471103082,0.19651587471103082,False
+RSEIhaz,cleanups,Environmental - Primary,Environmental - Supplemental,319,0.0019872695413510268,0.19530614131573573,0.19530614131573573,False
+unemp,othmult,Socioeconomic,Racial/Ethnic Demographics,319,-0.18249375572815357,-0.19455362597165912,0.19455362597165912,False
+ozone,drink,Environmental - Primary,Environmental - Supplemental,319,0.19437710278260983,0.11148904627114203,0.19437710278260983,False
+gwthreats,pop_und10,Environmental - Supplemental,Age Demographics,319,-0.19424517476060094,-0.08835296878722206,0.19424517476060094,False
+traffic,SmATS,Environmental - Primary,Environmental - Supplemental,319,0.015953153298868098,0.1934197061329784,0.1934197061329784,False
+cleanups,amind,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.193364167224838,0.13902772005276434,0.193364167224838,False
+traffic,lack_transportation,Environmental - Primary,Behavioral Health and Access,319,0.19306682392764207,0.1749963153561322,0.19306682392764207,False
+traffic,cleanups,Environmental - Primary,Environmental - Supplemental,319,0.12096955292030806,0.1923463288519236,0.1923463288519236,False
+amind,pacisl,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,0.19214848198465986,0.11889469862417615,0.19214848198465986,True
+diesel,copd_prevalence,Environmental - Primary,Existing Health Outcomes,319,0.1921190592820181,0.03857651715977504,0.1921190592820181,False
+diesel,adult_asthma_prevalence,Environmental - Primary,Existing Health Outcomes,319,0.15556557962102235,0.19178375844378565,0.19178375844378565,False
+ozone,black,Environmental - Primary,Racial/Ethnic Demographics,319,-0.19161949007261053,-0.17453976043312452,0.19161949007261053,False
+traffic,food_insecurity,Environmental - Primary,Behavioral Health and Access,319,0.19138849499869012,0.1714807129198989,0.19138849499869012,False
+pest,routine_checkup,Environmental - Supplemental,Behavioral Health and Access,319,0.1912435900191235,0.13446869634340755,0.1912435900191235,False
+iwb,routine_checkup,Environmental - Supplemental,Behavioral Health and Access,319,-0.16807595329819394,-0.19102399306346401,0.19102399306346401,False
+cleanups,copd_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,0.09389008623954437,0.19084188614507813,0.19084188614507813,False
+SmATS,pop_10_64,Environmental - Supplemental,Age Demographics,319,0.17569122531880083,0.1903739941026417,0.1903739941026417,False
+pop_und10,housing_insecurity,Age Demographics,Behavioral Health and Access,319,0.18941213465127918,0.08851947490323002,0.18941213465127918,False
+unemp,asian,Socioeconomic,Racial/Ethnic Demographics,319,-0.18896304859829047,-0.16689429163194852,0.18896304859829047,False
+pest,smoking_prevalence,Environmental - Supplemental,Behavioral Health and Access,319,-0.07107306214787662,-0.18865881021116074,0.18865881021116074,False
+haz,housingB,Environmental - Supplemental,Socioeconomic,318,0.18831307723006643,0.1748523832386405,0.18831307723006643,False
+swis,asian,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.10472035061666483,-0.1874728465640873,0.1874728465640873,False
+RSEIhaz,pop_ov64,Environmental - Primary,Age Demographics,319,-0.09680911173094496,-0.1868315961771977,0.1868315961771977,False
+cleanups,smoking_prevalence,Environmental - Supplemental,Behavioral Health and Access,319,0.14110158837403483,0.18629710532858929,0.18629710532858929,False
+pop_und10,lack_health_insurance,Age Demographics,Behavioral Health and Access,319,0.18628490598543718,0.09270447086550027,0.18628490598543718,False
+asian,lack_transportation,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.18586887553448742,-0.14485058839004875,0.18586887553448742,False
+cleanups,lack_transportation,Environmental - Supplemental,Behavioral Health and Access,319,0.1567599863450542,0.18575959223365354,0.18575959223365354,False
+traffic,obesity_prevalence,Environmental - Primary,Existing Health Outcomes,319,0.185701901436709,0.11951369760295746,0.185701901436709,False
+pop_10_64,smoking_prevalence,Age Demographics,Behavioral Health and Access,319,0.17408243841199258,0.18557021043139688,0.18557021043139688,False
+ling,black,Socioeconomic,Racial/Ethnic Demographics,319,0.1554511060887065,0.18518203770625158,0.18518203770625158,False
+swis,housingB,Environmental - Supplemental,Socioeconomic,318,0.18475480478195885,0.18237516761051373,0.18475480478195885,False
+pop_und10,black,Age Demographics,Racial/Ethnic Demographics,319,0.18383210433736047,0.049926565616981,0.18383210433736047,False
+pest,pop_10_64,Environmental - Supplemental,Age Demographics,319,-0.18351037964220818,-0.037123256701814746,0.18351037964220818,False
+drink,pop_ov64,Environmental - Supplemental,Age Demographics,319,0.11829354763918735,0.18268088140987385,0.18268088140987385,False
+diesel,edu,Environmental - Primary,Socioeconomic,319,0.0786031323788593,0.1815788014558503,0.1815788014558503,False
+gwthreats,housingB,Environmental - Supplemental,Socioeconomic,318,0.16856438980364316,0.18157216262593892,0.18157216262593892,False
+ling,routine_checkup,Socioeconomic,Behavioral Health and Access,319,-0.18110608407272483,-0.15459001210889733,0.18110608407272483,False
+traffic,swis,Environmental - Primary,Environmental - Supplemental,319,0.18054074144574472,0.17408620464232877,0.18054074144574472,False
+traffic,RSEIhaz,Environmental - Primary,Environmental - Primary,319,0.1804791513702399,-0.03530379428639025,0.1804791513702399,True
+haz,lack_transportation,Environmental - Supplemental,Behavioral Health and Access,319,0.1803377444215493,0.17003725652348772,0.1803377444215493,False
+gwthreats,unemp,Environmental - Supplemental,Socioeconomic,319,0.12377058201485214,0.17988011259185469,0.17988011259185469,False
+pest,SmATS,Environmental - Supplemental,Environmental - Supplemental,319,-0.06101252619550601,-0.17963458408439956,0.17963458408439956,True
+housingB,asian,Socioeconomic,Racial/Ethnic Demographics,318,-0.14802302704712103,-0.17926686872516562,0.17926686872516562,False
+lead,pop_ov64,Environmental - Supplemental,Age Demographics,314,-0.1781640267140726,-0.16104919651886704,0.1781640267140726,False
+traffic,pop_ov64,Environmental - Primary,Age Demographics,319,-0.14721691867316872,-0.1778118326014914,0.1778118326014914,False
+traffic,white,Environmental - Primary,Racial/Ethnic Demographics,319,-0.17702793121122534,-0.16157051117063204,0.17702793121122534,False
+RSEIhaz,lbw,Environmental - Primary,Supplemental Health,314,0.0818055487574704,0.17663633961496034,0.17663633961496034,False
+pop_und10,hisp,Age Demographics,Racial/Ethnic Demographics,319,0.17647251945791312,0.13135930389466902,0.17647251945791312,False
+cleanups,routine_checkup,Environmental - Supplemental,Behavioral Health and Access,319,-0.17627595441997446,-0.11951893402171505,0.17627595441997446,False
+traffic,routine_checkup,Environmental - Primary,Behavioral Health and Access,319,-0.17446851511866146,-0.17173466254039105,0.17446851511866146,False
+cleanups,lack_health_insurance,Environmental - Supplemental,Behavioral Health and Access,319,0.06507657118892957,0.17401720242682217,0.17401720242682217,False
+cleanups,pov,Environmental - Supplemental,Socioeconomic,319,0.15181380515542128,0.17385347643711457,0.17385347643711457,False
+pop_und10,routine_checkup,Age Demographics,Behavioral Health and Access,319,0.05898831620578419,0.17342149262019757,0.17342149262019757,False
+pop_und10,food_insecurity,Age Demographics,Behavioral Health and Access,319,0.17296571069550698,0.1110054321501734,0.17296571069550698,False
+cleanups,housingB,Environmental - Supplemental,Socioeconomic,318,0.12831982515003335,0.17264457859299726,0.17264457859299726,False
+traffic,pov,Environmental - Primary,Socioeconomic,319,0.1464375758101839,0.17244227358141984,0.17244227358141984,False
+pest,asian,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.005422321964944937,0.17206367555842367,0.17206367555842367,False
+pest,housing_insecurity,Environmental - Supplemental,Behavioral Health and Access,319,-0.08899809575967443,-0.17174432485797636,0.17174432485797636,False
+unemp,pop_ov64,Socioeconomic,Age Demographics,319,-0.15316060964494999,-0.17159897401470423,0.17159897401470423,False
+gwthreats,othmult,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.10585149595711005,-0.1707006103933761,0.1707006103933761,False
+cleanups,iwb,Environmental - Supplemental,Environmental - Supplemental,319,0.09348330810117227,0.1702886984366777,0.1702886984366777,True
+pest,adult_asthma_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,-0.03441395160638525,-0.16986495568039392,0.16986495568039392,False
+cleanups,obesity_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,0.10078567801960508,0.16854637360361163,0.16854637360361163,False
+gwthreats,iwb,Environmental - Supplemental,Environmental - Supplemental,319,0.09355301426709767,0.16850361122979593,0.16850361122979593,True
+cleanups,housing_insecurity,Environmental - Supplemental,Behavioral Health and Access,319,0.10397908247269345,0.1678318867994217,0.1678318867994217,False
+pest,gwthreats,Environmental - Supplemental,Environmental - Supplemental,319,-0.049821406176703525,-0.16666121605100123,0.16666121605100123,True
+diesel,black,Environmental - Primary,Racial/Ethnic Demographics,319,0.11751258430962884,0.16601486563182616,0.16601486563182616,False
+drink,pop_10_64,Environmental - Supplemental,Age Demographics,319,-0.12542455585806864,-0.16587773318444568,0.16587773318444568,False
+drink,routine_checkup,Environmental - Supplemental,Behavioral Health and Access,319,0.09249218613745329,0.16552469684197424,0.16552469684197424,False
+drink,adult_asthma_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,-0.08198021157868844,-0.16447386859318766,0.16447386859318766,False
+adult_asthma_prevalence,cvd,Existing Health Outcomes,Supplemental Health,319,0.13090164622599595,0.16390437000350042,0.16390437000350042,False
+traffic,housingB,Environmental - Primary,Socioeconomic,318,0.14211095634310475,0.163257229693575,0.163257229693575,False
+swis,copd_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,0.035325356996888484,0.16318902999784402,0.16318902999784402,False
+diesel,othmult,Environmental - Primary,Racial/Ethnic Demographics,319,-0.08046405314258567,-0.16278905350096182,0.16278905350096182,False
+haz,black,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.08151526025991698,0.16221090951560158,0.16221090951560158,False
+edu,pop_ov64,Socioeconomic,Age Demographics,319,-0.161951283541283,-0.13267751913387404,0.161951283541283,False
+iwb,unemp,Environmental - Supplemental,Socioeconomic,319,0.13211808314535498,0.16178072124774562,0.16178072124774562,False
+pest,lack_health_insurance,Environmental - Supplemental,Behavioral Health and Access,319,-0.07255467254057345,-0.16172488568699728,0.16172488568699728,False
+pest,black,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.0631239846207022,-0.16115663692299867,0.16115663692299867,False
+diesel,white,Environmental - Primary,Racial/Ethnic Demographics,319,-0.0469536397302663,-0.16061288240805527,0.16061288240805527,False
+cleanups,food_insecurity,Environmental - Supplemental,Behavioral Health and Access,319,0.11135073761793425,0.16018035839621206,0.16018035839621206,False
+haz,housing_insecurity,Environmental - Supplemental,Behavioral Health and Access,319,0.13437932875599634,0.16016235952405142,0.16016235952405142,False
+traffic,ling,Environmental - Primary,Socioeconomic,319,0.16012739849865415,0.12242344218745028,0.16012739849865415,False
+pop_und10,asian,Age Demographics,Racial/Ethnic Demographics,319,0.11273539865897515,0.15993898932375472,0.15993898932375472,False
+haz,lack_health_insurance,Environmental - Supplemental,Behavioral Health and Access,319,0.11180977970164115,0.15906393187694728,0.15906393187694728,False
+swis,unemp,Environmental - Supplemental,Socioeconomic,319,0.13559784484008722,0.1590519864964785,0.1590519864964785,False
+traffic,edu,Environmental - Primary,Socioeconomic,319,0.15894291738847416,0.10219179399465449,0.15894291738847416,False
+pop_10_64,obesity_prevalence,Age Demographics,Existing Health Outcomes,319,0.1303822791702965,0.15757416821428072,0.15757416821428072,False
+obesity_prevalence,lbw,Existing Health Outcomes,Supplemental Health,314,0.14756694988936164,0.1567075060103648,0.1567075060103648,False
+gwthreats,edu,Environmental - Supplemental,Socioeconomic,319,0.0202618732195305,0.1563248861299416,0.1563248861299416,False
+black,othmult,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,-0.14069643649030383,-0.15561219057177028,0.15561219057177028,True
+haz,obesity_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,0.10608359061667917,0.1542290419705897,0.1542290419705897,False
+pop_und10,smoking_prevalence,Age Demographics,Behavioral Health and Access,319,0.15288644534606008,0.0983555758234168,0.15288644534606008,False
+pop_ov64,cvd,Age Demographics,Supplemental Health,319,-0.15183452703598488,-0.09995495994287333,0.15183452703598488,False
+haz,ling,Environmental - Supplemental,Socioeconomic,319,-0.0309266122318113,-0.15050490525723245,0.15050490525723245,False
+pest,hisp,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.06913459480240522,-0.1496532855167811,0.1496532855167811,False
+pest,edu,Environmental - Supplemental,Socioeconomic,319,-0.05938827472982901,-0.1494899058533017,0.1494899058533017,False
+iwb,pop_und10,Environmental - Supplemental,Age Demographics,319,0.12392674309692513,0.1489503511248949,0.1489503511248949,False
+pm,pop_ov64,Environmental - Primary,Age Demographics,319,-0.1077953760805501,-0.14804393842201857,0.14804393842201857,False
+swis,diabetes,Environmental - Supplemental,Existing Health Outcomes,319,0.05809253268442171,0.1479296094136254,0.1479296094136254,False
+lead,lbw,Environmental - Supplemental,Supplemental Health,312,0.10442396146941117,0.14746846490970314,0.14746846490970314,False
+SmATS,housingB,Environmental - Supplemental,Socioeconomic,318,0.07178476048746879,0.1470649972824193,0.1470649972824193,False
+gwthreats,pop_ov64,Environmental - Supplemental,Age Demographics,319,-0.1307547477880614,-0.14658383330958566,0.14658383330958566,False
+SmATS,smoking_prevalence,Environmental - Supplemental,Behavioral Health and Access,319,0.11472124622274155,0.1461349312991821,0.1461349312991821,False
+othmult,lbw,Racial/Ethnic Demographics,Supplemental Health,314,-0.11852339297112736,-0.14549548663869133,0.14549548663869133,False
+housingB,diabetes,Socioeconomic,Existing Health Outcomes,318,0.12597040229776194,0.14517194310562848,0.14517194310562848,False
+cleanups,pacisl,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.08185174349137876,0.14513258320024533,0.14513258320024533,False
+SmATS,pov,Environmental - Supplemental,Socioeconomic,319,0.09534917714053406,0.145082860633319,0.145082860633319,False
+cleanups,hisp,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.02006658297992828,0.14486501942379518,0.14486501942379518,False
+traffic,smoking_prevalence,Environmental - Primary,Behavioral Health and Access,319,0.14433805647966397,0.11914615317918927,0.14433805647966397,False
+asian,food_insecurity,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.14403130699782477,-0.0726886558301142,0.14403130699782477,False
+swis,pop_ov64,Environmental - Supplemental,Age Demographics,319,-0.14319110026196702,-0.06752186499072434,0.14319110026196702,False
+lead,cleanups,Environmental - Supplemental,Environmental - Supplemental,314,0.021256768464881653,0.1429231271421018,0.1429231271421018,True
+haz,amind,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.07135793440148507,0.14257464467186284,0.14257464467186284,False
+lead,SmATS,Environmental - Supplemental,Environmental - Supplemental,314,-0.14201118963030288,0.047430363526072016,0.14201118963030288,True
+swis,lbw,Environmental - Supplemental,Supplemental Health,314,0.07369592703419221,0.14087976066116004,0.14087976066116004,False
+drink,haz,Environmental - Supplemental,Environmental - Supplemental,319,-0.07977439227005842,-0.13993795726352423,0.13993795726352423,True
+haz,iwb,Environmental - Supplemental,Environmental - Supplemental,319,0.10544261218658267,0.13965835098096915,0.13965835098096915,True
+gwthreats,copd_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,0.13928623928915074,0.12229730637803957,0.13928623928915074,False
+diesel,lbw,Environmental - Primary,Supplemental Health,314,0.13706334387905264,0.09056798898483308,0.13706334387905264,False
+pm,traffic,Environmental - Primary,Environmental - Primary,319,0.1355613180244037,-0.009585751404716814,0.1355613180244037,True
+diesel,iwb,Environmental - Primary,Environmental - Supplemental,319,0.05250481074469161,0.13553060311982648,0.13553060311982648,False
+ozone,copd_prevalence,Environmental - Primary,Existing Health Outcomes,319,-0.12520687369378353,-0.1350023675421919,0.1350023675421919,False
+traffic,pop_10_64,Environmental - Primary,Age Demographics,319,0.07759553019033993,0.13480980797605233,0.13480980797605233,False
+pest,lack_transportation,Environmental - Supplemental,Behavioral Health and Access,319,-0.07868844028681354,-0.13462634708928126,0.13462634708928126,False
+pop_und10,copd_prevalence,Age Demographics,Existing Health Outcomes,319,0.04878042543288377,0.1345029919855396,0.1345029919855396,False
+asian,othmult,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,0.10236080568386172,0.1325829934672144,0.1325829934672144,True
+housingB,pop_und10,Socioeconomic,Age Demographics,318,0.13237107802555453,-0.01556354493022532,0.13237107802555453,False
+traffic,othmult,Environmental - Primary,Racial/Ethnic Demographics,319,-0.13189796161200662,-0.0982207293697773,0.13189796161200662,False
+ling,pacisl,Socioeconomic,Racial/Ethnic Demographics,319,-0.05556134887953922,-0.1318682231546273,0.1318682231546273,False
+drink,othmult,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.017172686769068746,-0.13153027244596255,0.13153027244596255,False
+SmATS,housing_insecurity,Environmental - Supplemental,Behavioral Health and Access,319,0.031938819285938724,0.13145849073027782,0.13145849073027782,False
+drink,hisp,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.12997397541361486,0.07855567716746972,0.12997397541361486,False
+haz,food_insecurity,Environmental - Supplemental,Behavioral Health and Access,319,0.12978281138219525,0.12353866361981627,0.12978281138219525,False
+housingB,lbw,Socioeconomic,Supplemental Health,314,0.06679935719335665,0.12972918602531178,0.12972918602531178,False
+pest,food_insecurity,Environmental - Supplemental,Behavioral Health and Access,319,-0.07450491480863286,-0.12959575037123566,0.12959575037123566,False
+haz,unemp,Environmental - Supplemental,Socioeconomic,319,0.11455121177579321,0.12761060246902753,0.12761060246902753,False
+unemp,pop_10_64,Socioeconomic,Age Demographics,319,0.12438614926982221,0.1273225522402036,0.1273225522402036,False
+cleanups,asian,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.10945527721555985,-0.12683787205494074,0.12683787205494074,False
+swis,adult_asthma_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,-0.013787277408197674,0.1264994027053572,0.1264994027053572,False
+iwb,amind,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.03249221729028375,0.12642957235655605,0.12642957235655605,False
+SmATS,amind,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.12598904437177794,0.08457962785007131,0.12598904437177794,False
+edu,asian,Socioeconomic,Racial/Ethnic Demographics,319,-0.12485976819878723,-0.05284933151640955,0.12485976819878723,False
+swis,amind,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.08995115707097974,0.12444191146623024,0.12444191146623024,False
+ling,pop_ov64,Socioeconomic,Age Demographics,319,-0.12407500596708189,-0.12247746650030414,0.12407500596708189,False
+SmATS,pacisl,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.08035972490423907,0.12398517497907395,0.12398517497907395,False
+haz,hisp,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.09224051855184255,0.12336784462272374,0.12336784462272374,False
+iwb,pop_ov64,Environmental - Supplemental,Age Demographics,319,-0.09115569662646911,-0.12262830072597479,0.12262830072597479,False
+lead,swis,Environmental - Supplemental,Environmental - Supplemental,314,0.12228470523194097,0.11365057104831999,0.12228470523194097,True
+SmATS,lack_health_insurance,Environmental - Supplemental,Behavioral Health and Access,319,0.018935161693388908,0.12226244794527845,0.12226244794527845,False
+SmATS,lack_transportation,Environmental - Supplemental,Behavioral Health and Access,319,0.035482715131326906,0.12138759528564068,0.12138759528564068,False
+diesel,lead,Environmental - Primary,Environmental - Supplemental,314,-0.12073942664625775,0.028178778073977603,0.12073942664625775,False
+pop_10_64,white,Age Demographics,Racial/Ethnic Demographics,319,-0.1200634590257121,-0.11202513091885197,0.1200634590257121,False
+unemp,lbw,Socioeconomic,Supplemental Health,314,0.11966071161841244,0.08052397183757012,0.11966071161841244,False
+SmATS,unemp,Environmental - Supplemental,Socioeconomic,319,0.0542510102036738,0.1193739727760281,0.1193739727760281,False
+pop_und10,lack_transportation,Age Demographics,Behavioral Health and Access,319,0.11825361434446788,0.0606218995097322,0.11825361434446788,False
+haz,smoking_prevalence,Environmental - Supplemental,Behavioral Health and Access,319,0.11776972065445722,0.099565932575894,0.11776972065445722,False
+drink,cvd,Environmental - Supplemental,Supplemental Health,319,0.07935245447703188,0.1177367376143311,0.1177367376143311,False
+iwb,lbw,Environmental - Supplemental,Supplemental Health,314,0.09875121461903089,0.11595046867061075,0.11595046867061075,False
+drink,copd_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,0.07667936829476728,0.11581480115784079,0.11581480115784079,False
+SmATS,hisp,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.014989069429714107,0.11525944995449307,0.11525944995449307,False
+ling,adult_asthma_prevalence,Socioeconomic,Existing Health Outcomes,319,-0.026199430179264543,-0.11522672660759774,0.11522672660759774,False
+pop_und10,lbw,Age Demographics,Supplemental Health,314,0.03376631498265903,0.11466953271080606,0.11466953271080606,False
+pest,drink,Environmental - Supplemental,Environmental - Supplemental,319,0.04860498892979014,0.1142984609675737,0.1142984609675737,True
+pm,pop_10_64,Environmental - Primary,Age Demographics,319,0.08337943402565787,0.11347791313742898,0.11347791313742898,False
+pop_und10,obesity_prevalence,Age Demographics,Existing Health Outcomes,319,0.11256188456560141,0.03876493810008906,0.11256188456560141,False
+pest,lbw,Environmental - Supplemental,Supplemental Health,314,-0.04512341886466388,-0.11155803405971519,0.11155803405971519,False
+diesel,ling,Environmental - Primary,Socioeconomic,319,0.03313149596350815,0.11147705032167776,0.11147705032167776,False
+pop_10_64,asian,Age Demographics,Racial/Ethnic Demographics,319,-0.059869999334925914,-0.1109724332938819,0.1109724332938819,False
+traffic,cvd,Environmental - Primary,Supplemental Health,319,0.11020612209555933,0.00538918186281998,0.11020612209555933,False
+housingB,pacisl,Socioeconomic,Racial/Ethnic Demographics,318,-0.05013782189256941,-0.10679491346363634,0.10679491346363634,False
+SmATS,white,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.07770571650106231,0.10643470108853023,0.10643470108853023,False
+lead,gwthreats,Environmental - Supplemental,Environmental - Supplemental,314,-0.0625142644428819,0.10637073481252396,0.10637073481252396,True
+RSEIhaz,pop_und10,Environmental - Primary,Age Demographics,319,0.043589233150478295,-0.10601551733501428,0.10601551733501428,False
+ozone,ling,Environmental - Primary,Socioeconomic,319,-0.029450007228354683,0.1057322193732366,0.1057322193732366,False
+adult_asthma_prevalence,lbw,Existing Health Outcomes,Supplemental Health,314,-0.1041442710039813,-0.07533112291800245,0.1041442710039813,False
+swis,pacisl,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.02862839510920241,0.10292476647519576,0.10292476647519576,False
+gwthreats,lbw,Environmental - Supplemental,Supplemental Health,314,0.1020931205338667,0.03968761012724513,0.1020931205338667,False
+pop_und10,pop_ov64,Age Demographics,Age Demographics,319,-0.1000807462539493,0.01188505375552414,0.1000807462539493,True
+SmATS,diabetes,Environmental - Supplemental,Existing Health Outcomes,319,-0.026522411008107778,-0.09981061380341694,0.09981061380341694,False
+haz,copd_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,-0.04437292828013091,-0.09975518563686048,0.09975518563686048,False
+drink,white,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.09021924577055557,-0.09942464496160786,0.09942464496160786,False
+SmATS,pop_ov64,Environmental - Supplemental,Age Demographics,319,-0.043098319063846265,-0.09851845211470311,0.09851845211470311,False
+traffic,black,Environmental - Primary,Racial/Ethnic Demographics,319,0.09041632584216663,0.09822581038955783,0.09822581038955783,False
+traffic,pop_und10,Environmental - Primary,Age Demographics,319,0.09795801561381871,0.04366209210517082,0.09795801561381871,False
+cleanups,edu,Environmental - Supplemental,Socioeconomic,319,-0.00487023159085066,0.09750727820840947,0.09750727820840947,False
+cleanups,unemp,Environmental - Supplemental,Socioeconomic,319,0.09727869304714054,0.08603464444265065,0.09727869304714054,False
+SmATS,copd_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,0.09721857181827939,0.02902107684303851,0.09721857181827939,False
+swis,pop_10_64,Environmental - Supplemental,Age Demographics,319,0.09674647792206717,0.054733235812010686,0.09674647792206717,False
+gwthreats,ling,Environmental - Supplemental,Socioeconomic,319,-0.0964355947673908,-0.06578907430572854,0.0964355947673908,False
+SmATS,lbw,Environmental - Supplemental,Supplemental Health,314,0.09452131270144983,-0.012845516575211713,0.09452131270144983,False
+SmATS,black,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.0429098750952534,0.09437457380465417,0.09437457380465417,False
+drink,pov,Environmental - Supplemental,Socioeconomic,319,-0.059861647719808266,-0.09364594060121434,0.09364594060121434,False
+pest,copd_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,0.09294893210323912,-0.045346214608092024,0.09294893210323912,False
+traffic,lead,Environmental - Primary,Environmental - Supplemental,314,0.09285100070088413,0.04771750095207086,0.09285100070088413,False
+pop_und10,adult_asthma_prevalence,Age Demographics,Existing Health Outcomes,319,-0.009424521059249775,-0.09283483836392768,0.09283483836392768,False
+gwthreats,white,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.0023139832515822693,-0.09172560069561261,0.09172560069561261,False
+traffic,adult_asthma_prevalence,Environmental - Primary,Existing Health Outcomes,319,0.09144692540503355,0.06286190897210428,0.09144692540503355,False
+pest,white,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.09072815739518211,0.06637582156437496,0.09072815739518211,False
+drink,black,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.09024329233066218,-0.029923752092555888,0.09024329233066218,False
+haz,lbw,Environmental - Supplemental,Supplemental Health,314,0.089168607863795,0.003461504323045977,0.089168607863795,False
+pacisl,lbw,Racial/Ethnic Demographics,Supplemental Health,314,0.02271312466719634,0.08870689469020047,0.08870689469020047,False
+SmATS,cvd,Environmental - Supplemental,Supplemental Health,319,-0.08824229343319971,-0.03321702344693108,0.08824229343319971,False
+pacisl,othmult,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,0.08821650896904329,0.05725647861929181,0.08821650896904329,True
+cleanups,ling,Environmental - Supplemental,Socioeconomic,319,-0.0881362241765186,-0.07654367890007342,0.0881362241765186,False
+cleanups,pop_10_64,Environmental - Supplemental,Age Demographics,319,0.0864065075071923,0.0015343416793920427,0.0864065075071923,False
+drink,housingB,Environmental - Supplemental,Socioeconomic,318,-0.029422595948631218,-0.08631462443852551,0.08631462443852551,False
+amind,copd_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,0.050451311499023405,0.08598977947548161,0.08598977947548161,False
+pest,swis,Environmental - Supplemental,Environmental - Supplemental,319,0.01833710424303479,0.08468630606658717,0.08468630606658717,True
+SmATS,food_insecurity,Environmental - Supplemental,Behavioral Health and Access,319,0.01644495402149385,0.08383488832304946,0.08383488832304946,False
+traffic,pest,Environmental - Primary,Environmental - Supplemental,319,-0.025889442274738574,0.08294376928714343,0.08294376928714343,False
+pm,cleanups,Environmental - Primary,Environmental - Supplemental,319,-0.080498527388411,0.022593135145738318,0.080498527388411,False
+pest,cleanups,Environmental - Supplemental,Environmental - Supplemental,319,-0.02981416585144553,-0.08017442773626235,0.08017442773626235,True
+drink,lack_health_insurance,Environmental - Supplemental,Behavioral Health and Access,319,0.07987603572713146,0.029576541865700155,0.07987603572713146,False
+pm,SmATS,Environmental - Primary,Environmental - Supplemental,319,0.04093045808784109,0.07932034763199552,0.07932034763199552,False
+cleanups,pop_ov64,Environmental - Supplemental,Age Demographics,319,-0.07852703405383525,-0.05832017661865026,0.07852703405383525,False
+amind,lbw,Racial/Ethnic Demographics,Supplemental Health,314,0.02683588306232485,0.07820501114177263,0.07820501114177263,False
+SmATS,ling,Environmental - Supplemental,Socioeconomic,319,-0.061396626726596314,-0.07811685322583226,0.07811685322583226,False
+haz,pacisl,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.022258745466499395,0.07787164470237527,0.07787164470237527,False
+SmATS,edu,Environmental - Supplemental,Socioeconomic,319,0.015355813765726353,0.07737539461887867,0.07737539461887867,False
+asian,diabetes,Racial/Ethnic Demographics,Existing Health Outcomes,319,0.04193396796401059,0.07704282270503708,0.07704282270503708,False
+drink,iwb,Environmental - Supplemental,Environmental - Supplemental,319,0.054680949194467914,0.07550457953422413,0.07550457953422413,True
+drink,cleanups,Environmental - Supplemental,Environmental - Supplemental,319,-0.011315359974950544,-0.07527148281212923,0.07527148281212923,True
+cleanups,othmult,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.015710431227700966,-0.0749432420747087,0.0749432420747087,False
+asian,cvd,Racial/Ethnic Demographics,Supplemental Health,319,-0.07378986793880256,-0.04390563473551005,0.07378986793880256,False
+diesel,cvd,Environmental - Primary,Supplemental Health,319,0.07299060640590162,0.0480757983294984,0.07299060640590162,False
+unemp,pacisl,Socioeconomic,Racial/Ethnic Demographics,319,0.03314758632627889,0.07244001760600872,0.07244001760600872,False
+pest,pov,Environmental - Supplemental,Socioeconomic,319,-0.025265770475150988,-0.07224384846241955,0.07224384846241955,False
+drink,lead,Environmental - Supplemental,Environmental - Supplemental,314,-0.06966788625775931,-0.072104076020584,0.072104076020584,True
+black,asian,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,-0.0718153658698493,-0.004323469645450105,0.0718153658698493,True
+iwb,pacisl,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.07156179384887033,0.04781521676010629,0.07156179384887033,False
+traffic,asian,Environmental - Primary,Racial/Ethnic Demographics,319,-0.0714371819804723,0.018076487470749913,0.0714371819804723,False
+ozone,amind,Environmental - Primary,Racial/Ethnic Demographics,319,-0.02185515783515829,-0.0699913361976922,0.0699913361976922,False
+diesel,diabetes,Environmental - Primary,Existing Health Outcomes,319,0.06967748680222123,-0.022523045209063397,0.06967748680222123,False
+drink,pacisl,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.06860744134119895,-0.030257967813043248,0.06860744134119895,False
+cleanups,cvd,Environmental - Supplemental,Supplemental Health,319,-0.0037697522486594775,0.06795317187608194,0.06795317187608194,False
+pov,amind,Socioeconomic,Racial/Ethnic Demographics,319,0.04396580420866576,0.06779464131092676,0.06779464131092676,False
+haz,cvd,Environmental - Supplemental,Supplemental Health,319,0.026257967154114308,-0.0674844569210772,0.0674844569210772,False
+lead,pacisl,Environmental - Supplemental,Racial/Ethnic Demographics,314,0.06706574956686538,0.003019208114974324,0.06706574956686538,False
+pop_und10,othmult,Age Demographics,Racial/Ethnic Demographics,319,0.0666982744418666,0.00892426985707313,0.0666982744418666,False
+gwthreats,pacisl,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.06667434802798884,0.06161454835547816,0.06667434802798884,False
+drink,edu,Environmental - Supplemental,Socioeconomic,319,0.06659050966908596,0.0662347258444897,0.06659050966908596,False
+SmATS,othmult,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.05283957677175538,-0.06652789206787114,0.06652789206787114,False
+white,adult_asthma_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,0.06602873085499915,0.038991665817231125,0.06602873085499915,False
+drink,swis,Environmental - Supplemental,Environmental - Supplemental,319,0.03388630675604346,0.0654157414794135,0.0654157414794135,True
+haz,white,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.027999756920321157,0.06512259224812407,0.06512259224812407,False
+haz,othmult,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.06487117300472223,-0.043034901862680046,0.06487117300472223,False
+ozone,traffic,Environmental - Primary,Environmental - Primary,319,0.04015043445448491,0.06483002602472349,0.06483002602472349,True
+pest,amind,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.012355282263500807,-0.06381055263486433,0.06381055263486433,False
+drink,amind,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.06154298451893886,-0.06213309762105166,0.06213309762105166,False
+ozone,white,Environmental - Primary,Racial/Ethnic Demographics,319,0.01724416071027075,-0.06171742705982607,0.06171742705982607,False
+hisp,pacisl,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,-0.06135289341862155,-0.034143210780173926,0.06135289341862155,True
+pop_ov64,asian,Age Demographics,Racial/Ethnic Demographics,319,-0.00227451072432492,0.06128795430429072,0.06128795430429072,False
+drink,SmATS,Environmental - Supplemental,Environmental - Supplemental,319,-0.05981867532407217,-0.06106013406513731,0.06106013406513731,True
+routine_checkup,lbw,Behavioral Health and Access,Supplemental Health,314,-0.05062215412198288,-0.05989759650404602,0.05989759650404602,False
+pacisl,cvd,Racial/Ethnic Demographics,Supplemental Health,319,0.058791831856369096,0.05127827131705944,0.058791831856369096,False
+pop_10_64,pacisl,Age Demographics,Racial/Ethnic Demographics,319,0.0168074646194447,-0.05878447461006025,0.05878447461006025,False
+cleanups,lbw,Environmental - Supplemental,Supplemental Health,314,0.058557773958064545,0.0330798134972386,0.058557773958064545,False
+pest,diabetes,Environmental - Supplemental,Existing Health Outcomes,319,0.057831158937565304,-0.052890283421982154,0.057831158937565304,False
+pest,othmult,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.023603867032774305,0.05756799722114468,0.05756799722114468,False
+unemp,amind,Socioeconomic,Racial/Ethnic Demographics,319,-0.05706868122237301,-0.035077007747254224,0.05706868122237301,False
+drink,ling,Environmental - Supplemental,Socioeconomic,319,0.048915139448786366,0.056984408348508354,0.056984408348508354,False
+pop_und10,amind,Age Demographics,Racial/Ethnic Demographics,319,-0.056964487742526215,-0.04253509962923512,0.056964487742526215,False
+swis,ling,Environmental - Supplemental,Socioeconomic,319,0.0566665690855729,0.04554229129278529,0.0566665690855729,False
+swis,pop_und10,Environmental - Supplemental,Age Demographics,319,0.05660484265196354,0.025303544611297295,0.05660484265196354,False
+diesel,amind,Environmental - Primary,Racial/Ethnic Demographics,319,0.014254135103645855,0.05653869808813991,0.05653869808813991,False
+drink,lbw,Environmental - Supplemental,Supplemental Health,314,-0.05557243298197879,-0.016096314024056164,0.05557243298197879,False
+pest,unemp,Environmental - Supplemental,Socioeconomic,319,0.014846034744126881,0.05551673057790079,0.05551673057790079,False
+white,pacisl,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,-0.05524990358262775,0.0010977418872507166,0.05524990358262775,True
+pop_ov64,amind,Age Demographics,Racial/Ethnic Demographics,319,0.008180883262612088,0.05489642013173452,0.05489642013173452,False
+edu,amind,Socioeconomic,Racial/Ethnic Demographics,319,-0.019080993141306707,0.0544607263132798,0.0544607263132798,False
+edu,pop_10_64,Socioeconomic,Age Demographics,319,0.0351709551531763,0.05366689528159012,0.05366689528159012,False
+traffic,drink,Environmental - Primary,Environmental - Supplemental,319,-0.05281276766000879,-0.04979873310080149,0.05281276766000879,False
+pop_und10,pacisl,Age Demographics,Racial/Ethnic Demographics,319,0.03157763479346138,0.05221490526416534,0.05221490526416534,False
+traffic,pacisl,Environmental - Primary,Racial/Ethnic Demographics,319,0.05099816248072309,-0.016843236364916005,0.05099816248072309,False
+pacisl,adult_asthma_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,0.050636582883858465,0.014440760465218876,0.050636582883858465,False
+lead,haz,Environmental - Supplemental,Environmental - Supplemental,314,-0.05051020713855682,0.014405805837211762,0.05051020713855682,True
+pov,pop_und10,Socioeconomic,Age Demographics,319,0.02105327384451649,-0.04956639833214259,0.04956639833214259,False
+amind,othmult,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,0.049092325597813805,0.025710927093019986,0.049092325597813805,True
+pacisl,obesity_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,0.013959812725172454,-0.04808926916295355,0.04808926916295355,False
+traffic,amind,Environmental - Primary,Racial/Ethnic Demographics,319,0.04804595484545843,0.02639491698545338,0.04804595484545843,False
+traffic,lbw,Environmental - Primary,Supplemental Health,314,0.025797828433943265,0.04767383988811269,0.04767383988811269,False
+amind,smoking_prevalence,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.0032003170105316223,0.04737559634068559,0.04737559634068559,False
+cleanups,diabetes,Environmental - Supplemental,Existing Health Outcomes,319,-0.03636996352447125,0.04705940913966132,0.04705940913966132,False
+drink,obesity_prevalence,Environmental - Supplemental,Existing Health Outcomes,319,0.03428308325354661,0.04687854935179277,0.04687854935179277,False
+pest,ling,Environmental - Supplemental,Socioeconomic,319,-0.04546235929646377,0.009345414986952622,0.04546235929646377,False
+drink,unemp,Environmental - Supplemental,Socioeconomic,319,0.0007786496430890679,0.04457111475235898,0.04457111475235898,False
+ozone,pacisl,Environmental - Primary,Racial/Ethnic Demographics,319,-0.04414341908278469,0.03561859712623047,0.04414341908278469,False
+hisp,amind,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,-0.04345071040026712,0.02497743526787516,0.04345071040026712,True
+lead,amind,Environmental - Supplemental,Racial/Ethnic Demographics,314,-0.002134653779431426,0.04343518090391646,0.04343518090391646,False
+pm,haz,Environmental - Primary,Environmental - Supplemental,319,-0.04247520957450701,0.011611888856527659,0.04247520957450701,False
+pacisl,smoking_prevalence,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.04225337301738533,0.015209914168478616,0.04225337301738533,False
+amind,lack_health_insurance,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.032415933905220344,0.041243052001856045,0.041243052001856045,False
+pop_10_64,lbw,Age Demographics,Supplemental Health,314,0.00038259899650427374,-0.04080846740837142,0.04080846740837142,False
+adult_asthma_prevalence,diabetes,Existing Health Outcomes,Existing Health Outcomes,319,0.039261528827350956,-0.0037589669245267623,0.039261528827350956,True
+unemp,pop_und10,Socioeconomic,Age Demographics,319,0.022418294112943604,0.039190856588277534,0.039190856588277534,False
+black,amind,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,-0.039142998857296864,0.014689098187925497,0.039142998857296864,True
+ozone,diabetes,Environmental - Primary,Existing Health Outcomes,319,-0.024671613787493375,0.03870787923064192,0.03870787923064192,False
+asian,pacisl,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,-0.018934205938187818,0.0382237147908795,0.0382237147908795,True
+pop_ov64,pacisl,Age Demographics,Racial/Ethnic Demographics,319,-0.038222727141280374,0.0009383300028315039,0.038222727141280374,False
+pm,pacisl,Environmental - Primary,Racial/Ethnic Demographics,319,0.03698784285192044,0.005687039817141421,0.03698784285192044,False
+amind,housing_insecurity,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.036861323276016246,0.021042906066265944,0.036861323276016246,False
+drink,smoking_prevalence,Environmental - Supplemental,Behavioral Health and Access,319,-0.01785830904142085,-0.03678053063378222,0.03678053063378222,False
+drink,pop_und10,Environmental - Supplemental,Age Demographics,319,0.03615710830719221,0.007794169511941661,0.03615710830719221,False
+pop_10_64,othmult,Age Demographics,Racial/Ethnic Demographics,319,-0.009516002063382484,-0.036085924174535745,0.036085924174535745,False
+white,amind,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,0.036032680872562034,0.00518493976457518,0.036032680872562034,True
+pm,amind,Environmental - Primary,Racial/Ethnic Demographics,319,-0.0014938356694571685,0.035856000150098925,0.035856000150098925,False
+RSEIhaz,amind,Environmental - Primary,Racial/Ethnic Demographics,319,-0.024300307003489632,0.035403116867308,0.035403116867308,False
+pop_ov64,othmult,Age Demographics,Racial/Ethnic Demographics,319,-0.030421167361806587,0.03468421668429786,0.03468421668429786,False
+ling,amind,Socioeconomic,Racial/Ethnic Demographics,319,-0.03407068577306398,-0.028847282812872382,0.03407068577306398,False
+amind,cvd,Racial/Ethnic Demographics,Supplemental Health,319,-0.03383611225963433,0.009274521457985187,0.03383611225963433,False
+diesel,pest,Environmental - Primary,Environmental - Supplemental,319,-0.03252268242553885,-0.027349534026991217,0.03252268242553885,False
+edu,pacisl,Socioeconomic,Racial/Ethnic Demographics,319,0.03219482546472038,-0.010097936584161015,0.03219482546472038,False
+pacisl,lack_transportation,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.017228516336216845,0.031982891607414195,0.031982891607414195,False
+ozone,lbw,Environmental - Primary,Supplemental Health,314,-0.03183181604174398,0.004953536490844045,0.03183181604174398,False
+traffic,diabetes,Environmental - Primary,Existing Health Outcomes,319,0.03114477307818995,-0.0031978509444483562,0.03114477307818995,False
+amind,food_insecurity,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.02985210058063076,0.030975036217656345,0.030975036217656345,False
+pest,housingB,Environmental - Supplemental,Socioeconomic,318,-0.0032932245560575646,0.03028850019162049,0.03028850019162049,False
+cleanups,white,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.0013026626045920964,-0.030266244670374025,0.030266244670374025,False
+pacisl,copd_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,0.01971147908190604,-0.03014541748453534,0.03014541748453534,False
+cleanups,pop_und10,Environmental - Supplemental,Age Demographics,319,-0.02975403724968429,0.024682737069724698,0.02975403724968429,False
+pop_10_64,cvd,Age Demographics,Supplemental Health,319,0.01781321804295284,-0.029632516407539482,0.029632516407539482,False
+amind,asian,Racial/Ethnic Demographics,Racial/Ethnic Demographics,319,-0.028849269371854305,0.023804697170243493,0.028849269371854305,True
+amind,diabetes,Racial/Ethnic Demographics,Existing Health Outcomes,319,-0.014674564454659486,0.028755592501924446,0.028755592501924446,False
+haz,edu,Environmental - Supplemental,Socioeconomic,319,0.02725454172588348,-0.01090945993975755,0.02725454172588348,False
+pacisl,food_insecurity,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.01756888260511516,0.02725062606106491,0.02725062606106491,False
+pacisl,routine_checkup,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.026759348708155717,-0.008377642895450494,0.026759348708155717,False
+amind,adult_asthma_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,0.022528726587129323,0.026248084635071722,0.026248084635071722,False
+othmult,adult_asthma_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,-0.0261498422889013,-0.02410437036876481,0.0261498422889013,False
+gwthreats,diabetes,Environmental - Supplemental,Existing Health Outcomes,319,-0.02036552943462007,0.025646177627417294,0.025646177627417294,False
+pacisl,lack_health_insurance,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.0013413210441035818,0.025521624182945582,0.025521624182945582,False
+diesel,pacisl,Environmental - Primary,Racial/Ethnic Demographics,319,-0.006301481850131297,0.02490454006663591,0.02490454006663591,False
+amind,lack_transportation,Racial/Ethnic Demographics,Behavioral Health and Access,319,-0.01559940922101521,0.02439627739697277,0.02439627739697277,False
+pop_10_64,amind,Age Demographics,Racial/Ethnic Demographics,319,0.02397658414785219,-0.013097808118518102,0.02397658414785219,False
+pov,pacisl,Socioeconomic,Racial/Ethnic Demographics,319,0.0037048459781567514,0.023430702680509508,0.023430702680509508,False
+pm,pop_und10,Environmental - Primary,Age Demographics,319,0.023380436937639002,0.018985393384415072,0.023380436937639002,False
+pop_ov64,lbw,Age Demographics,Supplemental Health,314,-0.023324191170357368,-0.01505483126246526,0.023324191170357368,False
+drink,food_insecurity,Environmental - Supplemental,Behavioral Health and Access,319,0.022458703732123542,-0.0011329630459151778,0.022458703732123542,False
+pest,pop_und10,Environmental - Supplemental,Age Demographics,319,-0.008101836679056026,-0.022104718626873382,0.022104718626873382,False
+pacisl,housing_insecurity,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.021598961219380975,0.019914193167072762,0.021598961219380975,False
+pest,pacisl,Environmental - Supplemental,Racial/Ethnic Demographics,319,0.013717147065906403,0.02148762843299754,0.02148762843299754,False
+pacisl,diabetes,Racial/Ethnic Demographics,Existing Health Outcomes,319,0.020337667458934578,-0.014052989216343518,0.020337667458934578,False
+iwb,SmATS,Environmental - Supplemental,Environmental - Supplemental,319,-0.02030298128932942,0.017842698845726625,0.02030298128932942,True
+pest,haz,Environmental - Supplemental,Environmental - Supplemental,319,-0.019413278531732945,0.004697989765233803,0.019413278531732945,True
+drink,housing_insecurity,Environmental - Supplemental,Behavioral Health and Access,319,0.01922127243211951,-0.0010890980155526808,0.01922127243211951,False
+drink,asian,Environmental - Supplemental,Racial/Ethnic Demographics,319,-0.0190983218077565,0.01080228202723735,0.0190983218077565,False
+lead,pop_10_64,Environmental - Supplemental,Age Demographics,314,0.018100841751806172,0.005601578589703601,0.018100841751806172,False
+drink,gwthreats,Environmental - Supplemental,Environmental - Supplemental,319,0.017544663012913582,0.012385218368457658,0.017544663012913582,True
+drink,lack_transportation,Environmental - Supplemental,Behavioral Health and Access,319,0.004129086896328417,-0.017169613220938688,0.017169613220938688,False
+diesel,drink,Environmental - Primary,Environmental - Supplemental,319,-0.016211842432159174,0.015353778201501269,0.016211842432159174,False
+amind,routine_checkup,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.006409785838497405,0.016196835373300644,0.016196835373300644,False
+traffic,copd_prevalence,Environmental - Primary,Existing Health Outcomes,319,0.014887871527747813,0.004020417694779445,0.014887871527747813,False
+pest,iwb,Environmental - Supplemental,Environmental - Supplemental,319,-0.006759433415484253,0.014432802952564217,0.014432802952564217,True
+ling,pop_10_64,Socioeconomic,Age Demographics,319,0.0019453847517181184,0.014363769451454355,0.014363769451454355,False
+RSEIhaz,pacisl,Environmental - Primary,Racial/Ethnic Demographics,319,-0.013972688549052741,-0.008107301295005621,0.013972688549052741,False
+iwb,pop_10_64,Environmental - Supplemental,Age Demographics,319,0.013309135594049564,0.009187918620153007,0.013309135594049564,False
+housingB,amind,Socioeconomic,Racial/Ethnic Demographics,318,0.0026854004288189236,0.008453132910294996,0.008453132910294996,False
+amind,obesity_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,-0.007996890643452072,0.007766360459507948,0.007996890643452072,False

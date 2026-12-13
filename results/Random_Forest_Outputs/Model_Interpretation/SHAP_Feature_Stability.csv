@@ -1,0 +1,30 @@
+Model,Variable,Feature_Label,Mean_Fold_Rank,Std_Fold_Rank,Best_Rank,Worst_Rank,Top_3_Folds
+S0_Socioeconomic,edu,Low educational attainment,1.0,0.0,1.0,1.0,5
+S0_Socioeconomic,pov,Poverty,2.4,0.8944271909999159,2.0,4.0,4
+S0_Socioeconomic,ling,Linguistic isolation,3.8,1.0954451150103324,3.0,5.0,3
+S0_Socioeconomic,unemp,Unemployment,3.8,1.3038404810405297,2.0,5.0,2
+S0_Socioeconomic,housingB,Housing burden,4.0,0.7071067811865475,3.0,5.0,1
+S2_Combined,edu,Low educational attainment,1.4,0.5477225575051662,1.0,2.0,5
+S2_Combined,pm,PM2.5,2.2,1.6431676725154984,1.0,5.0,4
+S2_Combined,RSEIhaz,Toxic chemical exposure,3.2,0.8366600265340756,2.0,4.0,3
+S2_Combined,ozone,Ozone,4.4,1.6733200530681511,3.0,7.0,2
+S2_Combined,diesel,Diesel particulate matter,5.4,2.3021728866442674,3.0,9.0,1
+S2_Combined,ling,Linguistic isolation,6.0,1.8708286933869707,4.0,8.0,0
+S2_Combined,pov,Poverty,6.2,0.44721359549995787,6.0,7.0,0
+S2_Combined,unemp,Unemployment,8.4,1.140175425099138,7.0,10.0,0
+S2_Combined,housingB,Housing burden,8.6,1.5165750888103102,7.0,10.0,0
+S2_Combined,traffic,Traffic exposure,9.2,0.8366600265340755,8.0,10.0,0
+S3_Expanded_Environmental,edu,Low educational attainment,1.6,0.5477225575051661,1.0,2.0,5
+S3_Expanded_Environmental,pm,PM2.5,1.6,0.8944271909999159,1.0,3.0,5
+S3_Expanded_Environmental,RSEIhaz,Toxic chemical exposure,3.8,1.9235384061671346,2.0,7.0,3
+S3_Expanded_Environmental,ozone,Ozone,5.0,2.0,3.0,8.0,1
+S3_Expanded_Environmental,iwb,Impaired water bodies,5.6,2.5099800796022262,4.0,10.0,0
+S3_Expanded_Environmental,lead,Lead exposure,5.8,0.8366600265340756,5.0,7.0,0
+S3_Expanded_Environmental,diesel,Diesel particulate matter,7.6,4.219004621945797,3.0,14.0,1
+S3_Expanded_Environmental,gwthreats,Groundwater threats,8.8,1.9235384061671346,6.0,11.0,0
+S3_Expanded_Environmental,ling,Linguistic isolation,9.0,2.7386127875258306,6.0,13.0,0
+S3_Expanded_Environmental,swis,Solid waste sites,9.0,1.5811388300841898,7.0,11.0,0
+S3_Expanded_Environmental,pov,Poverty,9.2,1.3038404810405297,8.0,11.0,0
+S3_Expanded_Environmental,traffic,Traffic exposure,12.4,0.5477225575051662,12.0,13.0,0
+S3_Expanded_Environmental,unemp,Unemployment,12.6,1.140175425099138,11.0,14.0,0
+S3_Expanded_Environmental,housingB,Housing burden,13.0,1.4142135623730951,11.0,14.0,0

@@ -1,0 +1,10 @@
+Directory,Workstream,Available
+Cleaned_Data,Data Engineering,True
+EDA_Outputs,Exploratory Analysis,True
+Modeling_Handoff,Modeling Methodology,True
+Spatial_Framework,Spatial Validation,True
+Random_Forest_Outputs,Random Forest and SHAP,True
+Spatial_Econometrics_Outputs,Spatial Econometrics,True
+03_outputs,Spatial Hotspot Analysis,False
+04_outputs,Peer Tract Clustering,False
+05_outputs,OLS Regression,False

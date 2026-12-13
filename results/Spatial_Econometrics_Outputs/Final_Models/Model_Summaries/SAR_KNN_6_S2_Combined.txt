@@ -1,0 +1,33 @@
+REGRESSION RESULTS
+------------------
+
+SUMMARY OF OUTPUT: MAXIMUM LIKELIHOOD SPATIAL LAG (METHOD = ORD)
+------------------------------------------------------------------------------------
+Data set            :     unknown
+Weights matrix      :       KNN_6
+Dependent Variable  :      asthma                Number of Observations:         318
+Mean dependent var  :     32.4621                Number of Variables   :          12
+S.D. dependent var  :     16.6022                Degrees of Freedom    :         306
+Pseudo R-squared    :      0.9583
+Spatial Pseudo R-squared:  0.7946
+Log likelihood      :   -877.2004
+Sigma-square ML     :     11.5802                Akaike info criterion :    1778.401
+S.E of regression   :      3.4030                Schwarz criterion     :    1823.545
+
+------------------------------------------------------------------------------------
+            Variable     Coefficient       Std.Error     z-Statistic     Probability
+------------------------------------------------------------------------------------
+            CONSTANT         2.61374         0.55459         4.71293         0.00000
+               ozone         0.16928         0.23230         0.72873         0.46617
+                  pm         0.07007         0.44797         0.15642         0.87570
+              diesel         0.04436         0.20996         0.21127         0.83268
+             traffic        -0.28084         0.20051        -1.40062         0.16133
+             RSEIhaz        -0.06667         0.44069        -0.15128         0.87976
+                 edu         1.22060         0.36728         3.32330         0.00089
+                ling        -0.02099         0.29710        -0.07065         0.94368
+                 pov         0.92355         0.36371         2.53922         0.01111
+               unemp         0.04188         0.22671         0.18475         0.85343
+            housingB        -0.22883         0.28540        -0.80177         0.42269
+            W_asthma         0.91794         0.01619        56.70460         0.00000
+------------------------------------------------------------------------------------
+================================ END OF REPORT =====================================

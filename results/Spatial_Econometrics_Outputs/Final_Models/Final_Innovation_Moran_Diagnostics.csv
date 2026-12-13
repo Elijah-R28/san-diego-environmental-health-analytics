@@ -1,0 +1,55 @@
+Family,Weights,Model,Residual_Type,Moran_I,Descriptive_Permutation_P
+OLS,Queen,S0_Socioeconomic,OLS residual,0.629549682150233,0.0001
+OLS,Rook,S0_Socioeconomic,OLS residual,0.6466187807908227,0.0001
+OLS,KNN_6,S0_Socioeconomic,OLS residual,0.5998354425694744,0.0001
+OLS,Queen,S1_Environmental,OLS residual,0.8761917023771065,0.0001
+OLS,Rook,S1_Environmental,OLS residual,0.892143767095948,0.0001
+OLS,KNN_6,S1_Environmental,OLS residual,0.870542448250868,0.0001
+OLS,Queen,S2_Combined,OLS residual,0.6266217490068822,0.0001
+OLS,Rook,S2_Combined,OLS residual,0.6475992685021962,0.0001
+OLS,KNN_6,S2_Combined,OLS residual,0.5979095287609778,0.0001
+OLS,Queen,SA_PM_Without_RSEI,OLS residual,0.6609260043021032,0.0001
+OLS,Rook,SA_PM_Without_RSEI,OLS residual,0.6788309284628765,0.0001
+OLS,KNN_6,SA_PM_Without_RSEI,OLS residual,0.6379427178405649,0.0001
+OLS,Queen,SB_RSEI_Without_PM,OLS residual,0.6628603463949221,0.0001
+OLS,Rook,SB_RSEI_Without_PM,OLS residual,0.6792147913816293,0.0001
+OLS,KNN_6,SB_RSEI_Without_PM,OLS residual,0.6417318416952463,0.0001
+OLS,Queen,SC_Neither_Pollutant,OLS residual,0.6465317168414049,0.0001
+OLS,Rook,SC_Neither_Pollutant,OLS residual,0.6630923594656399,0.0001
+OLS,KNN_6,SC_Neither_Pollutant,OLS residual,0.6229659317106715,0.0001
+SAR,Queen,S0_Socioeconomic,SAR structural innovation,-0.017792375104249598,0.6659
+SEM,Queen,S0_Socioeconomic,SEM filtered innovation,-0.011358995012680402,0.802
+SAR,Queen,S1_Environmental,SAR structural innovation,0.005610576960507644,0.7854
+SEM,Queen,S1_Environmental,SEM filtered innovation,-0.00681609015880022,0.9088
+SAR,Queen,S2_Combined,SAR structural innovation,-0.029742626094262717,0.419
+SEM,Queen,S2_Combined,SEM filtered innovation,-0.01785527568309951,0.6575
+SAR,Queen,SA_PM_Without_RSEI,SAR structural innovation,-0.029238657870388752,0.4279
+SEM,Queen,SA_PM_Without_RSEI,SEM filtered innovation,-0.015958686134993214,0.6986
+SAR,Queen,SB_RSEI_Without_PM,SAR structural innovation,-0.030093293869205957,0.4128
+SEM,Queen,SB_RSEI_Without_PM,SEM filtered innovation,-0.017192128159058358,0.6723
+SAR,Queen,SC_Neither_Pollutant,SAR structural innovation,-0.02963573056925757,0.4202
+SEM,Queen,SC_Neither_Pollutant,SEM filtered innovation,-0.014958099242010777,0.7221
+SAR,Rook,S0_Socioeconomic,SAR structural innovation,0.023060986493528272,0.4716
+SEM,Rook,S0_Socioeconomic,SEM filtered innovation,0.02216896466596261,0.4925
+SAR,Rook,S1_Environmental,SAR structural innovation,0.033427233215735076,0.3141
+SEM,Rook,S1_Environmental,SEM filtered innovation,0.02465821322587145,0.447
+SAR,Rook,S2_Combined,SAR structural innovation,0.013497932086570581,0.6527
+SEM,Rook,S2_Combined,SEM filtered innovation,0.018341387034882913,0.5581
+SAR,Rook,SA_PM_Without_RSEI,SAR structural innovation,0.01398502577701218,0.6428
+SEM,Rook,SA_PM_Without_RSEI,SEM filtered innovation,0.019127703724565286,0.5423
+SAR,Rook,SB_RSEI_Without_PM,SAR structural innovation,0.01278672014240146,0.6671
+SEM,Rook,SB_RSEI_Without_PM,SEM filtered innovation,0.018861747333697422,0.5481
+SAR,Rook,SC_Neither_Pollutant,SAR structural innovation,0.012259616288796538,0.6767
+SEM,Rook,SC_Neither_Pollutant,SEM filtered innovation,0.019867177129928755,0.5294
+SAR,KNN_6,S0_Socioeconomic,SAR structural innovation,-0.0005449370990216144,0.93
+SEM,KNN_6,S0_Socioeconomic,SEM filtered innovation,-1.476697414982288e-05,0.9157
+SAR,KNN_6,S1_Environmental,SAR structural innovation,0.02654971032576234,0.3126
+SEM,KNN_6,S1_Environmental,SEM filtered innovation,0.006156819910328661,0.7507
+SAR,KNN_6,S2_Combined,SAR structural innovation,-0.008652889183997666,0.8534
+SEM,KNN_6,S2_Combined,SEM filtered innovation,-0.01076039777930134,0.7947
+SAR,KNN_6,SA_PM_Without_RSEI,SAR structural innovation,-0.008341161733585623,0.8617
+SEM,KNN_6,SA_PM_Without_RSEI,SEM filtered innovation,-0.002124532411040951,0.9744
+SAR,KNN_6,SB_RSEI_Without_PM,SAR structural innovation,-0.008876282362781568,0.8485
+SEM,KNN_6,SB_RSEI_Without_PM,SEM filtered innovation,-0.010676711784060912,0.7961
+SAR,KNN_6,SC_Neither_Pollutant,SAR structural innovation,-0.008647675899325198,0.8536
+SEM,KNN_6,SC_Neither_Pollutant,SEM filtered innovation,-0.00041261486572647483,0.9259

@@ -1,0 +1,386 @@
+File,Relative_Path,Extension,Size_KB
+02_Exploratory_Analysis.ipynb,02_Exploratory_Analysis.ipynb,.ipynb,5460.21
+03_Spatial_Hotspot_Analysis.ipynb,03_Spatial_Hotspot_Analysis.ipynb,.ipynb,847.34
+04_Peer_Tract_Clustering.ipynb,04_Peer_Tract_Clustering.ipynb,.ipynb,272.77
+05_OLS_Regression.ipynb,05_OLS_Regression.ipynb,.ipynb,174.75
+06_Random_Forest_SHAP.ipynb,06_Random_Forest_SHAP.ipynb,.ipynb,3501.33
+07_Spatial_Econometrics.ipynb,07_Spatial_Econometrics.ipynb,.ipynb,2188.32
+CALENVIRO DICTIONRARY.pdf,CALENVIRO DICTIONRARY.pdf,.pdf,282.02
+CDC_PLACES_San_Diego_Cleaned.csv,Cleaned_Data/CDC_PLACES_San_Diego_Cleaned.csv,.csv,135.0
+District_8_Cleaned.csv,Cleaned_Data/District_8_Cleaned.csv,.csv,28.37
+District_8_Enriched.csv,Cleaned_Data/District_8_Enriched.csv,.csv,34.5
+District_Coverage_Report.csv,Cleaned_Data/District_Coverage_Report.csv,.csv,0.22
+Enriched_Data_Quality_Audit.csv,Cleaned_Data/Enriched_Data_Quality_Audit.csv,.csv,2.98
+Excluded_Low_Overlap_Tracts.csv,Cleaned_Data/Excluded_Low_Overlap_Tracts.csv,.csv,57.74
+Master_Data_Quality_Audit.csv,Cleaned_Data/Master_Data_Quality_Audit.csv,.csv,1.26
+Modeling_Excluded_Tracts.csv,Cleaned_Data/Modeling_Excluded_Tracts.csv,.csv,3.34
+San_Diego_Master.csv,Cleaned_Data/San_Diego_Master.csv,.csv,276.79
+San_Diego_Master.geojson,Cleaned_Data/San_Diego_Master.geojson,.geojson,3645.88
+San_Diego_Master_Enriched.csv,Cleaned_Data/San_Diego_Master_Enriched.csv,.csv,333.59
+San_Diego_Master_Enriched.geojson,Cleaned_Data/San_Diego_Master_Enriched.geojson,.geojson,3872.1
+San_Diego_Model_Ready.csv,Cleaned_Data/San_Diego_Model_Ready.csv,.csv,274.99
+San_Diego_Model_Ready_Enriched.csv,Cleaned_Data/San_Diego_Model_Ready_Enriched.csv,.csv,331.42
+Council_Districts.geojson,Council_Districts.geojson,.geojson,3894.61
+Adjusted_Environmental_Associations.png,EDA_Outputs/Adjusted_Environmental_Associations.png,.png,181.63
+Age_Demographics_Distributions.png,EDA_Outputs/Age_Demographics_Distributions.png,.png,230.04
+All_Model_VIF_Results.csv,EDA_Outputs/All_Model_VIF_Results.csv,.csv,9.39
+All_Predictor_Correlation_Pairs.csv,EDA_Outputs/All_Predictor_Correlation_Pairs.csv,.csv,109.61
+Alternative_Access_Summary.csv,EDA_Outputs/Alternative_Access_Summary.csv,.csv,0.83
+Alternative_Access_VIF.csv,EDA_Outputs/Alternative_Access_VIF.csv,.csv,5.6
+Alternative_Pollution_Summary.csv,EDA_Outputs/Alternative_Pollution_Summary.csv,.csv,0.48
+Alternative_Pollution_VIF.csv,EDA_Outputs/Alternative_Pollution_VIF.csv,.csv,1.98
+Alternative_Pollution_VIF.png,EDA_Outputs/Alternative_Pollution_VIF.png,.png,214.58
+Asthma_Geographic_Distribution.png,EDA_Outputs/Asthma_Geographic_Distribution.png,.png,479.96
+Behavioral_Health_and_Access_Distributions.png,EDA_Outputs/Behavioral_Health_and_Access_Distributions.png,.png,505.02
+Combined_Asthma_Associations.csv,EDA_Outputs/Combined_Asthma_Associations.csv,.csv,5.45
+Control_Asthma_Associations.csv,EDA_Outputs/Control_Asthma_Associations.csv,.csv,3.77
+Control_Descriptive_Statistics.csv,EDA_Outputs/Control_Descriptive_Statistics.csv,.csv,3.79
+Control_District_8_Comparison.csv,EDA_Outputs/Control_District_8_Comparison.csv,.csv,3.35
+Control_Variable_Asthma_Correlations.png,EDA_Outputs/Control_Variable_Asthma_Correlations.png,.png,255.99
+Cross_Category_Correlation_Pairs.csv,EDA_Outputs/Cross_Category_Correlation_Pairs.csv,.csv,3.29
+Demographic_Composition_Audit.csv,EDA_Outputs/Demographic_Composition_Audit.csv,.csv,0.24
+Demographic_Composition_VIF.csv,EDA_Outputs/Demographic_Composition_VIF.csv,.csv,1.52
+Demographic_VIF_Summary.csv,EDA_Outputs/Demographic_VIF_Summary.csv,.csv,0.62
+District_8_Benchmark_Report.csv,EDA_Outputs/District_8_Benchmark_Report.csv,.csv,2.11
+District_Asthma_Benchmark.png,EDA_Outputs/District_Asthma_Benchmark.png,.png,196.02
+District_Asthma_Distributions.png,EDA_Outputs/District_Asthma_Distributions.png,.png,180.42
+District_Asthma_Summary.csv,EDA_Outputs/District_Asthma_Summary.csv,.csv,0.86
+District_Burden_Rankings.png,EDA_Outputs/District_Burden_Rankings.png,.png,516.04
+District_High_Asthma_Burden.csv,EDA_Outputs/District_High_Asthma_Burden.csv,.csv,0.33
+District_Indicator_Counts.csv,EDA_Outputs/District_Indicator_Counts.csv,.csv,0.9
+District_Indicator_Means.csv,EDA_Outputs/District_Indicator_Means.csv,.csv,3.83
+District_Indicator_Medians.csv,EDA_Outputs/District_Indicator_Medians.csv,.csv,2.34
+District_Indicator_Rankings.csv,EDA_Outputs/District_Indicator_Rankings.csv,.csv,0.69
+District_Standardized_Profiles.csv,EDA_Outputs/District_Standardized_Profiles.csv,.csv,4.47
+District_Standardized_Profiles.png,EDA_Outputs/District_Standardized_Profiles.png,.png,745.82
+Environmental_Asthma_Associations.csv,EDA_Outputs/Environmental_Asthma_Associations.csv,.csv,1.76
+Environmental_Asthma_Correlations.png,EDA_Outputs/Environmental_Asthma_Correlations.png,.png,148.73
+Environmental_Descriptive_Statistics.csv,EDA_Outputs/Environmental_Descriptive_Statistics.csv,.csv,2.11
+Environmental_Distributions.png,EDA_Outputs/Environmental_Distributions.png,.png,965.16
+Environmental_District_8_Comparison.csv,EDA_Outputs/Environmental_District_8_Comparison.csv,.csv,1.45
+Environmental_Socioeconomic_Correlations.csv,EDA_Outputs/Environmental_Socioeconomic_Correlations.csv,.csv,3.2
+Environmental_Socioeconomic_Correlations.png,EDA_Outputs/Environmental_Socioeconomic_Correlations.png,.png,703.24
+Existing_Health_Outcomes_Distributions.png,EDA_Outputs/Existing_Health_Outcomes_Distributions.png,.png,349.01
+Final_Core_Model_VIF.png,EDA_Outputs/Final_Core_Model_VIF.png,.png,152.88
+Final_Feature_Decision_Register.csv,EDA_Outputs/Final_Feature_Decision_Register.csv,.csv,9.13
+Final_Model_Diagnostics.csv,EDA_Outputs/Final_Model_Diagnostics.csv,.csv,1.91
+Final_Model_Feature_Architecture.png,EDA_Outputs/Final_Model_Feature_Architecture.png,.png,545.2
+Final_Model_VIF.csv,EDA_Outputs/Final_Model_VIF.csv,.csv,10.77
+Full_Spearman_Correlation_Matrix.png,EDA_Outputs/Full_Spearman_Correlation_Matrix.png,.png,616.99
+Highest_Asthma_Rate_Tracts.csv,EDA_Outputs/Highest_Asthma_Rate_Tracts.csv,.csv,0.28
+Highly_Correlated_Predictor_Pairs.csv,EDA_Outputs/Highly_Correlated_Predictor_Pairs.csv,.csv,5.24
+Lowest_Asthma_Rate_Tracts.csv,EDA_Outputs/Lowest_Asthma_Rate_Tracts.csv,.csv,0.27
+Model_Comparison_Sample_Membership.csv,EDA_Outputs/Model_Comparison_Sample_Membership.csv,.csv,61.73
+Model_Comparison_Sample_Summary.csv,EDA_Outputs/Model_Comparison_Sample_Summary.csv,.csv,0.66
+Model_Feature_Manifest.json,EDA_Outputs/Model_Feature_Manifest.json,.json,6.53
+Model_Feature_Membership_Matrix.csv,EDA_Outputs/Model_Feature_Membership_Matrix.csv,.csv,1.67
+Model_Multicollinearity_Summary.csv,EDA_Outputs/Model_Multicollinearity_Summary.csv,.csv,1.08
+Model_Specification_VIF_Comparison.png,EDA_Outputs/Model_Specification_VIF_Comparison.png,.png,492.15
+Pearson_Correlation_Matrix.csv,EDA_Outputs/Pearson_Correlation_Matrix.csv,.csv,34.6
+Predictor_Redundancy_Summary.csv,EDA_Outputs/Predictor_Redundancy_Summary.csv,.csv,3.06
+Primary_Environmental_Correlations.csv,EDA_Outputs/Primary_Environmental_Correlations.csv,.csv,0.47
+Primary_Environmental_Correlations.png,EDA_Outputs/Primary_Environmental_Correlations.png,.png,180.69
+Primary_Environmental_vs_Asthma.png,EDA_Outputs/Primary_Environmental_vs_Asthma.png,.png,1175.43
+Primary_Model_VIF.png,EDA_Outputs/Primary_Model_VIF.png,.png,112.84
+Racial_Ethnic_Demographics_Distributions.png,EDA_Outputs/Racial_Ethnic_Demographics_Distributions.png,.png,497.82
+Repeated_Asthma_Rate_Audit.csv,EDA_Outputs/Repeated_Asthma_Rate_Audit.csv,.csv,0.33
+Socioeconomic_Adjusted_Correlations.csv,EDA_Outputs/Socioeconomic_Adjusted_Correlations.csv,.csv,2.13
+Socioeconomic_Distributions.png,EDA_Outputs/Socioeconomic_Distributions.png,.png,382.51
+Spearman_Correlation_Matrix.csv,EDA_Outputs/Spearman_Correlation_Matrix.csv,.csv,34.41
+Supplemental_Health_Distributions.png,EDA_Outputs/Supplemental_Health_Distributions.png,.png,155.34
+Target_Distribution_Analysis.png,EDA_Outputs/Target_Distribution_Analysis.png,.png,387.81
+Target_Outlier_Assessment.csv,EDA_Outputs/Target_Outlier_Assessment.csv,.csv,0.03
+Target_Variable_Summary.csv,EDA_Outputs/Target_Variable_Summary.csv,.csv,0.49
+Variable_Inventory.csv,EDA_Outputs/Variable_Inventory.csv,.csv,5.56
+Very_High_Correlation_Pairs.csv,EDA_Outputs/Very_High_Correlation_Pairs.csv,.csv,1.97
+Adjusted_Environmental_Associations.png,EDA_Outputs copy/Adjusted_Environmental_Associations.png,.png,181.63
+Age_Demographics_Distributions.png,EDA_Outputs copy/Age_Demographics_Distributions.png,.png,230.04
+All_Model_VIF_Results.csv,EDA_Outputs copy/All_Model_VIF_Results.csv,.csv,9.39
+All_Predictor_Correlation_Pairs.csv,EDA_Outputs copy/All_Predictor_Correlation_Pairs.csv,.csv,109.61
+Alternative_Access_Summary.csv,EDA_Outputs copy/Alternative_Access_Summary.csv,.csv,0.83
+Alternative_Access_VIF.csv,EDA_Outputs copy/Alternative_Access_VIF.csv,.csv,5.6
+Alternative_Pollution_Summary.csv,EDA_Outputs copy/Alternative_Pollution_Summary.csv,.csv,0.48
+Alternative_Pollution_VIF.csv,EDA_Outputs copy/Alternative_Pollution_VIF.csv,.csv,1.98
+Alternative_Pollution_VIF.png,EDA_Outputs copy/Alternative_Pollution_VIF.png,.png,214.58
+Asthma_Geographic_Distribution.png,EDA_Outputs copy/Asthma_Geographic_Distribution.png,.png,479.96
+Behavioral_Health_and_Access_Distributions.png,EDA_Outputs copy/Behavioral_Health_and_Access_Distributions.png,.png,505.02
+Combined_Asthma_Associations.csv,EDA_Outputs copy/Combined_Asthma_Associations.csv,.csv,5.45
+Control_Asthma_Associations.csv,EDA_Outputs copy/Control_Asthma_Associations.csv,.csv,3.77
+Control_Descriptive_Statistics.csv,EDA_Outputs copy/Control_Descriptive_Statistics.csv,.csv,3.79
+Control_District_8_Comparison.csv,EDA_Outputs copy/Control_District_8_Comparison.csv,.csv,3.35
+Control_Variable_Asthma_Correlations.png,EDA_Outputs copy/Control_Variable_Asthma_Correlations.png,.png,255.99
+Cross_Category_Correlation_Pairs.csv,EDA_Outputs copy/Cross_Category_Correlation_Pairs.csv,.csv,3.29
+Demographic_Composition_Audit.csv,EDA_Outputs copy/Demographic_Composition_Audit.csv,.csv,0.24
+Demographic_Composition_VIF.csv,EDA_Outputs copy/Demographic_Composition_VIF.csv,.csv,1.52
+Demographic_VIF_Summary.csv,EDA_Outputs copy/Demographic_VIF_Summary.csv,.csv,0.62
+District_8_Benchmark_Report.csv,EDA_Outputs copy/District_8_Benchmark_Report.csv,.csv,2.11
+District_Asthma_Benchmark.png,EDA_Outputs copy/District_Asthma_Benchmark.png,.png,196.02
+District_Asthma_Distributions.png,EDA_Outputs copy/District_Asthma_Distributions.png,.png,180.42
+District_Asthma_Summary.csv,EDA_Outputs copy/District_Asthma_Summary.csv,.csv,0.86
+District_Burden_Rankings.png,EDA_Outputs copy/District_Burden_Rankings.png,.png,516.04
+District_High_Asthma_Burden.csv,EDA_Outputs copy/District_High_Asthma_Burden.csv,.csv,0.33
+District_Indicator_Counts.csv,EDA_Outputs copy/District_Indicator_Counts.csv,.csv,0.9
+District_Indicator_Means.csv,EDA_Outputs copy/District_Indicator_Means.csv,.csv,3.83
+District_Indicator_Medians.csv,EDA_Outputs copy/District_Indicator_Medians.csv,.csv,2.34
+District_Indicator_Rankings.csv,EDA_Outputs copy/District_Indicator_Rankings.csv,.csv,0.69
+District_Standardized_Profiles.csv,EDA_Outputs copy/District_Standardized_Profiles.csv,.csv,4.47
+District_Standardized_Profiles.png,EDA_Outputs copy/District_Standardized_Profiles.png,.png,745.82
+Environmental_Asthma_Associations.csv,EDA_Outputs copy/Environmental_Asthma_Associations.csv,.csv,1.76
+Environmental_Asthma_Correlations.png,EDA_Outputs copy/Environmental_Asthma_Correlations.png,.png,148.73
+Environmental_Descriptive_Statistics.csv,EDA_Outputs copy/Environmental_Descriptive_Statistics.csv,.csv,2.11
+Environmental_Distributions.png,EDA_Outputs copy/Environmental_Distributions.png,.png,965.16
+Environmental_District_8_Comparison.csv,EDA_Outputs copy/Environmental_District_8_Comparison.csv,.csv,1.45
+Environmental_Socioeconomic_Correlations.csv,EDA_Outputs copy/Environmental_Socioeconomic_Correlations.csv,.csv,3.2
+Environmental_Socioeconomic_Correlations.png,EDA_Outputs copy/Environmental_Socioeconomic_Correlations.png,.png,703.24
+Existing_Health_Outcomes_Distributions.png,EDA_Outputs copy/Existing_Health_Outcomes_Distributions.png,.png,349.01
+Final_Core_Model_VIF.png,EDA_Outputs copy/Final_Core_Model_VIF.png,.png,152.88
+Final_Feature_Decision_Register.csv,EDA_Outputs copy/Final_Feature_Decision_Register.csv,.csv,9.13
+Final_Model_Diagnostics.csv,EDA_Outputs copy/Final_Model_Diagnostics.csv,.csv,1.91
+Final_Model_Feature_Architecture.png,EDA_Outputs copy/Final_Model_Feature_Architecture.png,.png,545.2
+Final_Model_VIF.csv,EDA_Outputs copy/Final_Model_VIF.csv,.csv,10.77
+Full_Spearman_Correlation_Matrix.png,EDA_Outputs copy/Full_Spearman_Correlation_Matrix.png,.png,616.99
+Highest_Asthma_Rate_Tracts.csv,EDA_Outputs copy/Highest_Asthma_Rate_Tracts.csv,.csv,0.28
+Highly_Correlated_Predictor_Pairs.csv,EDA_Outputs copy/Highly_Correlated_Predictor_Pairs.csv,.csv,5.24
+Lowest_Asthma_Rate_Tracts.csv,EDA_Outputs copy/Lowest_Asthma_Rate_Tracts.csv,.csv,0.27
+Model_Comparison_Sample_Membership.csv,EDA_Outputs copy/Model_Comparison_Sample_Membership.csv,.csv,61.73
+Model_Comparison_Sample_Summary.csv,EDA_Outputs copy/Model_Comparison_Sample_Summary.csv,.csv,0.66
+Model_Feature_Manifest.json,EDA_Outputs copy/Model_Feature_Manifest.json,.json,6.53
+Model_Feature_Membership_Matrix.csv,EDA_Outputs copy/Model_Feature_Membership_Matrix.csv,.csv,1.67
+Model_Multicollinearity_Summary.csv,EDA_Outputs copy/Model_Multicollinearity_Summary.csv,.csv,1.08
+Model_Specification_VIF_Comparison.png,EDA_Outputs copy/Model_Specification_VIF_Comparison.png,.png,492.15
+Pearson_Correlation_Matrix.csv,EDA_Outputs copy/Pearson_Correlation_Matrix.csv,.csv,34.6
+Predictor_Redundancy_Summary.csv,EDA_Outputs copy/Predictor_Redundancy_Summary.csv,.csv,3.06
+Primary_Environmental_Correlations.csv,EDA_Outputs copy/Primary_Environmental_Correlations.csv,.csv,0.47
+Primary_Environmental_Correlations.png,EDA_Outputs copy/Primary_Environmental_Correlations.png,.png,180.69
+Primary_Environmental_vs_Asthma.png,EDA_Outputs copy/Primary_Environmental_vs_Asthma.png,.png,1175.43
+Primary_Model_VIF.png,EDA_Outputs copy/Primary_Model_VIF.png,.png,112.84
+Racial_Ethnic_Demographics_Distributions.png,EDA_Outputs copy/Racial_Ethnic_Demographics_Distributions.png,.png,497.82
+Repeated_Asthma_Rate_Audit.csv,EDA_Outputs copy/Repeated_Asthma_Rate_Audit.csv,.csv,0.33
+Socioeconomic_Adjusted_Correlations.csv,EDA_Outputs copy/Socioeconomic_Adjusted_Correlations.csv,.csv,2.13
+Socioeconomic_Distributions.png,EDA_Outputs copy/Socioeconomic_Distributions.png,.png,382.51
+Spearman_Correlation_Matrix.csv,EDA_Outputs copy/Spearman_Correlation_Matrix.csv,.csv,34.41
+Supplemental_Health_Distributions.png,EDA_Outputs copy/Supplemental_Health_Distributions.png,.png,155.34
+Target_Distribution_Analysis.png,EDA_Outputs copy/Target_Distribution_Analysis.png,.png,387.81
+Target_Outlier_Assessment.csv,EDA_Outputs copy/Target_Outlier_Assessment.csv,.csv,0.03
+Target_Variable_Summary.csv,EDA_Outputs copy/Target_Variable_Summary.csv,.csv,0.49
+Variable_Inventory.csv,EDA_Outputs copy/Variable_Inventory.csv,.csv,5.56
+Very_High_Correlation_Pairs.csv,EDA_Outputs copy/Very_High_Correlation_Pairs.csv,.csv,1.97
+EDA_Outputs copy.zip,EDA_Outputs copy.zip,.zip,8709.92
+MSBA 503 PROJECT.csv,MSBA 503 PROJECT.csv,.csv,7306.33
+MSBA 503 — Environmental Justice & Spatial Health Analytics.pdf,MSBA 503 — Environmental Justice & Spatial Health Analytics.pdf,.pdf,170.57
+MSBA503_EDA_Modeling_Handoff.zip,MSBA503_EDA_Modeling_Handoff.zip,.zip,10143.51
+MSBA503_Random_Forest_Final_Handoff.zip,MSBA503_Random_Forest_Final_Handoff.zip,.zip,36453.22
+MSBA503_Spatial_Econometrics_Final_Handoff.zip,MSBA503_Spatial_Econometrics_Final_Handoff.zip,.zip,7047.26
+Asthma_Outcome_Frequency.csv,Modeling_Handoff/Asthma_Outcome_Frequency.csv,.csv,2.41
+Asthma_Outcome_Repetition.png,Modeling_Handoff/Asthma_Outcome_Repetition.png,.png,162.36
+Consolidated_EDA_Findings.csv,Modeling_Handoff/Consolidated_EDA_Findings.csv,.csv,1.11
+Final_District_Benchmarking.csv,Modeling_Handoff/Final_District_Benchmarking.csv,.csv,1.96
+Methodological_Requirements_Register.csv,Modeling_Handoff/Methodological_Requirements_Register.csv,.csv,1.39
+Model_Readiness_Register.csv,Modeling_Handoff/Model_Readiness_Register.csv,.csv,2.44
+Modeling_Handoff_Manifest.json,Modeling_Handoff/Modeling_Handoff_Manifest.json,.json,5.9
+Outcome_Granularity_Summary.csv,Modeling_Handoff/Outcome_Granularity_Summary.csv,.csv,0.31
+Reproducibility_File_Inventory.csv,Modeling_Handoff/Reproducibility_File_Inventory.csv,.csv,0.82
+ZIP_Outcome_Granularity_Audit.csv,Modeling_Handoff/ZIP_Outcome_Granularity_Audit.csv,.csv,2.41
+Asthma_Outcome_Frequency.csv,Modeling_Handoff copy/Asthma_Outcome_Frequency.csv,.csv,2.41
+Asthma_Outcome_Repetition.png,Modeling_Handoff copy/Asthma_Outcome_Repetition.png,.png,162.36
+Consolidated_EDA_Findings.csv,Modeling_Handoff copy/Consolidated_EDA_Findings.csv,.csv,1.11
+Final_District_Benchmarking.csv,Modeling_Handoff copy/Final_District_Benchmarking.csv,.csv,1.96
+Methodological_Requirements_Register.csv,Modeling_Handoff copy/Methodological_Requirements_Register.csv,.csv,1.39
+Model_Readiness_Register.csv,Modeling_Handoff copy/Model_Readiness_Register.csv,.csv,2.44
+Modeling_Handoff_Manifest.json,Modeling_Handoff copy/Modeling_Handoff_Manifest.json,.json,5.9
+Outcome_Granularity_Summary.csv,Modeling_Handoff copy/Outcome_Granularity_Summary.csv,.csv,0.31
+Reproducibility_File_Inventory.csv,Modeling_Handoff copy/Reproducibility_File_Inventory.csv,.csv,0.82
+ZIP_Outcome_Granularity_Audit.csv,Modeling_Handoff copy/ZIP_Outcome_Granularity_Audit.csv,.csv,2.41
+Modeling_Handoff copy.zip,Modeling_Handoff copy.zip,.zip,134.68
+"PLACES__Census_Tract_Data_(GIS_Friendly_Format),_2025_release_20261202.csv","PLACES__Census_Tract_Data_(GIS_Friendly_Format),_2025_release_20261202.csv",.csv,72858.62
+Grouped_Permutation_Detail.csv,Random_Forest_Outputs/Model_Interpretation/Grouped_Permutation_Detail.csv,.csv,136.25
+Grouped_Permutation_Summary.csv,Random_Forest_Outputs/Model_Interpretation/Grouped_Permutation_Summary.csv,.csv,0.59
+Permutation_Fold_Summary.csv,Random_Forest_Outputs/Model_Interpretation/Permutation_Fold_Summary.csv,.csv,14.58
+Permutation_Global_Summary.csv,Random_Forest_Outputs/Model_Interpretation/Permutation_Global_Summary.csv,.csv,3.56
+Permutation_Held_Out_Detail.csv,Random_Forest_Outputs/Model_Interpretation/Permutation_Held_Out_Detail.csv,.csv,359.26
+Permutation_Importance_Expanded.png,Random_Forest_Outputs/Model_Interpretation/Permutation_Importance_Expanded.png,.png,178.4
+RF_Interpretation_Manifest.json,Random_Forest_Outputs/Model_Interpretation/RF_Interpretation_Manifest.json,.json,1.35
+SHAP_Beeswarm_S2_Combined.png,Random_Forest_Outputs/Model_Interpretation/SHAP_Beeswarm_S2_Combined.png,.png,390.05
+SHAP_Beeswarm_S3_Expanded_Environmental.png,Random_Forest_Outputs/Model_Interpretation/SHAP_Beeswarm_S3_Expanded_Environmental.png,.png,433.92
+SHAP_Category_Contributions.csv,Random_Forest_Outputs/Model_Interpretation/SHAP_Category_Contributions.csv,.csv,0.82
+SHAP_Citywide_Importance.png,Random_Forest_Outputs/Model_Interpretation/SHAP_Citywide_Importance.png,.png,187.91
+SHAP_District_8_Comparison.png,Random_Forest_Outputs/Model_Interpretation/SHAP_District_8_Comparison.png,.png,197.84
+SHAP_District_8_Importance.csv,Random_Forest_Outputs/Model_Interpretation/SHAP_District_8_Importance.csv,.csv,3.96
+SHAP_District_8_Top_Local_Drivers.csv,Random_Forest_Outputs/Model_Interpretation/SHAP_District_8_Top_Local_Drivers.csv,.csv,12.73
+SHAP_District_8_Tract_Explanations.csv,Random_Forest_Outputs/Model_Interpretation/SHAP_District_8_Tract_Explanations.csv,.csv,5.13
+SHAP_District_8_Tract_Waterfall.png,Random_Forest_Outputs/Model_Interpretation/SHAP_District_8_Tract_Waterfall.png,.png,306.64
+SHAP_District_8_vs_Others.csv,Random_Forest_Outputs/Model_Interpretation/SHAP_District_8_vs_Others.csv,.csv,6.29
+SHAP_Environmental_Relationships.png,Random_Forest_Outputs/Model_Interpretation/SHAP_Environmental_Relationships.png,.png,933.03
+SHAP_Environmental_Socioeconomic_Shares.png,Random_Forest_Outputs/Model_Interpretation/SHAP_Environmental_Socioeconomic_Shares.png,.png,94.37
+SHAP_Feature_Stability.csv,Random_Forest_Outputs/Model_Interpretation/SHAP_Feature_Stability.csv,.csv,2.21
+SHAP_Fold_Stability.png,Random_Forest_Outputs/Model_Interpretation/SHAP_Fold_Stability.png,.png,265.29
+SHAP_Fold_Summary.csv,Random_Forest_Outputs/Model_Interpretation/SHAP_Fold_Summary.csv,.csv,12.48
+SHAP_Global_Importance.csv,Random_Forest_Outputs/Model_Interpretation/SHAP_Global_Importance.csv,.csv,4.61
+SHAP_Held_Out_Detail.csv,Random_Forest_Outputs/Model_Interpretation/SHAP_Held_Out_Detail.csv,.csv,1165.51
+SHAP_Permutation_Agreement.csv,Random_Forest_Outputs/Model_Interpretation/SHAP_Permutation_Agreement.csv,.csv,5.62
+SHAP_Tract_Explanations.csv,Random_Forest_Outputs/Model_Interpretation/SHAP_Tract_Explanations.csv,.csv,128.83
+OLS_District_8_Performance.csv,Random_Forest_Outputs/OLS_District_8_Performance.csv,.csv,0.54
+OLS_District_Performance.csv,Random_Forest_Outputs/OLS_District_Performance.csv,.csv,4.71
+OLS_Environmental_Incremental_Value.csv,Random_Forest_Outputs/OLS_Environmental_Incremental_Value.csv,.csv,0.26
+OLS_Fold_Performance_Heatmap.png,Random_Forest_Outputs/OLS_Fold_Performance_Heatmap.png,.png,164.65
+OLS_Generalization_Gap.csv,Random_Forest_Outputs/OLS_Generalization_Gap.csv,.csv,1.28
+OLS_Generalization_Performance.png,Random_Forest_Outputs/OLS_Generalization_Performance.png,.png,151.33
+OLS_In_Sample_Performance.csv,Random_Forest_Outputs/OLS_In_Sample_Performance.csv,.csv,0.45
+OLS_Observed_vs_Predicted.png,Random_Forest_Outputs/OLS_Observed_vs_Predicted.png,.png,668.61
+OLS_Out_of_Fold_Predictions.csv,Random_Forest_Outputs/OLS_Out_of_Fold_Predictions.csv,.csv,122.69
+OLS_Partner_Reconciliation.csv,Random_Forest_Outputs/OLS_Partner_Reconciliation.csv,.csv,0.76
+OLS_Spatial_Fold_Metrics.csv,Random_Forest_Outputs/OLS_Spatial_Fold_Metrics.csv,.csv,2.73
+OLS_Spatial_OOF_Residuals.png,Random_Forest_Outputs/OLS_Spatial_OOF_Residuals.png,.png,514.26
+OLS_Spatial_Performance_Summary.csv,Random_Forest_Outputs/OLS_Spatial_Performance_Summary.csv,.csv,0.89
+OLS_Standardized_Coefficients.csv,Random_Forest_Outputs/OLS_Standardized_Coefficients.csv,.csv,2.66
+RF_Baseline_Core_Performance.csv,Random_Forest_Outputs/RF_Baseline_Core_Performance.csv,.csv,1.45
+RF_Baseline_District_8_Performance.csv,Random_Forest_Outputs/RF_Baseline_District_8_Performance.csv,.csv,1.42
+RF_Baseline_District_Performance.csv,Random_Forest_Outputs/RF_Baseline_District_Performance.csv,.csv,12.25
+RF_Baseline_Fold_Metrics.csv,Random_Forest_Outputs/RF_Baseline_Fold_Metrics.csv,.csv,10.25
+RF_Baseline_Manifest.json,Random_Forest_Outputs/RF_Baseline_Manifest.json,.json,1.59
+RF_Baseline_OOF_Predictions.csv,Random_Forest_Outputs/RF_Baseline_OOF_Predictions.csv,.csv,337.4
+RF_Baseline_Primary_Performance.csv,Random_Forest_Outputs/RF_Baseline_Primary_Performance.csv,.csv,0.8
+RF_Baseline_Sample_Summary.csv,Random_Forest_Outputs/RF_Baseline_Sample_Summary.csv,.csv,0.16
+RF_Baseline_Spatial_Performance.csv,Random_Forest_Outputs/RF_Baseline_Spatial_Performance.csv,.csv,2.08
+RF_Baseline_vs_Tuned_Comparison.csv,Random_Forest_Outputs/RF_Baseline_vs_Tuned_Comparison.csv,.csv,4.35
+RF_Baseline_vs_Tuned_Core.png,Random_Forest_Outputs/RF_Baseline_vs_Tuned_Core.png,.png,134.62
+RF_Core_Specification_Comparison.png,Random_Forest_Outputs/RF_Core_Specification_Comparison.png,.png,222.78
+RF_District_8_Tuning_Comparison.csv,Random_Forest_Outputs/RF_District_8_Tuning_Comparison.csv,.csv,2.74
+RF_Environmental_Incremental_Value.csv,Random_Forest_Outputs/RF_Environmental_Incremental_Value.csv,.csv,0.44
+RF_Final_File_Inventory.csv,Random_Forest_Outputs/RF_Final_File_Inventory.csv,.csv,10.72
+RF_Final_Workstream_Manifest.json,Random_Forest_Outputs/RF_Final_Workstream_Manifest.json,.json,3.32
+RF_Fold_0_Comparison.csv,Random_Forest_Outputs/RF_Fold_0_Comparison.csv,.csv,0.53
+RF_Fold_0_Range_Audit.csv,Random_Forest_Outputs/RF_Fold_0_Range_Audit.csv,.csv,1.16
+RF_Fold_Performance_Heatmap.png,Random_Forest_Outputs/RF_Fold_Performance_Heatmap.png,.png,234.57
+RF_Hyperparameter_Stability.csv,Random_Forest_Outputs/RF_Hyperparameter_Stability.csv,.csv,1.91
+RF_Nested_Tuning_All_Candidates.csv,Random_Forest_Outputs/RF_Nested_Tuning_All_Candidates.csv,.csv,325.63
+RF_Nested_Tuning_Manifest.json,Random_Forest_Outputs/RF_Nested_Tuning_Manifest.json,.json,1.57
+RF_OLS_Baseline_Comparison.csv,Random_Forest_Outputs/RF_OLS_Baseline_Comparison.csv,.csv,0.72
+RF_OLS_Baseline_Tuned_Comparison.csv,Random_Forest_Outputs/RF_OLS_Baseline_Tuned_Comparison.csv,.csv,1.04
+RF_Observed_vs_Predicted.png,Random_Forest_Outputs/RF_Observed_vs_Predicted.png,.png,799.13
+RF_Predictor_Range_Audit.csv,Random_Forest_Outputs/RF_Predictor_Range_Audit.csv,.csv,42.32
+RF_Preliminary_Feature_Importance.png,Random_Forest_Outputs/RF_Preliminary_Feature_Importance.png,.png,119.65
+RF_Preliminary_Importance.csv,Random_Forest_Outputs/RF_Preliminary_Importance.csv,.csv,9.91
+RF_Selected_Hyperparameters.csv,Random_Forest_Outputs/RF_Selected_Hyperparameters.csv,.csv,4.13
+RF_Tuned_Core_Performance.csv,Random_Forest_Outputs/RF_Tuned_Core_Performance.csv,.csv,1.33
+RF_Tuned_District_8_Performance.csv,Random_Forest_Outputs/RF_Tuned_District_8_Performance.csv,.csv,1.4
+RF_Tuned_Environmental_Incremental_Value.csv,Random_Forest_Outputs/RF_Tuned_Environmental_Incremental_Value.csv,.csv,0.37
+RF_Tuned_Fold_Metrics.csv,Random_Forest_Outputs/RF_Tuned_Fold_Metrics.csv,.csv,8.78
+RF_Tuned_Fold_Performance.png,Random_Forest_Outputs/RF_Tuned_Fold_Performance.png,.png,225.09
+RF_Tuned_OOF_Predictions.csv,Random_Forest_Outputs/RF_Tuned_OOF_Predictions.csv,.csv,337.44
+RF_Tuned_Primary_Performance.csv,Random_Forest_Outputs/RF_Tuned_Primary_Performance.csv,.csv,0.73
+RF_Tuned_Spatial_Summary.csv,Random_Forest_Outputs/RF_Tuned_Spatial_Summary.csv,.csv,1.89
+RF_Tuned_vs_OLS_Comparison.png,Random_Forest_Outputs/RF_Tuned_vs_OLS_Comparison.png,.png,166.16
+RF_vs_OLS_Baseline.png,Random_Forest_Outputs/RF_vs_OLS_Baseline.png,.png,157.98
+RF_vs_OLS_Spatial_Residuals.png,Random_Forest_Outputs/RF_vs_OLS_Spatial_Residuals.png,.png,878.44
+RF_Final_Model_Register.csv,Random_Forest_Outputs/Sensitivity_Analysis/RF_Final_Model_Register.csv,.csv,3.02
+RF_Importance_Redistribution.csv,Random_Forest_Outputs/Sensitivity_Analysis/RF_Importance_Redistribution.csv,.csv,0.89
+RF_Pollutant_Ablation_By_Fold.csv,Random_Forest_Outputs/Sensitivity_Analysis/RF_Pollutant_Ablation_By_Fold.csv,.csv,2.12
+RF_Pollutant_Ablation_Citywide_D8.png,Random_Forest_Outputs/Sensitivity_Analysis/RF_Pollutant_Ablation_Citywide_D8.png,.png,127.18
+RF_Pollutant_Ablation_Stability.csv,Random_Forest_Outputs/Sensitivity_Analysis/RF_Pollutant_Ablation_Stability.csv,.csv,0.38
+RF_Pollutant_Ablation_Summary.csv,Random_Forest_Outputs/Sensitivity_Analysis/RF_Pollutant_Ablation_Summary.csv,.csv,1.73
+RF_Pollutant_Sensitivity_Performance.png,Random_Forest_Outputs/Sensitivity_Analysis/RF_Pollutant_Sensitivity_Performance.png,.png,132.2
+RF_Sensitivity_District_8_Performance.csv,Random_Forest_Outputs/Sensitivity_Analysis/RF_Sensitivity_District_8_Performance.csv,.csv,0.67
+RF_Sensitivity_District_8_Residuals.png,Random_Forest_Outputs/Sensitivity_Analysis/RF_Sensitivity_District_8_Residuals.png,.png,170.28
+RF_Sensitivity_District_Performance.csv,Random_Forest_Outputs/Sensitivity_Analysis/RF_Sensitivity_District_Performance.csv,.csv,5.9
+RF_Sensitivity_Feature_Importance.csv,Random_Forest_Outputs/Sensitivity_Analysis/RF_Sensitivity_Feature_Importance.csv,.csv,3.53
+RF_Sensitivity_Fold_Metrics.csv,Random_Forest_Outputs/Sensitivity_Analysis/RF_Sensitivity_Fold_Metrics.csv,.csv,4.1
+RF_Sensitivity_Fold_Stability.png,Random_Forest_Outputs/Sensitivity_Analysis/RF_Sensitivity_Fold_Stability.png,.png,199.71
+RF_Sensitivity_Hyperparameters.csv,Random_Forest_Outputs/Sensitivity_Analysis/RF_Sensitivity_Hyperparameters.csv,.csv,1.51
+RF_Sensitivity_OOF_Predictions.csv,Random_Forest_Outputs/Sensitivity_Analysis/RF_Sensitivity_OOF_Predictions.csv,.csv,186.09
+RF_Sensitivity_Performance.csv,Random_Forest_Outputs/Sensitivity_Analysis/RF_Sensitivity_Performance.csv,.csv,1.01
+San_Diego_County_Cleaned.csv,San_Diego_County_Cleaned.csv,.csv,598.71
+Combined_OLS_Residual_Map.png,Spatial_Econometrics_Outputs/Combined_OLS_Residual_Map.png,.png,599.64
+Econometric_Heteroskedasticity.csv,Spatial_Econometrics_Outputs/Econometric_Heteroskedasticity.csv,.csv,0.63
+Econometric_Matched_Tracts.csv,Spatial_Econometrics_Outputs/Econometric_Matched_Tracts.csv,.csv,6.24
+Econometric_Matched_Tracts.geojson,Spatial_Econometrics_Outputs/Econometric_Matched_Tracts.geojson,.geojson,3807.57
+Econometric_OLS_Coefficients.csv,Spatial_Econometrics_Outputs/Econometric_OLS_Coefficients.csv,.csv,6.09
+Econometric_OLS_Fit.csv,Spatial_Econometrics_Outputs/Econometric_OLS_Fit.csv,.csv,0.98
+Econometric_OLS_Residuals.csv,Spatial_Econometrics_Outputs/Econometric_OLS_Residuals.csv,.csv,139.43
+Econometric_Predictor_Scaling.csv,Spatial_Econometrics_Outputs/Econometric_Predictor_Scaling.csv,.csv,2.79
+Econometric_VIF.csv,Spatial_Econometrics_Outputs/Econometric_VIF.csv,.csv,1.91
+Final_District_8_Performance.csv,Spatial_Econometrics_Outputs/Final_Models/Final_District_8_Performance.csv,.csv,5.49
+Final_District_Performance.csv,Spatial_Econometrics_Outputs/Final_Models/Final_District_Performance.csv,.csv,52.51
+Final_Econometric_Coefficients.csv,Spatial_Econometrics_Outputs/Final_Models/Final_Econometric_Coefficients.csv,.csv,55.95
+Final_Econometric_Fitted_Values.csv,Spatial_Econometrics_Outputs/Final_Models/Final_Econometric_Fitted_Values.csv,.csv,1351.64
+Final_Econometric_Model_Fit.csv,Spatial_Econometrics_Outputs/Final_Models/Final_Econometric_Model_Fit.csv,.csv,8.52
+Final_Innovation_Moran_Diagnostics.csv,Spatial_Econometrics_Outputs/Final_Models/Final_Innovation_Moran_Diagnostics.csv,.csv,4.06
+Final_Spatial_Innovations.geojson,Spatial_Econometrics_Outputs/Final_Models/Final_Spatial_Innovations.geojson,.geojson,2987.02
+SAR_KNN_6_S0_Socioeconomic.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SAR_KNN_6_S0_Socioeconomic.txt,.txt,1.76
+SAR_KNN_6_S1_Environmental.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SAR_KNN_6_S1_Environmental.txt,.txt,1.76
+SAR_KNN_6_S2_Combined.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SAR_KNN_6_S2_Combined.txt,.txt,2.18
+SAR_KNN_6_SA_PM_Without_RSEI.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SAR_KNN_6_SA_PM_Without_RSEI.txt,.txt,2.09
+SAR_KNN_6_SB_RSEI_Without_PM.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SAR_KNN_6_SB_RSEI_Without_PM.txt,.txt,2.09
+SAR_KNN_6_SC_Neither_Pollutant.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SAR_KNN_6_SC_Neither_Pollutant.txt,.txt,2.01
+SAR_Queen_S0_Socioeconomic.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SAR_Queen_S0_Socioeconomic.txt,.txt,1.76
+SAR_Queen_S1_Environmental.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SAR_Queen_S1_Environmental.txt,.txt,1.76
+SAR_Queen_S2_Combined.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SAR_Queen_S2_Combined.txt,.txt,2.18
+SAR_Queen_SA_PM_Without_RSEI.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SAR_Queen_SA_PM_Without_RSEI.txt,.txt,2.09
+SAR_Queen_SB_RSEI_Without_PM.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SAR_Queen_SB_RSEI_Without_PM.txt,.txt,2.09
+SAR_Queen_SC_Neither_Pollutant.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SAR_Queen_SC_Neither_Pollutant.txt,.txt,2.01
+SAR_Rook_S0_Socioeconomic.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SAR_Rook_S0_Socioeconomic.txt,.txt,1.76
+SAR_Rook_S1_Environmental.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SAR_Rook_S1_Environmental.txt,.txt,1.76
+SAR_Rook_S2_Combined.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SAR_Rook_S2_Combined.txt,.txt,2.18
+SAR_Rook_SA_PM_Without_RSEI.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SAR_Rook_SA_PM_Without_RSEI.txt,.txt,2.09
+SAR_Rook_SB_RSEI_Without_PM.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SAR_Rook_SB_RSEI_Without_PM.txt,.txt,2.09
+SAR_Rook_SC_Neither_Pollutant.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SAR_Rook_SC_Neither_Pollutant.txt,.txt,2.01
+SEM_KNN_6_S0_Socioeconomic.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SEM_KNN_6_S0_Socioeconomic.txt,.txt,1.71
+SEM_KNN_6_S1_Environmental.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SEM_KNN_6_S1_Environmental.txt,.txt,1.71
+SEM_KNN_6_S2_Combined.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SEM_KNN_6_S2_Combined.txt,.txt,2.13
+SEM_KNN_6_SA_PM_Without_RSEI.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SEM_KNN_6_SA_PM_Without_RSEI.txt,.txt,2.05
+SEM_KNN_6_SB_RSEI_Without_PM.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SEM_KNN_6_SB_RSEI_Without_PM.txt,.txt,2.05
+SEM_KNN_6_SC_Neither_Pollutant.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SEM_KNN_6_SC_Neither_Pollutant.txt,.txt,1.96
+SEM_Queen_S0_Socioeconomic.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SEM_Queen_S0_Socioeconomic.txt,.txt,1.71
+SEM_Queen_S1_Environmental.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SEM_Queen_S1_Environmental.txt,.txt,1.71
+SEM_Queen_S2_Combined.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SEM_Queen_S2_Combined.txt,.txt,2.13
+SEM_Queen_SA_PM_Without_RSEI.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SEM_Queen_SA_PM_Without_RSEI.txt,.txt,2.05
+SEM_Queen_SB_RSEI_Without_PM.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SEM_Queen_SB_RSEI_Without_PM.txt,.txt,2.05
+SEM_Queen_SC_Neither_Pollutant.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SEM_Queen_SC_Neither_Pollutant.txt,.txt,1.96
+SEM_Rook_S0_Socioeconomic.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SEM_Rook_S0_Socioeconomic.txt,.txt,1.71
+SEM_Rook_S1_Environmental.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SEM_Rook_S1_Environmental.txt,.txt,1.71
+SEM_Rook_S2_Combined.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SEM_Rook_S2_Combined.txt,.txt,2.13
+SEM_Rook_SA_PM_Without_RSEI.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SEM_Rook_SA_PM_Without_RSEI.txt,.txt,2.05
+SEM_Rook_SB_RSEI_Without_PM.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SEM_Rook_SB_RSEI_Without_PM.txt,.txt,2.05
+SEM_Rook_SC_Neither_Pollutant.txt,Spatial_Econometrics_Outputs/Final_Models/Model_Summaries/SEM_Rook_SC_Neither_Pollutant.txt,.txt,1.96
+PM25_Impact_Sensitivity.csv,Spatial_Econometrics_Outputs/Final_Models/PM25_Impact_Sensitivity.csv,.csv,1.68
+Pollutant_Coefficient_Stability.csv,Spatial_Econometrics_Outputs/Final_Models/Pollutant_Coefficient_Stability.csv,.csv,17.19
+Primary_Coefficient_Comparison.csv,Spatial_Econometrics_Outputs/Final_Models/Primary_Coefficient_Comparison.csv,.csv,0.77
+Primary_District_8_Comparison.csv,Spatial_Econometrics_Outputs/Final_Models/Primary_District_8_Comparison.csv,.csv,0.45
+Primary_Model_Comparison.csv,Spatial_Econometrics_Outputs/Final_Models/Primary_Model_Comparison.csv,.csv,0.96
+Primary_Model_Comparison.png,Spatial_Econometrics_Outputs/Final_Models/Primary_Model_Comparison.png,.png,142.28
+Primary_SAR_Impacts.csv,Spatial_Econometrics_Outputs/Final_Models/Primary_SAR_Impacts.csv,.csv,2.76
+SAR_Spatial_Impacts.csv,Spatial_Econometrics_Outputs/Final_Models/SAR_Spatial_Impacts.csv,.csv,38.52
+SAR_Spatial_Impacts.png,Spatial_Econometrics_Outputs/Final_Models/SAR_Spatial_Impacts.png,.png,150.45
+Spatial_Coefficient_Comparison.png,Spatial_Econometrics_Outputs/Final_Models/Spatial_Coefficient_Comparison.png,.png,162.65
+Spatial_Estimation_Audit.csv,Spatial_Econometrics_Outputs/Final_Models/Spatial_Estimation_Audit.csv,.csv,4.33
+Spatial_Innovation_Maps.png,Spatial_Econometrics_Outputs/Final_Models/Spatial_Innovation_Maps.png,.png,987.74
+Spatial_Weights_Robustness.csv,Spatial_Econometrics_Outputs/Final_Models/Spatial_Weights_Robustness.csv,.csv,1.69
+Spatial_Weights_Robustness.png,Spatial_Econometrics_Outputs/Final_Models/Spatial_Weights_Robustness.png,.png,123.71
+Final_Spatial_Econometrics_Manifest.json,Spatial_Econometrics_Outputs/Final_Spatial_Econometrics_Manifest.json,.json,3.37
+Global_Moran_Results.csv,Spatial_Econometrics_Outputs/Global_Moran_Results.csv,.csv,2.25
+Moran_Scatterplot_Comparison.png,Spatial_Econometrics_Outputs/Moran_Scatterplot_Comparison.png,.png,1305.48
+Partner_OLS_Reconciliation.csv,Spatial_Econometrics_Outputs/Partner_OLS_Reconciliation.csv,.csv,0.45
+Queen_Independent_Validation.csv,Spatial_Econometrics_Outputs/Queen_Independent_Validation.csv,.csv,0.12
+Residual_Moran_Comparison.png,Spatial_Econometrics_Outputs/Residual_Moran_Comparison.png,.png,202.03
+Residual_Moran_Diagnostics.csv,Spatial_Econometrics_Outputs/Residual_Moran_Diagnostics.csv,.csv,1.75
+Spatial_Connected_Components.csv,Spatial_Econometrics_Outputs/Spatial_Connected_Components.csv,.csv,18.35
+Spatial_Econometrics_File_Inventory.csv,Spatial_Econometrics_Outputs/Spatial_Econometrics_File_Inventory.csv,.csv,9.32
+Spatial_LM_Diagnostics.csv,Spatial_Econometrics_Outputs/Spatial_LM_Diagnostics.csv,.csv,7.16
+Spatial_Model_Guidance.csv,Spatial_Econometrics_Outputs/Spatial_Model_Guidance.csv,.csv,1.69
+Spatial_Weight_Edges.csv,Spatial_Econometrics_Outputs/Spatial_Weight_Edges.csv,.csv,351.49
+Spatial_Weights.json,Spatial_Econometrics_Outputs/Spatial_Weights.json,.json,336.33
+Spatial_Weights_Audit.csv,Spatial_Econometrics_Outputs/Spatial_Weights_Audit.csv,.csv,0.48
+Spatial_Weights_Networks.png,Spatial_Econometrics_Outputs/Spatial_Weights_Networks.png,.png,1461.57
+Step_25_Manifest.json,Spatial_Econometrics_Outputs/Step_25_Manifest.json,.json,2.64
+Spatial_Comparison_Fold_Audit.csv,Spatial_Framework/Spatial_Comparison_Fold_Audit.csv,.csv,2.15
+Spatial_Distance_Audit.csv,Spatial_Framework/Spatial_Distance_Audit.csv,.csv,10.12
+Spatial_Distance_Summary.csv,Spatial_Framework/Spatial_Distance_Summary.csv,.csv,0.55
+Spatial_District_Fold_Matrix.csv,Spatial_Framework/Spatial_District_Fold_Matrix.csv,.csv,0.2
+Spatial_Fold_Assignments.csv,Spatial_Framework/Spatial_Fold_Assignments.csv,.csv,18.54
+Spatial_Fold_Distributions.png,Spatial_Framework/Spatial_Fold_Distributions.png,.png,135.44
+Spatial_Fold_Summary.csv,Spatial_Framework/Spatial_Fold_Summary.csv,.csv,0.54
+Spatial_Validation_Folds.geojson,Spatial_Framework/Spatial_Validation_Folds.geojson,.geojson,2994.14
+Spatial_Validation_Folds.png,Spatial_Framework/Spatial_Validation_Folds.png,.png,676.9
+Spatial_Validation_Integrity.csv,Spatial_Framework/Spatial_Validation_Integrity.csv,.csv,0.11
+Spatial_Validation_Manifest.json,Spatial_Framework/Spatial_Validation_Manifest.json,.json,0.95
+Spatial_ZIP_Groups.csv,Spatial_Framework/Spatial_ZIP_Groups.csv,.csv,1.91

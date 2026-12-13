@@ -1,0 +1,13 @@
+Variable_1,Variable_2,Category_1,Category_2,Observations,Pearson_r,Spearman_r,Max_Absolute_Correlation,Same_Category
+lack_transportation,food_insecurity,Behavioral Health and Access,Behavioral Health and Access,319,0.9814376732178894,0.9890453483691188,0.9890453483691188,True
+food_insecurity,housing_insecurity,Behavioral Health and Access,Behavioral Health and Access,319,0.987054947410467,0.9842457854895809,0.987054947410467,True
+lack_transportation,housing_insecurity,Behavioral Health and Access,Behavioral Health and Access,319,0.9650289829495754,0.986290719175575,0.986290719175575,True
+lack_health_insurance,housing_insecurity,Behavioral Health and Access,Behavioral Health and Access,319,0.9645816483358843,0.9839223696397276,0.9839223696397276,True
+lack_health_insurance,food_insecurity,Behavioral Health and Access,Behavioral Health and Access,319,0.9469511598444526,0.9716030973972604,0.9716030973972604,True
+lack_health_insurance,lack_transportation,Behavioral Health and Access,Behavioral Health and Access,319,0.8936299407861973,0.967754163837015,0.967754163837015,True
+smoking_prevalence,housing_insecurity,Behavioral Health and Access,Behavioral Health and Access,319,0.9109133200525383,0.9317750355730011,0.9317750355730011,True
+smoking_prevalence,food_insecurity,Behavioral Health and Access,Behavioral Health and Access,319,0.9177593160882539,0.9273216606081359,0.9273216606081359,True
+hisp,lack_health_insurance,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.9218418429577098,0.8725554121704951,0.9218418429577098,False
+smoking_prevalence,lack_health_insurance,Behavioral Health and Access,Behavioral Health and Access,319,0.8234163014395753,0.9167489673184301,0.9167489673184301,True
+edu,lack_health_insurance,Socioeconomic,Behavioral Health and Access,319,0.9153510734169079,0.8097330335177039,0.9153510734169079,False
+smoking_prevalence,lack_transportation,Behavioral Health and Access,Behavioral Health and Access,319,0.9078821377221851,0.9130539761969579,0.9130539761969579,True

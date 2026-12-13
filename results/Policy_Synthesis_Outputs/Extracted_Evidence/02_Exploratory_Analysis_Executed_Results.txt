@@ -1,0 +1,2925 @@
+NOTEBOOK: 02_Exploratory_Analysis.ipynb
+WORKSTREAM: Exploratory Analysis
+================================================================================
+
+CELL 1 | OUTPUT 1
+--------------------------------------------------------------------------------
+EDA ENVIRONMENT INITIALIZED
+=================================================================
+Master dataset: (322, 103)
+Modeling dataset: (319, 103)
+District 8 dataset: (32, 103)
+Geospatial features: 322
+Coordinate reference system: EPSG:4326
+Target variable: asthma
+Missing target values: 0
+
+VARIABLE CLASSIFICATION SUMMARY
+=================================================================
+
+
+CELL 1 | OUTPUT 2
+--------------------------------------------------------------------------------
+                           Column Count
+Preliminary_Role                       
+Numeric - Requires Review            44
+Possible Percentile                  23
+Validation Flag                      11
+Confidence Interval                   9
+Target Leakage                        6
+Geographic Identifier                 5
+Spatial Metadata                      3
+Other Metadata                        1
+Target                                1
+
+CELL 1 | OUTPUT 3
+--------------------------------------------------------------------------------
+
+COMPLETE VARIABLE INVENTORY
+=================================================================
+
+
+CELL 1 | OUTPUT 4
+--------------------------------------------------------------------------------
+                         Variable Data_Type  Non_Null  Missing  Missing_Pct  \
+0                           tract    object       319        0         0.00   
+1                         zipcode    object       319        0         0.00   
+2                      approx_loc    object       319        0         0.00   
+3                          county    object       319        0         0.00   
+4                          region    object       319        0         0.00   
+5                      ACS2024Pop     int64       319        0         0.00   
+6                         CIscore   float64       316        3         0.94   
+7                        CIscoreP   float64       316        3         0.94   
+8                           ozone   float64       319        0         0.00   
+9                          ozoneP   float64       319        0         0.00   
+10                             pm   float64       319        0         0.00   
+11                            pmP   float64       319        0         0.00   
+12                         diesel   float64       319        0         0.00   
+13                        dieselP   float64       319        0         0.00   
+14                           pest   float64       319        0         0.00   
+15                          pestP   float64       319        0         0.00   
+16                        RSEIhaz   float64       319        0         0.00   
+17                       RSEIhazP   float64       319        0         0.00   
+18                        traffic   float64       319        0         0.00   
+19                       trafficP   float64       319        0         0.00   
+20                          drink   float64       319        0         0.00   
+21                         drinkP   float64       319        0         0.00   
+22                           lead   float64       314        5         1.57   
+23                          leadP   float64       314        5         1.57   
+24                       cleanups   float64       319        0         0.00   
+25                      cleanupsP   float64       319        0         0.00   
+26                      gwthreats   float64       319        0         0.00   
+27                     gwthreatsP   float64       319        0         0.00   
+28                            haz   float64       319        0         0.00   
+29                           hazP   float64       319        0         0.00   
+30                            iwb     int64       319        0         0.00   
+31                           iwbP   float64       319        0         0.00   
+32                           swis   float64       319        0         0.00   
+33                          swisP   float64       319        0         0.00   
+34                          SmATS   float64       319        0         0.00   
+35                         SmATSP   float64       319        0         0.00   
+36                      Pollution   float64       319        0         0.00   
+37                     PollutionS   float64       319        0         0.00   
+38                     PollutionP   float64       319        0         0.00   
+39                         asthma   float64       319        0         0.00   
+40                        asthmaP   float64       319        0         0.00   
+41                            lbw   float64       314        5         1.57   
+42                           lbwP   float64       314        5         1.57   
+43                            cvd   float64       319        0         0.00   
+44                           cvdP   float64       319        0         0.00   
+45                       diabetes   float64       319        0         0.00   
+46                      diabetesP   float64       319        0         0.00   
+47                            edu   float64       319        0         0.00   
+48                           eduP   float64       319        0         0.00   
+49                           ling   float64       319        0         0.00   
+50                          lingP   float64       319        0         0.00   
+51                            pov   float64       319        0         0.00   
+52                           povP   float64       319        0         0.00   
+53                          unemp   float64       319        0         0.00   
+54                         unempP   float64       319        0         0.00   
+55                       housingB   float64       318        1         0.31   
+56                      housingBP   float64       318        1         0.31   
+57                        PopChar   float64       316        3         0.94   
+58                     PopCharSco   float64       316        3         0.94   
+59                       PopCharP   float64       316        3         0.94   
+60                      pop_und10   float64       319        0         0.00   
+61                      pop_10_64   float64       319        0         0.00   
+62                       pop_ov64   float64       319        0         0.00   
+63                           hisp   float64       319        0         0.00   
+64                          white   float64       319        0         0.00   
+65                          black   float64       319        0         0.00   
+66                          amind   float64       319        0         0.00   
+67                          asian   float64       319        0         0.00   
+68                         pacisl   float64       319        0         0.00   
+69                        othmult   float64       319        0         0.00   
+70           flag_zero_population     int64       319        0         0.00   
+71              flag_missing_core     int64       319        0         0.00   
+72               council_district     int64       319        0         0.00   
+73           district_overlap_pct   float64       319        0         0.00   
+74               city_overlap_pct   float64       319        0         0.00   
+75          districts_intersected     int64       319        0         0.00   
+76            flag_multi_district     int64       319        0         0.00   
+77              flag_partial_city     int64       319        0         0.00   
+78                flag_district_8     int64       319        0         0.00   
+79          flag_low_city_overlap     int64       319        0         0.00   
+80      flag_low_district_overlap     int64       319        0         0.00   
+81            flag_model_eligible     int64       319        0         0.00   
+82        adult_asthma_prevalence   float64       319        0         0.00   
+83   adult_asthma_prevalence_95ci    object       319        0         0.00   
+84             smoking_prevalence   float64       319        0         0.00   
+85        smoking_prevalence_95ci    object       319        0         0.00   
+86          lack_health_insurance   float64       319        0         0.00   
+87     lack_health_insurance_95ci    object       319        0         0.00   
+88                routine_checkup   float64       319        0         0.00   
+89           routine_checkup_95ci    object       319        0         0.00   
+90                copd_prevalence   float64       319        0         0.00   
+91           copd_prevalence_95ci    object       319        0         0.00   
+92            lack_transportation   float64       319        0         0.00   
+93       lack_transportation_95ci    object       319        0         0.00   
+94                food_insecurity   float64       319        0         0.00   
+95           food_insecurity_95ci    object       319        0         0.00   
+96             housing_insecurity   float64       319        0         0.00   
+97        housing_insecurity_95ci    object       319        0         0.00   
+98             obesity_prevalence   float64       319        0         0.00   
+99        obesity_prevalence_95ci    object       319        0         0.00   
+100           flag_places_matched     int64       319        0         0.00   
+101           flag_missing_places     int64       319        0         0.00   
+102  flag_enriched_model_eligible     int64       319        0         0.00   
+
+     Unique_Values           Preliminary_Role  
+0              319      Geographic Identifier  
+1               40      Geographic Identifier  
+2                6      Geographic Identifier  
+3                1      Geographic Identifier  
+4                1             Other Metadata  
+5              307  Numeric - Requires Review  
+6              316             Target Leakage  
+7              316             Target Leakage  
+8              319  Numeric - Requires Review  
+9              319        Possible Percentile  
+10             282  Numeric - Requires Review  
+11             282        Possible Percentile  
+12             319  Numeric - Requires Review  
+13             319        Possible Percentile  
+14              32  Numeric - Requires Review  
+15              32        Possible Percentile  
+16             319  Numeric - Requires Review  
+17             319        Possible Percentile  
+18             319  Numeric - Requires Review  
+19             319        Possible Percentile  
+20              65  Numeric - Requires Review  
+21              65        Possible Percentile  
+22             314  Numeric - Requires Review  
+23             314        Possible Percentile  
+24             126  Numeric - Requires Review  
+25             126        Possible Percentile  
+26             119  Numeric - Requires Review  
+27             119        Possible Percentile  
+28             202  Numeric - Requires Review  
+29             202        Possible Percentile  
+30              29  Numeric - Requires Review  
+31              29        Possible Percentile  
+32              86  Numeric - Requires Review  
+33              86        Possible Percentile  
+34             298  Numeric - Requires Review  
+35             298        Possible Percentile  
+36             319  Numeric - Requires Review  
+37             319  Numeric - Requires Review  
+38             319        Possible Percentile  
+39             204                     Target  
+40             204             Target Leakage  
+41             238  Numeric - Requires Review  
+42             238        Possible Percentile  
+43             177  Numeric - Requires Review  
+44             177        Possible Percentile  
+45             110  Numeric - Requires Review  
+46             110        Possible Percentile  
+47             311  Numeric - Requires Review  
+48             311        Possible Percentile  
+49             290  Numeric - Requires Review  
+50             290        Possible Percentile  
+51             318  Numeric - Requires Review  
+52             318        Possible Percentile  
+53             314  Numeric - Requires Review  
+54             314        Possible Percentile  
+55             310  Numeric - Requires Review  
+56             310        Possible Percentile  
+57             316             Target Leakage  
+58             316             Target Leakage  
+59             316             Target Leakage  
+60             289  Numeric - Requires Review  
+61             302  Numeric - Requires Review  
+62             300  Numeric - Requires Review  
+63             309  Numeric - Requires Review  
+64             316  Numeric - Requires Review  
+65             261  Numeric - Requires Review  
+66              56  Numeric - Requires Review  
+67             304  Numeric - Requires Review  
+68              80  Numeric - Requires Review  
+69             288  Numeric - Requires Review  
+70               1            Validation Flag  
+71               1            Validation Flag  
+72               9      Geographic Identifier  
+73             159           Spatial Metadata  
+74              88           Spatial Metadata  
+75               3           Spatial Metadata  
+76               2            Validation Flag  
+77               2            Validation Flag  
+78               2            Validation Flag  
+79               1            Validation Flag  
+80               2            Validation Flag  
+81               1            Validation Flag  
+82              35  Numeric - Requires Review  
+83              85        Confidence Interval  
+84             105  Numeric - Requires Review  
+85             280        Confidence Interval  
+86             135  Numeric - Requires Review  
+87             275        Confidence Interval  
+88             133  Numeric - Requires Review  
+89             250        Confidence Interval  
+90              58  Numeric - Requires Review  
+91             193        Confidence Interval  
+92             121  Numeric - Requires Review  
+93             263        Confidence Interval  
+94             184  Numeric - Requires Review  
+95             305        Confidence Interval  
+96             163  Numeric - Requires Review  
+97             299        Confidence Interval  
+98             134  Numeric - Requires Review  
+99             268        Confidence Interval  
+100              1            Validation Flag  
+101              1            Validation Flag  
+102              1            Validation Flag  
+
+CELL 1 | OUTPUT 5
+--------------------------------------------------------------------------------
+
+TARGET VARIABLE SUMMARY
+=================================================================
+
+
+CELL 1 | OUTPUT 6
+--------------------------------------------------------------------------------
+count    319.000000
+mean      32.481755
+std       16.579846
+min        9.300000
+25%       17.035000
+50%       30.090000
+75%       42.495000
+max       68.690000
+Name: asthma, dtype: float64
+
+CELL 1 | OUTPUT 7
+--------------------------------------------------------------------------------
+Skewness: 0.5555
+Kurtosis: -0.7445
+
+EDA output directory: /Users/e-money/Documents/MSBA 503 PROJ/EDA_Outputs
+
+INITIALIZATION VALIDATION PASSED
+
+
+CELL 2 | OUTPUT 1
+--------------------------------------------------------------------------------
+TARGET VARIABLE STATISTICS
+=================================================================
+
+
+CELL 2 | OUTPUT 2
+--------------------------------------------------------------------------------
+                       Statistic       Value
+0                   Observations  319.000000
+1                        Missing    0.000000
+2                           Mean   32.481755
+3                         Median   30.090000
+4             Standard Deviation   16.579846
+5                        Minimum    9.300000
+6                        Maximum   68.690000
+7                             Q1   17.035000
+8                             Q3   42.495000
+9                            IQR   25.460000
+10                      Skewness    0.555493
+11               Excess Kurtosis   -0.744514
+12  Coefficient of Variation (%)   51.043566
+13           Lower Outlier Bound  -21.155000
+14           Upper Outlier Bound   80.685000
+15                  IQR Outliers    0.000000
+16        Shapiro-Wilk Statistic    0.930361
+17          Shapiro-Wilk P-Value    0.000000
+
+CELL 2 | OUTPUT 3
+--------------------------------------------------------------------------------
+<Figure size 1800x1200 with 4 Axes>
+
+CELL 2 | OUTPUT 4
+--------------------------------------------------------------------------------
+<Figure size 1440x1440 with 2 Axes>
+
+CELL 2 | OUTPUT 5
+--------------------------------------------------------------------------------
+
+TOP 10 ASTHMA RATE TRACTS
+=================================================================
+
+
+CELL 2 | OUTPUT 6
+--------------------------------------------------------------------------------
+           tract  council_district  asthma  ACS2024Pop
+128  06073003103                 4   68.69        6442
+129  06073003105                 4   68.69        4870
+133  06073003112                 4   68.69        4261
+135  06073003114                 4   68.69        3195
+132  06073003111                 4   68.63        6194
+126  06073003004                 4   68.50        5395
+127  06073003101                 4   67.97        4120
+134  06073003113                 4   67.97        4701
+124  06073003001                 4   67.72        4537
+125  06073003003                 4   67.38        4845
+
+CELL 2 | OUTPUT 7
+--------------------------------------------------------------------------------
+
+BOTTOM 10 ASTHMA RATE TRACTS
+=================================================================
+
+
+CELL 2 | OUTPUT 8
+--------------------------------------------------------------------------------
+          tract  council_district  asthma  ACS2024Pop
+22  06073008324                 1    9.30        7023
+23  06073008327                 1    9.64        6039
+25  06073008330                 1    9.66        5321
+26  06073008331                 1    9.66        2648
+31  06073008369                 1    9.66        4624
+32  06073008370                 1    9.66        3757
+35  06073008373                 1    9.66        3323
+36  06073008374                 1    9.66        3952
+37  06073021501                 1    9.66        3844
+24  06073008328                 1    9.76        7814
+
+CELL 2 | OUTPUT 9
+--------------------------------------------------------------------------------
+
+IQR OUTLIER ASSESSMENT
+=================================================================
+Lower bound: -21.155
+Upper bound: 80.685
+Outliers identified: 0
+
+
+CELL 2 | OUTPUT 10
+--------------------------------------------------------------------------------
+Empty DataFrame
+Columns: [tract, council_district, asthma]
+Index: []
+
+CELL 2 | OUTPUT 11
+--------------------------------------------------------------------------------
+
+STEP 11 COMPLETE
+=================================================================
+Observations analyzed: 319
+Observations removed: 0
+Target transformations applied: None
+Files exported: 6
+Output directory: /Users/e-money/Documents/MSBA 503 PROJ/EDA_Outputs
+
+
+CELL 3 | OUTPUT 1
+--------------------------------------------------------------------------------
+ENVIRONMENTAL EXPOSURE SUMMARY
+======================================================================
+
+
+CELL 3 | OUTPUT 2
+--------------------------------------------------------------------------------
+     Variable      Category  Observations  Missing  Missing_Pct       Mean  \
+0       ozone       Primary           319        0       0.0000     0.0425   
+1          pm       Primary           319        0       0.0000     9.0793   
+2      diesel       Primary           319        0       0.0000     0.1559   
+3     traffic       Primary           319        0       0.0000   849.2969   
+4     RSEIhaz       Primary           319        0       0.0000  1122.2787   
+5        pest  Supplemental           319        0       0.0000     0.9034   
+6       drink  Supplemental           319        0       0.0000    20.8037   
+7        lead  Supplemental           314        5       1.5674    38.9237   
+8    cleanups  Supplemental           319        0       0.0000     6.0022   
+9   gwthreats  Supplemental           319        0       0.0000    13.1415   
+10        haz  Supplemental           319        0       0.0000     1.3835   
+11        iwb  Supplemental           319        0       0.0000    10.2226   
+12       swis  Supplemental           319        0       0.0000     2.7909   
+13      SmATS  Supplemental           319        0       0.0000    77.4034   
+
+      Median        Std      Min        Q1         Q3        Max  Skewness  \
+0     0.0420     0.0024   0.0390    0.0409     0.0437     0.0497    0.7361   
+1     9.1881     0.9926   7.4066    8.4537     9.3648    13.9666    2.2678   
+2     0.0729     0.3438   0.0065    0.0417     0.1488     3.4389    6.7836   
+3   664.8620   751.2898  29.4110  246.4885  1327.0350  6136.4710    1.8535   
+4   868.2918  1476.2443  14.1330  199.3110  1198.3858  9026.7533    3.0456   
+5     0.0000     8.9391   0.0000    0.0000     0.0000   142.2938   13.6640   
+6    19.6136     4.8602  17.4618   19.6136    19.6136    61.6837    5.2495   
+7    35.9717    24.2928   0.1399   20.3850    54.4713    95.1666    0.3686   
+8     1.7500    10.5086   0.0000    0.0000     8.0000    77.5000    3.4669   
+9     5.0000    22.7030   0.0000    0.0000    15.2500   180.5000    3.5005   
+10    0.5300     2.2106   0.0000    0.2300     1.3775    15.8150    3.4359   
+11   10.0000     7.0971   0.0000    4.0000    17.0000    37.0000    0.4433   
+12    0.4500     5.7701   0.0000    0.0000     3.0500    55.7000    4.5598   
+13   46.5000   103.7379   0.0000   23.2000    87.0250   844.4000    4.1240   
+
+    Zero_Count  Zero_Pct  
+0            0    0.0000  
+1            0    0.0000  
+2            0    0.0000  
+3            0    0.0000  
+4            0    0.0000  
+5          288   90.2821  
+6            0    0.0000  
+7            0    0.0000  
+8           99   31.0345  
+9           85   26.6458  
+10          11    3.4483  
+11          33   10.3448  
+12         141   44.2006  
+13           2    0.6270  
+
+CELL 3 | OUTPUT 3
+--------------------------------------------------------------------------------
+
+PRELIMINARY ENVIRONMENTAL ASSOCIATIONS
+======================================================================
+
+
+CELL 3 | OUTPUT 4
+--------------------------------------------------------------------------------
+     Variable      Category  Observations  Pearson_r  Pearson_p  Spearman_r  \
+1          pm       Primary           319   0.521025   0.000000    0.752686   
+4     RSEIhaz       Primary           319   0.417624   0.000000    0.712365   
+7        lead  Supplemental           314   0.627692   0.000000    0.582492   
+11        iwb  Supplemental           319   0.418448   0.000000    0.390193   
+12       swis  Supplemental           319   0.226903   0.000043    0.377941   
+9   gwthreats  Supplemental           319   0.189672   0.000661    0.361943   
+0       ozone       Primary           319  -0.350244   0.000000   -0.315380   
+5        pest  Supplemental           319  -0.087162   0.120279   -0.261003   
+8    cleanups  Supplemental           319   0.101261   0.070899    0.229457   
+2      diesel       Primary           319   0.152728   0.006273    0.176626   
+13      SmATS  Supplemental           319   0.066121   0.238950    0.084658   
+10        haz  Supplemental           319   0.101629   0.069873    0.067269   
+6       drink  Supplemental           319  -0.030988   0.581339    0.067154   
+3     traffic       Primary           319   0.065503   0.243378    0.019496   
+
+    Spearman_p  Abs_Spearman  
+1     0.000000      0.752686  
+4     0.000000      0.712365  
+7     0.000000      0.582492  
+11    0.000000      0.390193  
+12    0.000000      0.377941  
+9     0.000000      0.361943  
+0     0.000000      0.315380  
+5     0.000002      0.261003  
+8     0.000035      0.229457  
+2     0.001539      0.176626  
+13    0.131347      0.084658  
+10    0.230877      0.067269  
+6     0.231676      0.067154  
+3     0.728685      0.019496  
+
+CELL 3 | OUTPUT 5
+--------------------------------------------------------------------------------
+<Figure size 2040x2100 with 15 Axes>
+
+CELL 3 | OUTPUT 6
+--------------------------------------------------------------------------------
+<Figure size 2040x1200 with 6 Axes>
+
+CELL 3 | OUTPUT 7
+--------------------------------------------------------------------------------
+<Figure size 1440x960 with 1 Axes>
+
+CELL 3 | OUTPUT 8
+--------------------------------------------------------------------------------
+
+DISTRICT 8 VS OTHER DISTRICTS
+======================================================================
+
+
+CELL 3 | OUTPUT 9
+--------------------------------------------------------------------------------
+     Variable  District_8_Mean  District_8_Median  Other_Districts_Mean  \
+0       ozone           0.0409             0.0410                0.0427   
+1          pm          11.1054            11.0658                8.8533   
+2      diesel           0.3708             0.2479                0.1320   
+3     traffic        1185.6431           975.1150              811.7949   
+4     RSEIhaz        4747.6551          5378.1652              718.0556   
+5        pest           0.2926             0.0000                0.9715   
+6       drink          24.9036            20.1371               20.3466   
+7        lead          52.1038            47.5166               37.4800   
+8    cleanups           6.4234             0.6500                5.9552   
+9   gwthreats          21.6016             9.9000               12.1983   
+10        haz           2.3086             0.5225                1.2804   
+11        iwb          17.4688            20.0000                9.4146   
+12       swis           7.7375             5.4250                2.2394   
+13      SmATS          76.3766            42.8250               77.5179   
+
+    Other_Districts_Median  Mean_Difference  Relative_Difference_Pct  
+0                   0.0422          -0.0018                  -4.1097  
+1                   8.9631           2.2521                  25.4376  
+2                   0.0657           0.2389                 180.9970  
+3                 569.9550         373.8482                  46.0521  
+4                 779.1643        4029.5995                 561.1821  
+5                   0.0000          -0.6789                 -69.8799  
+6                  19.6136           4.5571                  22.3973  
+7                  33.8662          14.6239                  39.0178  
+8                   1.7500           0.4682                   7.8622  
+9                   4.0000           9.4033                  77.0873  
+10                  0.5300           1.0282                  80.3074  
+11                 10.0000           8.0541                  85.5489  
+12                  0.1000           5.4981                 245.5208  
+13                 46.5500          -1.1414                  -1.4724  
+
+CELL 3 | OUTPUT 10
+--------------------------------------------------------------------------------
+
+REPEATED ASTHMA RATE AUDIT
+======================================================================
+
+
+CELL 3 | OUTPUT 11
+--------------------------------------------------------------------------------
+     council_district  asthma  Tract_Count
+65                  3   38.74           12
+7                   1   13.64           11
+134                 6   26.04           10
+13                  1   14.83            9
+2                   1    9.66            7
+167                 8   40.03            7
+116                 5   19.40            7
+118                 6   13.35            6
+213                 9   58.66            6
+185                 8   64.05            5
+25                  2   21.09            5
+60                  3   33.49            4
+97                  5   13.92            4
+145                 7   30.93            4
+95                  4   68.69            4
+
+CELL 3 | OUTPUT 12
+--------------------------------------------------------------------------------
+
+STEP 12 COMPLETE
+======================================================================
+Observations analyzed: 319
+Environmental indicators: 14
+Primary indicators: 5
+Supplemental indicators: 9
+Observations removed: 0
+Transformations applied: None
+Files exported: 7
+Output directory: /Users/e-money/Documents/MSBA 503 PROJ/EDA_Outputs
+
+
+CELL 4 | OUTPUT 1
+--------------------------------------------------------------------------------
+SOCIOECONOMIC AND HEALTH DESCRIPTIVE STATISTICS
+===========================================================================
+
+
+CELL 4 | OUTPUT 2
+--------------------------------------------------------------------------------
+                   Variable                      Category  Observations  \
+0                       edu                 Socioeconomic           319   
+1                      ling                 Socioeconomic           319   
+2                       pov                 Socioeconomic           319   
+3                     unemp                 Socioeconomic           319   
+4                  housingB                 Socioeconomic           318   
+5                 pop_und10              Age Demographics           319   
+6                 pop_10_64              Age Demographics           319   
+7                  pop_ov64              Age Demographics           319   
+8                      hisp    Racial/Ethnic Demographics           319   
+9                     white    Racial/Ethnic Demographics           319   
+10                    black    Racial/Ethnic Demographics           319   
+11                    amind    Racial/Ethnic Demographics           319   
+12                    asian    Racial/Ethnic Demographics           319   
+13                   pacisl    Racial/Ethnic Demographics           319   
+14                  othmult    Racial/Ethnic Demographics           319   
+15       smoking_prevalence  Behavioral Health and Access           319   
+16    lack_health_insurance  Behavioral Health and Access           319   
+17          routine_checkup  Behavioral Health and Access           319   
+18      lack_transportation  Behavioral Health and Access           319   
+19          food_insecurity  Behavioral Health and Access           319   
+20       housing_insecurity  Behavioral Health and Access           319   
+21  adult_asthma_prevalence      Existing Health Outcomes           319   
+22          copd_prevalence      Existing Health Outcomes           319   
+23       obesity_prevalence      Existing Health Outcomes           319   
+24                 diabetes      Existing Health Outcomes           319   
+25                      lbw           Supplemental Health           314   
+26                      cvd           Supplemental Health           319   
+
+    Missing  Missing_Pct     Mean   Median      Std    Min       Q1       Q3  \
+0         0       0.0000   9.5689   4.8789  10.9350   0.00   2.1486  12.2378   
+1         0       0.0000   6.6134   4.5910   6.5981   0.00   1.8301   9.1688   
+2         0       0.0000  23.3838  19.9257  15.0172   0.00  12.1131  30.4061   
+3         0       0.0000   5.9519   5.1412   3.9396   0.00   3.5439   7.6457   
+4         1       0.3135  18.5090  16.4525  10.4861   0.00  11.6357  23.5670   
+5         0       0.0000   9.8464   9.8200   5.2980   0.00   6.4950  12.7200   
+6         0       0.0000  75.3337  75.5100   9.6470  20.01  69.5250  80.6900   
+7         0       0.0000  14.8197  13.7600   8.6091   0.00   9.4350  18.7800   
+8         0       0.0000  28.9425  20.7600  22.6571   2.27  12.9750  37.2900   
+9         0       0.0000  42.7572  45.3900  23.3306   0.29  21.7700  61.3850   
+10        0       0.0000   5.2567   2.9100   6.2359   0.00   0.8450   7.0150   
+11        0       0.0000   0.1539   0.0000   0.4221   0.00   0.0000   0.0850   
+12        0       0.0000  16.2624  10.6500  15.0337   0.00   4.7000  23.3350   
+13        0       0.0000   0.3745   0.0000   1.1461   0.00   0.0000   0.3300   
+14        0       0.0000   6.2526   5.9300   3.6581   0.00   3.6600   8.6400   
+15        0       0.0000   9.2903   8.6000   3.0333   4.80   7.2000  10.5500   
+16        0       0.0000   8.2176   6.0000   5.6921   2.50   4.2500  10.2500   
+17        0       0.0000  72.1649  72.1000   4.0208  58.20  69.3000  74.9000   
+18        0       0.0000   8.5141   7.1000   4.4636   3.40   5.2000  10.4000   
+19        0       0.0000  15.3458  12.1000   9.6837   4.80   7.9000  19.9000   
+20        0       0.0000  13.3608  11.0000   7.1840   3.70   8.0000  17.0500   
+21        0       0.0000   8.9379   9.0000   0.6716   7.10   8.5000   9.3000   
+22        0       0.0000   4.1298   4.0000   1.2771   1.00   3.3000   4.7500   
+23        0       0.0000  24.3172  23.8000   4.3173  16.00  20.9500  26.5500   
+24        0       0.0000   9.2263   8.8000   3.1057   1.20   7.1000  11.2500   
+25        5       1.5674   5.4218   5.4350   1.6385   1.02   4.2800   6.4500   
+26        0       0.0000  10.8177   9.3400   3.5639   6.12   8.2150  13.9300   
+
+         Max  Skewness  Zero_Count  
+0    58.9766    1.6724           9  
+1    35.9473    1.6882          30  
+2   100.0000    1.1230           2  
+3    33.9623    2.1385           6  
+4   100.0000    2.2992           1  
+5    36.2900    1.0497           6  
+6   100.0000   -0.7622           0  
+7    79.9900    2.2003           2  
+8    96.5600    1.2903           0  
+9    88.8800   -0.1679           0  
+10   40.0000    1.9350          28  
+11    3.0700    4.0822         236  
+12   70.5200    1.2188           2  
+13   13.7300    7.3820         220  
+14   24.7100    0.7318           2  
+15   27.3000    1.5268           0  
+16   26.3000    1.4391           0  
+17   89.1000    0.0701           0  
+18   34.9000    1.5748           0  
+19   53.7000    1.2934           0  
+20   35.6000    1.1170           0  
+21   11.4000    0.1988           0  
+22   13.7000    1.7398           0  
+23   40.2000    0.6903           0  
+24   20.8000    0.4394           0  
+25   10.9800    0.4410           0  
+26   20.5900    0.7987           0  
+
+CELL 4 | OUTPUT 3
+--------------------------------------------------------------------------------
+
+PRELIMINARY CONTROL VARIABLE ASSOCIATIONS
+===========================================================================
+
+
+CELL 4 | OUTPUT 4
+--------------------------------------------------------------------------------
+                   Variable                      Category  Observations  \
+26                      cvd           Supplemental Health           319   
+16    lack_health_insurance  Behavioral Health and Access           319   
+20       housing_insecurity  Behavioral Health and Access           319   
+8                      hisp    Racial/Ethnic Demographics           319   
+19          food_insecurity  Behavioral Health and Access           319   
+15       smoking_prevalence  Behavioral Health and Access           319   
+18      lack_transportation  Behavioral Health and Access           319   
+23       obesity_prevalence      Existing Health Outcomes           319   
+0                       edu                 Socioeconomic           319   
+10                    black    Racial/Ethnic Demographics           319   
+9                     white    Racial/Ethnic Demographics           319   
+24                 diabetes      Existing Health Outcomes           319   
+2                       pov                 Socioeconomic           319   
+22          copd_prevalence      Existing Health Outcomes           319   
+21  adult_asthma_prevalence      Existing Health Outcomes           319   
+4                  housingB                 Socioeconomic           318   
+14                  othmult    Racial/Ethnic Demographics           319   
+1                      ling                 Socioeconomic           319   
+17          routine_checkup  Behavioral Health and Access           319   
+25                      lbw           Supplemental Health           314   
+3                     unemp                 Socioeconomic           319   
+12                    asian    Racial/Ethnic Demographics           319   
+5                 pop_und10              Age Demographics           319   
+7                  pop_ov64              Age Demographics           319   
+11                    amind    Racial/Ethnic Demographics           319   
+13                   pacisl    Racial/Ethnic Demographics           319   
+6                 pop_10_64              Age Demographics           319   
+
+    Pearson_r  Pearson_p  Spearman_r  Spearman_p  Abs_Spearman  
+26   0.885338   0.000000    0.881564    0.000000      0.881564  
+16   0.766027   0.000000    0.807936    0.000000      0.807936  
+20   0.784448   0.000000    0.781436    0.000000      0.781436  
+8    0.707785   0.000000    0.763038    0.000000      0.763038  
+19   0.763590   0.000000    0.760913    0.000000      0.760913  
+15   0.712946   0.000000    0.759173    0.000000      0.759173  
+18   0.719406   0.000000    0.736939    0.000000      0.736939  
+23   0.725059   0.000000    0.733184    0.000000      0.733184  
+0    0.702489   0.000000    0.707503    0.000000      0.707503  
+10   0.599348   0.000000    0.649611    0.000000      0.649611  
+9   -0.686089   0.000000   -0.620911    0.000000      0.620911  
+24   0.621013   0.000000    0.574437    0.000000      0.574437  
+2    0.567161   0.000000    0.546672    0.000000      0.546672  
+22   0.464107   0.000000    0.513509    0.000000      0.513509  
+21   0.332503   0.000000    0.368592    0.000000      0.368592  
+4    0.350389   0.000000    0.360290    0.000000      0.360290  
+14  -0.329406   0.000000   -0.348900    0.000000      0.348900  
+1    0.410742   0.000000    0.341170    0.000000      0.341170  
+17  -0.314362   0.000000   -0.334930    0.000000      0.334930  
+25   0.319504   0.000000    0.329655    0.000000      0.329655  
+3    0.291141   0.000000    0.302421    0.000000      0.302421  
+12  -0.181507   0.001129   -0.167709    0.002656      0.167709  
+5    0.145187   0.009412    0.153555    0.005994      0.153555  
+7   -0.166828   0.002800   -0.139801    0.012440      0.139801  
+11   0.019337   0.730809    0.077536    0.167132      0.077536  
+13   0.138173   0.013511    0.051460    0.359615      0.051460  
+6    0.069188   0.217816    0.046047    0.412429      0.046047  
+
+CELL 4 | OUTPUT 5
+--------------------------------------------------------------------------------
+
+DISTRICT 8 SOCIOECONOMIC AND HEALTH COMPARISON
+===========================================================================
+
+
+CELL 4 | OUTPUT 6
+--------------------------------------------------------------------------------
+                   Variable                      Category  District_8_Mean  \
+0                       edu                 Socioeconomic          24.8562   
+1                      ling                 Socioeconomic          14.8937   
+2                       pov                 Socioeconomic          36.5404   
+3                     unemp                 Socioeconomic           9.4075   
+4                  housingB                 Socioeconomic          24.6624   
+5                 pop_und10              Age Demographics          11.1109   
+6                 pop_10_64              Age Demographics          76.1891   
+7                  pop_ov64              Age Demographics          12.7009   
+8                      hisp    Racial/Ethnic Demographics          73.7631   
+9                     white    Racial/Ethnic Demographics          11.6759   
+10                    black    Racial/Ethnic Demographics           5.1253   
+11                    amind    Racial/Ethnic Demographics           0.1191   
+12                    asian    Racial/Ethnic Demographics           6.4775   
+13                   pacisl    Racial/Ethnic Demographics           0.1175   
+14                  othmult    Racial/Ethnic Demographics           2.7225   
+15       smoking_prevalence  Behavioral Health and Access          12.2594   
+16    lack_health_insurance  Behavioral Health and Access          18.4906   
+17          routine_checkup  Behavioral Health and Access          69.7031   
+18      lack_transportation  Behavioral Health and Access          14.3781   
+19          food_insecurity  Behavioral Health and Access          29.1875   
+20       housing_insecurity  Behavioral Health and Access          24.1375   
+21  adult_asthma_prevalence      Existing Health Outcomes           8.8969   
+22          copd_prevalence      Existing Health Outcomes           4.8875   
+23       obesity_prevalence      Existing Health Outcomes          30.3375   
+24                 diabetes      Existing Health Outcomes          12.8781   
+25                      lbw           Supplemental Health           5.7868   
+26                      cvd           Supplemental Health          16.8325   
+
+    District_8_Median  Other_Districts_Mean  Other_Districts_Median  \
+0             25.1946                7.8644                  4.0204   
+1             13.7925                5.6902                  4.2179   
+2             38.9444               21.9168                 18.9425   
+3              8.2655                5.5667                  4.8656   
+4             23.6986               17.8205                 15.7138   
+5             12.4000                9.7054                  9.6800   
+6             75.3800               75.2383                 75.6300   
+7             11.4550               15.0560                 13.9100   
+8             77.0200               23.9451                 19.3500   
+9              8.5100               46.2227                 47.4200   
+10             3.3150                5.2714                  2.7500   
+11             0.0000                0.1578                  0.0000   
+12             3.8250               17.3534                 11.7300   
+13             0.0000                0.4032                  0.0000   
+14             1.4800                6.6462                  6.4000   
+15            12.1000                8.9592                  8.4000   
+16            18.7500                7.0721                  5.6000   
+17            69.7000               72.4394                 72.5000   
+18            14.9000                7.8603                  6.7000   
+19            31.3500               13.8024                 11.0000   
+20            25.5500               12.1592                 10.5000   
+21             8.8500                8.9425                  9.0000   
+22             4.4500                4.0453                  4.0000   
+23            31.0500               23.6460                 23.4000   
+24            12.7500                8.8192                  8.6000   
+25             5.8200                5.3818                  5.3000   
+26            15.9200               10.1470                  9.1000   
+
+    Mean_Difference  Relative_Difference_Pct  
+0           16.9918                 216.0589  
+1            9.2036                 161.7451  
+2           14.6236                  66.7231  
+3            3.8408                  68.9968  
+4            6.8419                  38.3931  
+5            1.4055                  14.4816  
+6            0.9507                   1.2636  
+7           -2.3550                 -15.6418  
+8           49.8180                 208.0512  
+9          -34.5467                 -74.7398  
+10          -0.1460                  -2.7706  
+11          -0.0387                 -24.5341  
+12         -10.8759                 -62.6731  
+13          -0.2857                 -70.8585  
+14          -3.9237                 -59.0368  
+15           3.3001                  36.8351  
+16          11.4185                 161.4578  
+17          -2.7362                  -3.7773  
+18           6.5178                  82.9213  
+19          15.3851                 111.4662  
+20          11.9783                  98.5117  
+21          -0.0456                  -0.5103  
+22           0.8422                  20.8193  
+23           6.6915                  28.2987  
+24           4.0590                  46.0243  
+25           0.4049                   7.5241  
+26           6.6855                  65.8858  
+
+CELL 4 | OUTPUT 7
+--------------------------------------------------------------------------------
+<Figure size 1920x840 with 6 Axes>
+
+CELL 4 | OUTPUT 8
+--------------------------------------------------------------------------------
+<Figure size 1920x420 with 3 Axes>
+
+CELL 4 | OUTPUT 9
+--------------------------------------------------------------------------------
+<Figure size 1920x1260 with 9 Axes>
+
+CELL 4 | OUTPUT 10
+--------------------------------------------------------------------------------
+<Figure size 1920x840 with 6 Axes>
+
+CELL 4 | OUTPUT 11
+--------------------------------------------------------------------------------
+<Figure size 1920x840 with 6 Axes>
+
+CELL 4 | OUTPUT 12
+--------------------------------------------------------------------------------
+<Figure size 1920x420 with 3 Axes>
+
+CELL 4 | OUTPUT 13
+--------------------------------------------------------------------------------
+<Figure size 1440x1440 with 1 Axes>
+
+CELL 4 | OUTPUT 14
+--------------------------------------------------------------------------------
+
+TOP 20 OVERALL ASTHMA ASSOCIATIONS
+===========================================================================
+
+
+CELL 4 | OUTPUT 15
+--------------------------------------------------------------------------------
+                   Variable                      Category  Pearson_r  \
+14                      cvd           Supplemental Health     0.8853   
+15    lack_health_insurance  Behavioral Health and Access     0.7660   
+16       housing_insecurity  Behavioral Health and Access     0.7844   
+17                     hisp    Racial/Ethnic Demographics     0.7078   
+18          food_insecurity  Behavioral Health and Access     0.7636   
+19       smoking_prevalence  Behavioral Health and Access     0.7129   
+0                        pm                       Primary     0.5210   
+20      lack_transportation  Behavioral Health and Access     0.7194   
+21       obesity_prevalence      Existing Health Outcomes     0.7251   
+1                   RSEIhaz                       Primary     0.4176   
+22                      edu                 Socioeconomic     0.7025   
+23                    black    Racial/Ethnic Demographics     0.5993   
+24                    white    Racial/Ethnic Demographics    -0.6861   
+2                      lead                  Supplemental     0.6277   
+25                 diabetes      Existing Health Outcomes     0.6210   
+26                      pov                 Socioeconomic     0.5672   
+27          copd_prevalence      Existing Health Outcomes     0.4641   
+3                       iwb                  Supplemental     0.4184   
+4                      swis                  Supplemental     0.2269   
+28  adult_asthma_prevalence      Existing Health Outcomes     0.3325   
+
+    Spearman_r  Abs_Spearman  
+14      0.8816        0.8816  
+15      0.8079        0.8079  
+16      0.7814        0.7814  
+17      0.7630        0.7630  
+18      0.7609        0.7609  
+19      0.7592        0.7592  
+0       0.7527        0.7527  
+20      0.7369        0.7369  
+21      0.7332        0.7332  
+1       0.7124        0.7124  
+22      0.7075        0.7075  
+23      0.6496        0.6496  
+24     -0.6209        0.6209  
+2       0.5825        0.5825  
+25      0.5744        0.5744  
+26      0.5467        0.5467  
+27      0.5135        0.5135  
+3       0.3902        0.3902  
+4       0.3779        0.3779  
+28      0.3686        0.3686  
+
+CELL 4 | OUTPUT 16
+--------------------------------------------------------------------------------
+
+DEMOGRAPHIC COMPOSITION AUDIT
+===========================================================================
+
+
+CELL 4 | OUTPUT 17
+--------------------------------------------------------------------------------
+                        Group  Mean_Row_Total  Min_Row_Total  Max_Row_Total  \
+0            Age Demographics       99.999843          99.99         100.01   
+1  Racial/Ethnic Demographics       99.999843          99.98         100.02   
+
+   Std_Row_Total  
+0       0.004655  
+1       0.007158  
+
+CELL 4 | OUTPUT 18
+--------------------------------------------------------------------------------
+
+STEP 13 COMPLETE
+===========================================================================
+Observations analyzed: 319
+Control variables analyzed: 27
+Environmental variables: 14
+Combined candidate variables: 41
+Observations removed: 0
+Transformations applied: None
+Files exported: 12
+Output directory: /Users/e-money/Documents/MSBA 503 PROJ/EDA_Outputs
+
+
+CELL 5 | OUTPUT 1
+--------------------------------------------------------------------------------
+DISTRICT-LEVEL ASTHMA BENCHMARKING
+===========================================================================
+
+
+CELL 5 | OUTPUT 2
+--------------------------------------------------------------------------------
+   council_district  Tract_Count  Assigned_Tract_Population  Asthma_Mean  \
+3                 4           31                     146741      61.0984   
+7                 8           32                     143914      49.1800   
+8                 9           35                     169156      45.0286   
+2                 3           47                     157972      34.5481   
+6                 7           33                     162488      33.0876   
+1                 2           35                     145690      24.0789   
+5                 6           32                     146223      20.6941   
+4                 5           35                     154605      17.1203   
+0                 1           39                     158872      12.7703   
+
+   Asthma_Median  Asthma_Std  Asthma_Min  Asthma_Max  Adult_Asthma_Mean  \
+3          62.68      7.0403       51.04       68.69             9.0065   
+7          46.94      9.6686       39.90       64.05             8.8969   
+8          49.21     13.5522       16.99       58.66             9.5829   
+2          33.53      7.6239       18.67       49.34             9.1191   
+6          32.02      4.3443       24.76       42.50             9.2545   
+1          23.96      6.2103       13.64       35.87             9.2571   
+5          24.34      6.8739       13.35       40.40             8.1188   
+4          16.85      2.3155       13.25       24.71             8.3543   
+0          13.64      2.2280        9.30       15.94             8.7615   
+
+   Asthma_Rank  
+3            1  
+7            2  
+8            3  
+2            4  
+6            5  
+1            6  
+5            7  
+4            8  
+0            9  
+
+CELL 5 | OUTPUT 3
+--------------------------------------------------------------------------------
+
+DISTRICT INDICATOR MEANS
+===========================================================================
+
+
+CELL 5 | OUTPUT 4
+--------------------------------------------------------------------------------
+                   asthma  adult_asthma_prevalence       pm    RSEIhaz  \
+council_district                                                         
+1                 12.7703                   8.7615   8.3150   331.4966   
+2                 24.0789                   9.2571   8.7532   944.9049   
+3                 34.5481                   9.1191   9.3266  1182.7672   
+4                 61.0984                   9.0065   9.4126  1291.4554   
+5                 17.1203                   8.3543   8.0947    27.5017   
+6                 20.6941                   8.1188   8.4442   201.9376   
+7                 33.0876                   9.2545   8.9950   724.9770   
+8                 49.1800                   8.8969  11.1054  4747.6551   
+9                 45.0286                   9.5829   9.4215   945.9410   
+
+                  diesel    traffic   ozone     lead    swis  gwthreats  \
+council_district                                                          
+1                 0.0833   679.0779  0.0423  23.9555  0.5308     2.9115   
+2                 0.0716   578.2103  0.0409  45.0123  1.9743    20.1457   
+3                 0.4040   719.5463  0.0401  32.2487  3.0426    27.5979   
+4                 0.0647   712.8552  0.0420  63.2020  2.6452     9.6774   
+5                 0.0617   876.5949  0.0470  14.8062  1.1571     4.7429   
+6                 0.0823   917.3347  0.0444  23.4233  5.2922     7.1078   
+7                 0.0757   901.1984  0.0435  36.5525  1.5879    10.3803   
+8                 0.3708  1185.6431  0.0409  52.1038  7.7375    21.6016   
+9                 0.1096  1159.1848  0.0422  65.6728  1.8757     9.9757   
+
+                     haz      iwb      edu      pov   unemp     ling  \
+council_district                                                       
+1                 0.9449   7.2051   2.1138  15.1098  4.9910   4.5271   
+2                 1.1630  10.0000   4.4381  18.6016  4.8445   3.0299   
+3                 2.6169   8.6383   5.1495  21.6461  6.2869   3.3277   
+4                 0.6139  13.7097  19.4631  32.0795  6.3307   8.9080   
+5                 0.3229   6.7429   3.0288  10.2236  4.2548   5.2469   
+6                 2.7275   6.7812   5.9896  21.1424  5.0983   8.0381   
+7                 0.8085  10.3939   5.8099  21.0331  6.1079   3.1460   
+8                 2.3086  17.4688  24.8562  36.5404  9.4075  14.8937   
+9                 0.6464  12.6857  19.5581  37.4140  6.5162  10.6642   
+
+                  housingB  smoking_prevalence  lack_health_insurance  \
+council_district                                                        
+1                  15.2156              6.6333                 3.8949   
+2                  15.5141              8.6914                 5.5629   
+3                  17.9113              8.9149                 6.4809   
+4                  20.1287             11.7742                13.1419   
+5                  11.3472              6.8857                 3.7171   
+6                  18.2704              7.9125                 5.4469   
+7                  19.0377              9.0909                 6.4424   
+8                  24.6624             12.2594                18.4906   
+9                  25.7803             12.2914                12.9743   
+
+                  lack_transportation  food_insecurity  housing_insecurity  \
+council_district                                                             
+1                              5.3205           7.9000              7.5641   
+2                              6.5343          10.3971             10.0086   
+3                              7.3106          11.9511             11.6574   
+4                             12.1129          24.7065             20.2290   
+5                              4.7829           7.7857              7.1314   
+6                              7.0812          12.4344              9.9312   
+7                              7.6242          12.7758             11.7818   
+8                             14.3781          29.1875             24.1375   
+9                             13.0000          24.8486             20.3771   
+
+                  routine_checkup      cvd  
+council_district                            
+1                         73.3821   6.8741  
+2                         72.5543   8.7434  
+3                         70.8277   9.8572  
+4                         72.3387  16.2581  
+5                         76.4886   8.8811  
+6                         72.1469   9.8397  
+7                         72.2606   9.2248  
+8                         69.7031  16.8325  
+9                         69.9143  12.5906  
+
+CELL 5 | OUTPUT 5
+--------------------------------------------------------------------------------
+
+DISTRICT INDICATOR RANKINGS
+===========================================================================
+
+
+CELL 5 | OUTPUT 6
+--------------------------------------------------------------------------------
+                  asthma  adult_asthma_prevalence  pm  RSEIhaz  diesel  \
+council_district                                                         
+1                      9                        7   8        7       4   
+2                      6                        2   6        5       7   
+3                      4                        4   4        3       1   
+4                      1                        5   3        2       8   
+5                      8                        8   9        9       9   
+6                      7                        9   7        8       5   
+7                      5                        3   5        6       6   
+8                      2                        6   1        1       2   
+9                      3                        1   2        4       3   
+
+                  traffic  ozone  lead  swis  gwthreats  haz  iwb  edu  pov  \
+council_district                                                              
+1                       8      4     7     9          9    5    7    9    8   
+2                       9      8     4     5          3    4    5    7    7   
+3                       6      9     6     3          1    2    6    6    4   
+4                       7      6     2     4          6    8    2    3    3   
+5                       5      1     9     8          8    9    9    8    9   
+6                       3      2     8     2          7    1    8    4    5   
+7                       4      3     5     7          4    6    4    5    6   
+8                       1      7     3     1          2    3    1    1    2   
+9                       2      5     1     6          5    7    3    2    1   
+
+                  unemp  ling  housingB  smoking_prevalence  \
+council_district                                              
+1                     7     6         8                   9   
+2                     8     9         7                   6   
+3                     4     7         6                   5   
+4                     3     3         3                   3   
+5                     9     5         9                   8   
+6                     6     4         5                   7   
+7                     5     8         4                   4   
+8                     1     1         2                   2   
+9                     2     2         1                   1   
+
+                  lack_health_insurance  lack_transportation  food_insecurity  \
+council_district                                                                
+1                                     8                    8                8   
+2                                     6                    7                7   
+3                                     4                    5                6   
+4                                     2                    3                3   
+5                                     9                    9                9   
+6                                     7                    6                5   
+7                                     5                    4                4   
+8                                     1                    1                1   
+9                                     3                    2                2   
+
+                  housing_insecurity  routine_checkup  cvd  
+council_district                                            
+1                                  8                8    9  
+2                                  6                7    8  
+3                                  5                3    4  
+4                                  3                6    2  
+5                                  9                9    7  
+6                                  7                4    5  
+7                                  4                5    6  
+8                                  1                1    1  
+9                                  2                2    3  
+
+CELL 5 | OUTPUT 7
+--------------------------------------------------------------------------------
+
+DISTRICT 8 BENCHMARKING REPORT
+===========================================================================
+
+
+CELL 5 | OUTPUT 8
+--------------------------------------------------------------------------------
+                   Variable  District_8_Mean  Other_Districts_Mean  \
+11                      iwb          17.4688                9.4146   
+21       housing_insecurity          24.1375               12.1592   
+20          food_insecurity          29.1875               13.8024   
+19      lack_transportation          14.3781                7.8603   
+18    lack_health_insurance          18.4906                7.0721   
+15                     ling          14.8937                5.6902   
+14                    unemp           9.4075                5.5667   
+12                      edu          24.8562                7.8644   
+22          routine_checkup          69.7031               72.4394   
+23                      cvd          16.8325               10.1470   
+8                      swis           7.7375                2.2394   
+5                   traffic        1185.6431              811.7949   
+3                   RSEIhaz        4747.6551              718.0556   
+2                        pm          11.1054                8.8533   
+13                      pov          36.5404               21.9168   
+16                 housingB          24.6624               17.8205   
+17       smoking_prevalence          12.2594                8.9592   
+4                    diesel           0.3708                0.1320   
+9                 gwthreats          21.6016               12.1983   
+0                    asthma          49.1800               30.6199   
+10                      haz           2.3086                1.2804   
+7                      lead          52.1038               37.4800   
+1   adult_asthma_prevalence           8.8969                8.9425   
+6                     ozone           0.0409                0.0427   
+
+    Citywide_Tract_Mean  District_8_Rank  Highest_Mean_District  \
+11              10.2226                1                      8   
+21              13.3608                1                      8   
+20              15.3458                1                      8   
+19               8.5141                1                      8   
+18               8.2176                1                      8   
+15               6.6134                1                      8   
+14               5.9519                1                      8   
+12               9.5689                1                      8   
+22              72.1649                1                      5   
+23              10.8177                1                      8   
+8                2.7909                1                      8   
+5              849.2969                1                      8   
+3             1122.2787                1                      8   
+2                9.0793                1                      8   
+13              23.3838                2                      9   
+16              18.5090                2                      9   
+17               9.2903                2                      9   
+4                0.1559                2                      3   
+9               13.1415                2                      3   
+0               32.4818                2                      4   
+10               1.3835                3                      6   
+7               38.9237                3                      9   
+1                8.9379                6                      9   
+6                0.0425                7                      5   
+
+    Lowest_Mean_District  Relative_Difference_Pct  
+11                     5                  85.5489  
+21                     5                  98.5117  
+20                     5                 111.4662  
+19                     5                  82.9213  
+18                     5                 161.4578  
+15                     2                 161.7451  
+14                     5                  68.9968  
+12                     1                 216.0589  
+22                     8                  -3.7773  
+23                     1                  65.8858  
+8                      1                 245.5208  
+5                      2                  46.0521  
+3                      5                 561.1821  
+2                      5                  25.4376  
+13                     5                  66.7231  
+16                     5                  38.3931  
+17                     1                  36.8351  
+4                      5                 180.9970  
+9                      1                  77.0873  
+0                      1                  60.6143  
+10                     5                  80.3074  
+7                      5                  39.0178  
+1                      6                  -0.5103  
+6                      3                  -4.1097  
+
+CELL 5 | OUTPUT 9
+--------------------------------------------------------------------------------
+<Figure size 1440x840 with 1 Axes>
+
+CELL 5 | OUTPUT 10
+--------------------------------------------------------------------------------
+<Figure size 1560x840 with 1 Axes>
+
+CELL 5 | OUTPUT 11
+--------------------------------------------------------------------------------
+<Figure size 2280x840 with 2 Axes>
+
+CELL 5 | OUTPUT 12
+--------------------------------------------------------------------------------
+<Figure size 2280x840 with 2 Axes>
+
+CELL 5 | OUTPUT 13
+--------------------------------------------------------------------------------
+
+HIGH ASTHMA BURDEN CONCENTRATION
+===========================================================================
+Citywide 75th percentile: 42.495
+Citywide 90th percentile: 58.66
+
+
+CELL 5 | OUTPUT 14
+--------------------------------------------------------------------------------
+   council_district  Total_Tracts  Upper_Quartile_Tracts  Upper_Decile_Tracts  \
+3                 4            31                     31                   19   
+8                 9            35                     25                    6   
+7                 8            32                     18                    8   
+2                 3            47                      5                    0   
+6                 7            33                      1                    0   
+0                 1            39                      0                    0   
+1                 2            35                      0                    0   
+4                 5            35                      0                    0   
+5                 6            32                      0                    0   
+
+   Upper_Quartile_Pct  Upper_Decile_Pct  
+3            100.0000           61.2903  
+8             71.4286           17.1429  
+7             56.2500           25.0000  
+2             10.6383            0.0000  
+6              3.0303            0.0000  
+0              0.0000            0.0000  
+1              0.0000            0.0000  
+4              0.0000            0.0000  
+5              0.0000            0.0000  
+
+CELL 5 | OUTPUT 15
+--------------------------------------------------------------------------------
+
+DISTRICT 8 EXECUTIVE SUMMARY
+===========================================================================
+Asthma burden rank: 2 of 9
+Indicators ranked highest: 14 of 24
+Indicators ranked in top 3: 22 of 24
+
+INDICATORS WHERE DISTRICT 8 RANKS FIRST
+
+
+CELL 5 | OUTPUT 16
+--------------------------------------------------------------------------------
+                 Variable  District_8_Mean  Other_Districts_Mean  \
+11                    iwb          17.4688                9.4146   
+21     housing_insecurity          24.1375               12.1592   
+20        food_insecurity          29.1875               13.8024   
+19    lack_transportation          14.3781                7.8603   
+18  lack_health_insurance          18.4906                7.0721   
+15                   ling          14.8937                5.6902   
+14                  unemp           9.4075                5.5667   
+12                    edu          24.8562                7.8644   
+22        routine_checkup          69.7031               72.4394   
+23                    cvd          16.8325               10.1470   
+8                    swis           7.7375                2.2394   
+5                 traffic        1185.6431              811.7949   
+3                 RSEIhaz        4747.6551              718.0556   
+2                      pm          11.1054                8.8533   
+
+    Citywide_Tract_Mean  District_8_Rank  Highest_Mean_District  \
+11              10.2226                1                      8   
+21              13.3608                1                      8   
+20              15.3458                1                      8   
+19               8.5141                1                      8   
+18               8.2176                1                      8   
+15               6.6134                1                      8   
+14               5.9519                1                      8   
+12               9.5689                1                      8   
+22              72.1649                1                      5   
+23              10.8177                1                      8   
+8                2.7909                1                      8   
+5              849.2969                1                      8   
+3             1122.2787                1                      8   
+2                9.0793                1                      8   
+
+    Lowest_Mean_District  Relative_Difference_Pct  
+11                     5                  85.5489  
+21                     5                  98.5117  
+20                     5                 111.4662  
+19                     5                  82.9213  
+18                     5                 161.4578  
+15                     2                 161.7451  
+14                     5                  68.9968  
+12                     1                 216.0589  
+22                     8                  -3.7773  
+23                     1                  65.8858  
+8                      1                 245.5208  
+5                      2                  46.0521  
+3                      5                 561.1821  
+2                      5                  25.4376  
+
+CELL 5 | OUTPUT 17
+--------------------------------------------------------------------------------
+
+STEP 14 COMPLETE
+===========================================================================
+Observations analyzed: 319
+Districts analyzed: 9
+Benchmark indicators: 24
+Observations removed: 0
+Master dataset modified: No
+CSV files exported: 8
+Visualizations exported: 4
+Total files exported: 12
+Output directory: /Users/e-money/Documents/MSBA 503 PROJ/EDA_Outputs
+
+
+CELL 6 | OUTPUT 1
+--------------------------------------------------------------------------------
+CORRELATION MATRIX VALIDATION
+===========================================================================
+Candidate predictors: 41
+Pearson matrix: (42, 42)
+Spearman matrix: (42, 42)
+
+
+CELL 6 | OUTPUT 2
+--------------------------------------------------------------------------------
+<Figure size 2520x2160 with 2 Axes>
+
+CELL 6 | OUTPUT 3
+--------------------------------------------------------------------------------
+
+HIGHLY CORRELATED PREDICTOR PAIRS
+===========================================================================
+Total predictor pairs: 820
+Absolute correlation >= 0.80: 36
+Absolute correlation >= 0.90: 12
+
+
+CELL 6 | OUTPUT 4
+--------------------------------------------------------------------------------
+                Variable_1             Variable_2  \
+784    lack_transportation        food_insecurity   
+792        food_insecurity     housing_insecurity   
+785    lack_transportation     housing_insecurity   
+768  lack_health_insurance     housing_insecurity   
+767  lack_health_insurance        food_insecurity   
+766  lack_health_insurance    lack_transportation   
+758     smoking_prevalence     housing_insecurity   
+757     smoking_prevalence        food_insecurity   
+656                   hisp  lack_health_insurance   
+754     smoking_prevalence  lack_health_insurance   
+484                    edu  lack_health_insurance   
+756     smoking_prevalence    lack_transportation   
+535                    pov    lack_transportation   
+42                      pm                RSEIhaz   
+801     housing_insecurity     obesity_prevalence   
+761     smoking_prevalence     obesity_prevalence   
+536                    pov        food_insecurity   
+488                    edu     housing_insecurity   
+771  lack_health_insurance     obesity_prevalence   
+487                    edu        food_insecurity   
+660                   hisp     housing_insecurity   
+532                    pov     smoking_prevalence   
+774  lack_health_insurance                    cvd   
+537                    pov     housing_insecurity   
+610              pop_10_64               pop_ov64   
+476                    edu                   hisp   
+795        food_insecurity     obesity_prevalence   
+788    lack_transportation     obesity_prevalence   
+811        copd_prevalence               diabetes   
+639               pop_ov64        routine_checkup   
+533                    pov  lack_health_insurance   
+804     housing_insecurity                    cvd   
+663                   hisp     obesity_prevalence   
+659                   hisp        food_insecurity   
+666                   hisp                    cvd   
+658                   hisp    lack_transportation   
+
+                       Category_1                    Category_2  Observations  \
+784  Behavioral Health and Access  Behavioral Health and Access           319   
+792  Behavioral Health and Access  Behavioral Health and Access           319   
+785  Behavioral Health and Access  Behavioral Health and Access           319   
+768  Behavioral Health and Access  Behavioral Health and Access           319   
+767  Behavioral Health and Access  Behavioral Health and Access           319   
+766  Behavioral Health and Access  Behavioral Health and Access           319   
+758  Behavioral Health and Access  Behavioral Health and Access           319   
+757  Behavioral Health and Access  Behavioral Health and Access           319   
+656    Racial/Ethnic Demographics  Behavioral Health and Access           319   
+754  Behavioral Health and Access  Behavioral Health and Access           319   
+484                 Socioeconomic  Behavioral Health and Access           319   
+756  Behavioral Health and Access  Behavioral Health and Access           319   
+535                 Socioeconomic  Behavioral Health and Access           319   
+42        Environmental - Primary       Environmental - Primary           319   
+801  Behavioral Health and Access      Existing Health Outcomes           319   
+761  Behavioral Health and Access      Existing Health Outcomes           319   
+536                 Socioeconomic  Behavioral Health and Access           319   
+488                 Socioeconomic  Behavioral Health and Access           319   
+771  Behavioral Health and Access      Existing Health Outcomes           319   
+487                 Socioeconomic  Behavioral Health and Access           319   
+660    Racial/Ethnic Demographics  Behavioral Health and Access           319   
+532                 Socioeconomic  Behavioral Health and Access           319   
+774  Behavioral Health and Access           Supplemental Health           319   
+537                 Socioeconomic  Behavioral Health and Access           319   
+610              Age Demographics              Age Demographics           319   
+476                 Socioeconomic    Racial/Ethnic Demographics           319   
+795  Behavioral Health and Access      Existing Health Outcomes           319   
+788  Behavioral Health and Access      Existing Health Outcomes           319   
+811      Existing Health Outcomes      Existing Health Outcomes           319   
+639              Age Demographics  Behavioral Health and Access           319   
+533                 Socioeconomic  Behavioral Health and Access           319   
+804  Behavioral Health and Access           Supplemental Health           319   
+663    Racial/Ethnic Demographics      Existing Health Outcomes           319   
+659    Racial/Ethnic Demographics  Behavioral Health and Access           319   
+666    Racial/Ethnic Demographics           Supplemental Health           319   
+658    Racial/Ethnic Demographics  Behavioral Health and Access           319   
+
+     Pearson_r  Spearman_r  Max_Absolute_Correlation  Same_Category  
+784     0.9814      0.9890                    0.9890           True  
+792     0.9871      0.9842                    0.9871           True  
+785     0.9650      0.9863                    0.9863           True  
+768     0.9646      0.9839                    0.9839           True  
+767     0.9470      0.9716                    0.9716           True  
+766     0.8936      0.9678                    0.9678           True  
+758     0.9109      0.9318                    0.9318           True  
+757     0.9178      0.9273                    0.9273           True  
+656     0.9218      0.8726                    0.9218          False  
+754     0.8234      0.9167                    0.9167           True  
+484     0.9154      0.8097                    0.9154          False  
+756     0.9079      0.9131                    0.9131           True  
+535     0.8993      0.8666                    0.8993          False  
+42      0.8929      0.7558                    0.8929           True  
+801     0.8837      0.8163                    0.8837          False  
+761     0.8676      0.8456                    0.8676          False  
+536     0.8633      0.8442                    0.8633          False  
+488     0.8586      0.7754                    0.8586          False  
+771     0.8555      0.8144                    0.8555          False  
+487     0.8546      0.7877                    0.8546          False  
+660     0.8519      0.8494                    0.8519          False  
+532     0.8420      0.8173                    0.8420          False  
+774     0.8406      0.7661                    0.8406          False  
+537     0.8378      0.8364                    0.8378          False  
+610    -0.8375     -0.7747                    0.8375           True  
+476     0.8339      0.7580                    0.8339          False  
+795     0.8320      0.7405                    0.8320          False  
+788     0.8110      0.7566                    0.8110          False  
+811     0.8102      0.8106                    0.8106           True  
+639     0.8084      0.7823                    0.8084          False  
+533     0.7391      0.8055                    0.8055          False  
+804     0.8048      0.7323                    0.8048          False  
+663     0.8006      0.8044                    0.8044          False  
+659     0.8010      0.8036                    0.8036          False  
+666     0.8021      0.6895                    0.8021          False  
+658     0.7340      0.8012                    0.8012          False  
+
+CELL 6 | OUTPUT 5
+--------------------------------------------------------------------------------
+
+HIGH CROSS-CATEGORY CORRELATIONS
+===========================================================================
+
+
+CELL 6 | OUTPUT 6
+--------------------------------------------------------------------------------
+                Variable_1             Variable_2  \
+656                   hisp  lack_health_insurance   
+484                    edu  lack_health_insurance   
+535                    pov    lack_transportation   
+801     housing_insecurity     obesity_prevalence   
+761     smoking_prevalence     obesity_prevalence   
+536                    pov        food_insecurity   
+488                    edu     housing_insecurity   
+771  lack_health_insurance     obesity_prevalence   
+487                    edu        food_insecurity   
+660                   hisp     housing_insecurity   
+532                    pov     smoking_prevalence   
+774  lack_health_insurance                    cvd   
+537                    pov     housing_insecurity   
+476                    edu                   hisp   
+795        food_insecurity     obesity_prevalence   
+788    lack_transportation     obesity_prevalence   
+639               pop_ov64        routine_checkup   
+533                    pov  lack_health_insurance   
+804     housing_insecurity                    cvd   
+663                   hisp     obesity_prevalence   
+659                   hisp        food_insecurity   
+666                   hisp                    cvd   
+658                   hisp    lack_transportation   
+
+                       Category_1                    Category_2  Observations  \
+656    Racial/Ethnic Demographics  Behavioral Health and Access           319   
+484                 Socioeconomic  Behavioral Health and Access           319   
+535                 Socioeconomic  Behavioral Health and Access           319   
+801  Behavioral Health and Access      Existing Health Outcomes           319   
+761  Behavioral Health and Access      Existing Health Outcomes           319   
+536                 Socioeconomic  Behavioral Health and Access           319   
+488                 Socioeconomic  Behavioral Health and Access           319   
+771  Behavioral Health and Access      Existing Health Outcomes           319   
+487                 Socioeconomic  Behavioral Health and Access           319   
+660    Racial/Ethnic Demographics  Behavioral Health and Access           319   
+532                 Socioeconomic  Behavioral Health and Access           319   
+774  Behavioral Health and Access           Supplemental Health           319   
+537                 Socioeconomic  Behavioral Health and Access           319   
+476                 Socioeconomic    Racial/Ethnic Demographics           319   
+795  Behavioral Health and Access      Existing Health Outcomes           319   
+788  Behavioral Health and Access      Existing Health Outcomes           319   
+639              Age Demographics  Behavioral Health and Access           319   
+533                 Socioeconomic  Behavioral Health and Access           319   
+804  Behavioral Health and Access           Supplemental Health           319   
+663    Racial/Ethnic Demographics      Existing Health Outcomes           319   
+659    Racial/Ethnic Demographics  Behavioral Health and Access           319   
+666    Racial/Ethnic Demographics           Supplemental Health           319   
+658    Racial/Ethnic Demographics  Behavioral Health and Access           319   
+
+     Pearson_r  Spearman_r  Max_Absolute_Correlation  Same_Category  
+656     0.9218      0.8726                    0.9218          False  
+484     0.9154      0.8097                    0.9154          False  
+535     0.8993      0.8666                    0.8993          False  
+801     0.8837      0.8163                    0.8837          False  
+761     0.8676      0.8456                    0.8676          False  
+536     0.8633      0.8442                    0.8633          False  
+488     0.8586      0.7754                    0.8586          False  
+771     0.8555      0.8144                    0.8555          False  
+487     0.8546      0.7877                    0.8546          False  
+660     0.8519      0.8494                    0.8519          False  
+532     0.8420      0.8173                    0.8420          False  
+774     0.8406      0.7661                    0.8406          False  
+537     0.8378      0.8364                    0.8378          False  
+476     0.8339      0.7580                    0.8339          False  
+795     0.8320      0.7405                    0.8320          False  
+788     0.8110      0.7566                    0.8110          False  
+639     0.8084      0.7823                    0.8084          False  
+533     0.7391      0.8055                    0.8055          False  
+804     0.8048      0.7323                    0.8048          False  
+663     0.8006      0.8044                    0.8044          False  
+659     0.8010      0.8036                    0.8036          False  
+666     0.8021      0.6895                    0.8021          False  
+658     0.7340      0.8012                    0.8012          False  
+
+CELL 6 | OUTPUT 7
+--------------------------------------------------------------------------------
+
+PREDICTOR REDUNDANCY SUMMARY
+===========================================================================
+
+
+CELL 6 | OUTPUT 8
+--------------------------------------------------------------------------------
+                   Variable                      Category  \
+34       housing_insecurity  Behavioral Health and Access   
+30    lack_health_insurance  Behavioral Health and Access   
+33          food_insecurity  Behavioral Health and Access   
+32      lack_transportation  Behavioral Health and Access   
+22                     hisp    Racial/Ethnic Demographics   
+37       obesity_prevalence      Existing Health Outcomes   
+29       smoking_prevalence  Behavioral Health and Access   
+16                      pov                 Socioeconomic   
+14                      edu                 Socioeconomic   
+40                      cvd           Supplemental Health   
+21                 pop_ov64              Age Demographics   
+38                 diabetes      Existing Health Outcomes   
+36          copd_prevalence      Existing Health Outcomes   
+31          routine_checkup  Behavioral Health and Access   
+1                        pm       Environmental - Primary   
+20                pop_10_64              Age Demographics   
+4                   RSEIhaz       Environmental - Primary   
+15                     ling                 Socioeconomic   
+10                      haz  Environmental - Supplemental   
+39                      lbw           Supplemental Health   
+2                    diesel       Environmental - Primary   
+3                   traffic       Environmental - Primary   
+35  adult_asthma_prevalence      Existing Health Outcomes   
+5                      pest  Environmental - Supplemental   
+6                     drink  Environmental - Supplemental   
+7                      lead  Environmental - Supplemental   
+8                  cleanups  Environmental - Supplemental   
+9                 gwthreats  Environmental - Supplemental   
+28                  othmult    Racial/Ethnic Demographics   
+17                    unemp                 Socioeconomic   
+27                   pacisl    Racial/Ethnic Demographics   
+26                    asian    Racial/Ethnic Demographics   
+25                    amind    Racial/Ethnic Demographics   
+24                    black    Racial/Ethnic Demographics   
+23                    white    Racial/Ethnic Demographics   
+11                      iwb  Environmental - Supplemental   
+12                     swis  Environmental - Supplemental   
+13                    SmATS  Environmental - Supplemental   
+19                pop_und10              Age Demographics   
+18                 housingB                 Socioeconomic   
+0                     ozone       Environmental - Primary   
+
+    Highly_Correlated_Partners  Asthma_Pearson  Asthma_Spearman  
+34                           9          0.7844           0.7814  
+30                           9          0.7660           0.8079  
+33                           8          0.7636           0.7609  
+32                           7          0.7194           0.7369  
+22                           7          0.7078           0.7630  
+37                           6          0.7251           0.7332  
+29                           6          0.7129           0.7592  
+16                           5          0.5672           0.5467  
+14                           4          0.7025           0.7075  
+40                           3          0.8853           0.8816  
+21                           2         -0.1668          -0.1398  
+38                           1          0.6210           0.5744  
+36                           1          0.4641           0.5135  
+31                           1         -0.3144          -0.3349  
+1                            1          0.5210           0.7527  
+20                           1          0.0692           0.0460  
+4                            1          0.4176           0.7124  
+15                           0          0.4107           0.3412  
+10                           0          0.1016           0.0673  
+39                           0          0.3195           0.3297  
+2                            0          0.1527           0.1766  
+3                            0          0.0655           0.0195  
+35                           0          0.3325           0.3686  
+5                            0         -0.0872          -0.2610  
+6                            0         -0.0310           0.0672  
+7                            0          0.6277           0.5825  
+8                            0          0.1013           0.2295  
+9                            0          0.1897           0.3619  
+28                           0         -0.3294          -0.3489  
+17                           0          0.2911           0.3024  
+27                           0          0.1382           0.0515  
+26                           0         -0.1815          -0.1677  
+25                           0          0.0193           0.0775  
+24                           0          0.5993           0.6496  
+23                           0         -0.6861          -0.6209  
+11                           0          0.4184           0.3902  
+12                           0          0.2269           0.3779  
+13                           0          0.0661           0.0847  
+19                           0          0.1452           0.1536  
+18                           0          0.3504           0.3603  
+0                            0         -0.3502          -0.3154  
+
+CELL 6 | OUTPUT 9
+--------------------------------------------------------------------------------
+<Figure size 1800x1200 with 2 Axes>
+
+CELL 6 | OUTPUT 10
+--------------------------------------------------------------------------------
+
+ENVIRONMENTAL-SOCIOECONOMIC CORRELATIONS
+===========================================================================
+
+
+CELL 6 | OUTPUT 11
+--------------------------------------------------------------------------------
+              edu    ling     pov   unemp  housingB  smoking_prevalence  \
+ozone     -0.1824  0.1057 -0.3434 -0.1440   -0.2977             -0.3180   
+pm         0.5715  0.2567  0.4743  0.1845    0.3140              0.6132   
+diesel     0.1816  0.1115  0.3404  0.2540    0.3193              0.2609   
+traffic    0.1022  0.1224  0.1724  0.2203    0.1633              0.1191   
+RSEIhaz    0.5148  0.1489  0.4781  0.2717    0.3509              0.5861   
+pest      -0.1495  0.0093 -0.0722  0.0555    0.0303             -0.1887   
+drink      0.0662  0.0570 -0.0936  0.0446   -0.0863             -0.0368   
+lead       0.5457  0.1878  0.5298  0.2973    0.3532              0.6370   
+cleanups   0.0975 -0.0765  0.1739  0.0860    0.1726              0.1863   
+gwthreats  0.1563 -0.0658  0.2209  0.1799    0.1816              0.2925   
+haz       -0.0109 -0.1505  0.2082  0.1276    0.1749              0.0996   
+iwb        0.3558  0.2204  0.3187  0.1618    0.1989              0.3807   
+swis       0.2347  0.0455  0.2088  0.1591    0.1824              0.2736   
+SmATS      0.0774 -0.0781  0.1451  0.1194    0.1471              0.1461   
+
+           lack_health_insurance  routine_checkup  lack_transportation  \
+ozone                    -0.3637           0.4425              -0.3235   
+pm                        0.6882          -0.3181               0.6090   
+diesel                    0.3335          -0.4005               0.3375   
+traffic                   0.1544          -0.1717               0.1750   
+RSEIhaz                   0.6956          -0.4609               0.6091   
+pest                     -0.1617           0.1345              -0.1346   
+drink                     0.0296           0.1655              -0.0172   
+lead                      0.6437          -0.3569               0.5918   
+cleanups                  0.1740          -0.1195               0.1858   
+gwthreats                 0.2874          -0.2560               0.2922   
+haz                       0.1591          -0.3797               0.1700   
+iwb                       0.4077          -0.1910               0.3733   
+swis                      0.3329          -0.1882               0.2837   
+SmATS                     0.1223          -0.2158               0.1214   
+
+           food_insecurity  housing_insecurity  
+ozone              -0.2603             -0.3444  
+pm                  0.6193              0.6633  
+diesel              0.3078              0.3432  
+traffic             0.1715              0.1729  
+RSEIhaz             0.5879              0.6577  
+pest               -0.1296             -0.1717  
+drink              -0.0011             -0.0011  
+lead                0.5760              0.6189  
+cleanups            0.1602              0.1678  
+gwthreats           0.2619              0.2957  
+haz                 0.1235              0.1602  
+iwb                 0.3790              0.3948  
+swis                0.2803              0.2996  
+SmATS               0.0838              0.1315  
+
+CELL 6 | OUTPUT 12
+--------------------------------------------------------------------------------
+<Figure size 960x840 with 2 Axes>
+
+CELL 6 | OUTPUT 13
+--------------------------------------------------------------------------------
+
+PRIMARY ENVIRONMENTAL CORRELATION MATRIX
+===========================================================================
+
+
+CELL 6 | OUTPUT 14
+--------------------------------------------------------------------------------
+          ozone      pm  diesel  traffic  RSEIhaz
+ozone    1.0000 -0.3572 -0.4065   0.0648  -0.7783
+pm      -0.3572  1.0000  0.2607  -0.0096   0.7558
+diesel  -0.4065  0.2607  1.0000   0.6282   0.3845
+traffic  0.0648 -0.0096  0.6282   1.0000  -0.0353
+RSEIhaz -0.7783  0.7558  0.3845  -0.0353   1.0000
+
+CELL 6 | OUTPUT 15
+--------------------------------------------------------------------------------
+
+SOCIOECONOMIC-ADJUSTED ENVIRONMENTAL ASSOCIATIONS
+===========================================================================
+Adjustment variables: ['edu', 'ling', 'pov', 'unemp', 'housingB']
+
+
+CELL 6 | OUTPUT 16
+--------------------------------------------------------------------------------
+     Variable                      Category  Observations  Unadjusted_Pearson  \
+7        lead  Environmental - Supplemental           314              0.6277   
+1          pm       Environmental - Primary           318              0.5209   
+4     RSEIhaz       Environmental - Primary           318              0.4176   
+9   gwthreats  Environmental - Supplemental           318              0.1903   
+0       ozone       Environmental - Primary           318             -0.3497   
+11        iwb  Environmental - Supplemental           318              0.4204   
+12       swis  Environmental - Supplemental           318              0.2263   
+2      diesel       Environmental - Primary           318              0.1528   
+6       drink  Environmental - Supplemental           318             -0.0307   
+3     traffic       Environmental - Primary           318              0.0647   
+8    cleanups  Environmental - Supplemental           318              0.1009   
+5        pest  Environmental - Supplemental           318             -0.0871   
+10        haz  Environmental - Supplemental           318              0.1018   
+13      SmATS  Environmental - Supplemental           318              0.0670   
+
+    Socioeconomic_Adjusted_Pearson  Correlation_Change  \
+7                           0.2943             -0.3334   
+1                           0.2895             -0.2314   
+4                           0.1675             -0.2501   
+9                           0.1661             -0.0241   
+0                          -0.1397              0.2100   
+11                          0.1270             -0.2934   
+12                          0.1092             -0.1172   
+2                           0.0903             -0.0625   
+6                          -0.0825             -0.0518   
+3                          -0.0778             -0.1424   
+8                           0.0764             -0.0245   
+5                          -0.0716              0.0154   
+10                          0.0436             -0.0581   
+13                          0.0330             -0.0340   
+
+    Absolute_Correlation_Change  Sign_Reversal  Abs_Adjusted  
+7                       -0.3334          False        0.2943  
+1                       -0.2314          False        0.2895  
+4                       -0.2501          False        0.1675  
+9                       -0.0241          False        0.1661  
+0                       -0.2100          False        0.1397  
+11                      -0.2934          False        0.1270  
+12                      -0.1172          False        0.1092  
+2                       -0.0625          False        0.0903  
+6                        0.0518          False        0.0825  
+3                        0.0131           True        0.0778  
+8                       -0.0245          False        0.0764  
+5                       -0.0154          False        0.0716  
+10                      -0.0581          False        0.0436  
+13                      -0.0340          False        0.0330  
+
+CELL 6 | OUTPUT 17
+--------------------------------------------------------------------------------
+<Figure size 1560x1080 with 1 Axes>
+
+CELL 6 | OUTPUT 18
+--------------------------------------------------------------------------------
+
+ENVIRONMENTAL CORRELATION SIGN REVERSALS
+===========================================================================
+
+
+CELL 6 | OUTPUT 19
+--------------------------------------------------------------------------------
+  Variable                 Category  Observations  Unadjusted_Pearson  \
+3  traffic  Environmental - Primary           318              0.0647   
+
+   Socioeconomic_Adjusted_Pearson  Correlation_Change  \
+3                         -0.0778             -0.1424   
+
+   Absolute_Correlation_Change  Sign_Reversal  Abs_Adjusted  
+3                       0.0131           True        0.0778  
+
+CELL 6 | OUTPUT 20
+--------------------------------------------------------------------------------
+
+STEP 15 COMPLETE
+===========================================================================
+Observations available: 319
+Candidate predictors: 41
+Predictor pairs evaluated: 820
+Highly correlated pairs: 36
+Very highly correlated pairs: 12
+Environmental partial correlations: 14
+Predictors removed: 0
+Master dataset modified: No
+CSV files exported: 10
+Visualizations exported: 4
+Total files exported: 14
+Output directory: /Users/e-money/Documents/MSBA 503 PROJ/EDA_Outputs
+
+
+CELL 7 | OUTPUT 1
+--------------------------------------------------------------------------------
+MODEL MULTICOLLINEARITY SUMMARY
+================================================================================
+
+
+CELL 7 | OUTPUT 2
+--------------------------------------------------------------------------------
+                        Model  Observations  Predictors  Matrix_Rank  \
+0            M0_Socioeconomic           318           5            6   
+1            M1_Environmental           319           5            6   
+2                 M2_Combined           318          10           11   
+3   M3_Expanded_Environmental           314          14           15   
+4     M4_Full_Access_Controls           318          16           17   
+5  M5_Reduced_Access_Controls           318          13           14   
+6        M6_Asthma_Prevalence           318          14           15   
+7           M7_Full_Inventory           312          41           42   
+
+   Expected_Rank  Rank_Deficient  Condition_Number     Mean_VIF  Median_VIF  \
+0              6           False            3.9831       2.3746      2.2049   
+1              6           False            4.6202       2.6984      1.2418   
+2             11           False            6.1939       2.7409      2.3220   
+3             15           False            7.2930       2.7093      2.0202   
+4             17           False           56.8250      40.0011      6.0105   
+5             14           False           11.7255       4.7453      2.5062   
+6             15           False           11.9801       4.7160      2.5367   
+7             42           False        20727.9660  954300.7649     16.4816   
+
+        Max_VIF  VIF_Below_5  VIF_5_to_10  VIF_10_or_Higher  
+0  3.274700e+00            5            0                 0  
+1  5.083700e+00            4            1                 0  
+2  5.332700e+00            8            2                 0  
+3  6.123500e+00           12            2                 0  
+4  2.601948e+02            7            3                 6  
+5  1.599910e+01            7            4                 2  
+6  1.610250e+01            8            4                 2  
+7  1.250325e+07           16            3                22  
+
+CELL 7 | OUTPUT 3
+--------------------------------------------------------------------------------
+
+M0_SOCIOECONOMIC
+================================================================================
+
+
+CELL 7 | OUTPUT 4
+--------------------------------------------------------------------------------
+   Variable  Observations     VIF  Tolerance    Severity
+0       pov           318  3.2747     0.3054  Acceptable
+1       edu           318  2.9395     0.3402  Acceptable
+2  housingB           318  2.2049     0.4535  Acceptable
+3      ling           318  2.2016     0.4542  Acceptable
+4     unemp           318  1.2524     0.7985  Acceptable
+
+CELL 7 | OUTPUT 5
+--------------------------------------------------------------------------------
+
+M1_ENVIRONMENTAL
+================================================================================
+
+
+CELL 7 | OUTPUT 6
+--------------------------------------------------------------------------------
+  Variable  Observations     VIF  Tolerance    Severity
+5  RSEIhaz           319  5.0837     0.1967    Elevated
+6       pm           319  4.9886     0.2005  Acceptable
+7    ozone           319  1.2418     0.8053  Acceptable
+8   diesel           319  1.1194     0.8933  Acceptable
+9  traffic           319  1.0587     0.9445  Acceptable
+
+CELL 7 | OUTPUT 7
+--------------------------------------------------------------------------------
+
+M2_COMBINED
+================================================================================
+
+
+CELL 7 | OUTPUT 8
+--------------------------------------------------------------------------------
+    Variable  Observations     VIF  Tolerance    Severity
+10   RSEIhaz           318  5.3327     0.1875    Elevated
+11        pm           318  5.3260     0.1878    Elevated
+12       pov           318  3.5698     0.2801  Acceptable
+13       edu           318  3.3344     0.2999  Acceptable
+14      ling           318  2.4073     0.4154  Acceptable
+15  housingB           318  2.2366     0.4471  Acceptable
+16     ozone           318  1.4807     0.6754  Acceptable
+17     unemp           318  1.4108     0.7088  Acceptable
+18    diesel           318  1.2067     0.8287  Acceptable
+19   traffic           318  1.1040     0.9058  Acceptable
+
+CELL 7 | OUTPUT 9
+--------------------------------------------------------------------------------
+
+M3_EXPANDED_ENVIRONMENTAL
+================================================================================
+
+
+CELL 7 | OUTPUT 10
+--------------------------------------------------------------------------------
+     Variable  Observations     VIF  Tolerance    Severity
+20    RSEIhaz           314  6.1235     0.1633    Elevated
+21         pm           314  5.9151     0.1691    Elevated
+22        edu           314  4.5750     0.2186  Acceptable
+23        pov           314  3.3699     0.2967  Acceptable
+24       ling           314  2.6890     0.3719  Acceptable
+25       lead           314  2.1593     0.4631  Acceptable
+26  gwthreats           314  2.0611     0.4852  Acceptable
+27   housingB           314  1.9793     0.5052  Acceptable
+28     diesel           314  1.8854     0.5304  Acceptable
+29      ozone           314  1.7329     0.5771  Acceptable
+30      unemp           314  1.5202     0.6578  Acceptable
+31        iwb           314  1.3991     0.7148  Acceptable
+32       swis           314  1.3565     0.7372  Acceptable
+33    traffic           314  1.1635     0.8595  Acceptable
+
+CELL 7 | OUTPUT 11
+--------------------------------------------------------------------------------
+
+M4_FULL_ACCESS_CONTROLS
+================================================================================
+
+
+CELL 7 | OUTPUT 12
+--------------------------------------------------------------------------------
+                 Variable  Observations       VIF  Tolerance    Severity
+34        food_insecurity           318  260.1948     0.0038      Severe
+35     housing_insecurity           318  143.6659     0.0070      Severe
+36    lack_transportation           318  115.6079     0.0086      Severe
+37  lack_health_insurance           318   61.4611     0.0163      Severe
+38     smoking_prevalence           318   13.2143     0.0757      Severe
+39                    edu           318   11.6161     0.0861      Severe
+40                    pov           318    7.4474     0.1343    Elevated
+41                RSEIhaz           318    6.4513     0.1550    Elevated
+42                     pm           318    5.5697     0.1795    Elevated
+43        routine_checkup           318    3.3771     0.2961  Acceptable
+44                   ling           318    2.9002     0.3448  Acceptable
+45               housingB           318    2.7119     0.3687  Acceptable
+46                  ozone           318    1.8510     0.5402  Acceptable
+47                  unemp           318    1.4298     0.6994  Acceptable
+48                 diesel           318    1.3435     0.7443  Acceptable
+49                traffic           318    1.1764     0.8501  Acceptable
+
+CELL 7 | OUTPUT 13
+--------------------------------------------------------------------------------
+
+M5_REDUCED_ACCESS_CONTROLS
+================================================================================
+
+
+CELL 7 | OUTPUT 14
+--------------------------------------------------------------------------------
+                 Variable  Observations      VIF  Tolerance    Severity
+50  lack_health_insurance           318  15.9991     0.0625      Severe
+51                    edu           318  10.1529     0.0985      Severe
+52     smoking_prevalence           318   6.2220     0.1607    Elevated
+53                RSEIhaz           318   6.2121     0.1610    Elevated
+54                    pov           318   5.6195     0.1780    Elevated
+55                     pm           318   5.3984     0.1852    Elevated
+56                   ling           318   2.5062     0.3990  Acceptable
+57               housingB           318   2.3620     0.4234  Acceptable
+58        routine_checkup           318   1.7760     0.5631  Acceptable
+59                  ozone           318   1.5979     0.6258  Acceptable
+60                  unemp           318   1.4195     0.7045  Acceptable
+61                 diesel           318   1.2957     0.7718  Acceptable
+62                traffic           318   1.1277     0.8868  Acceptable
+
+CELL 7 | OUTPUT 15
+--------------------------------------------------------------------------------
+
+M6_ASTHMA_PREVALENCE
+================================================================================
+
+
+CELL 7 | OUTPUT 16
+--------------------------------------------------------------------------------
+                   Variable  Observations      VIF  Tolerance    Severity
+63    lack_health_insurance           318  16.1025     0.0621      Severe
+64                      edu           318  10.1893     0.0981      Severe
+65       smoking_prevalence           318   7.3651     0.1358    Elevated
+66                  RSEIhaz           318   6.3380     0.1578    Elevated
+67                      pov           318   5.6372     0.1774    Elevated
+68                       pm           318   5.5049     0.1817    Elevated
+69                     ling           318   2.6738     0.3740  Acceptable
+70                 housingB           318   2.3996     0.4167  Acceptable
+71  adult_asthma_prevalence           318   2.3900     0.4184  Acceptable
+72          routine_checkup           318   1.7826     0.5610  Acceptable
+73                    ozone           318   1.7204     0.5813  Acceptable
+74                    unemp           318   1.4589     0.6854  Acceptable
+75                   diesel           318   1.3254     0.7545  Acceptable
+76                  traffic           318   1.1371     0.8795  Acceptable
+
+CELL 7 | OUTPUT 17
+--------------------------------------------------------------------------------
+
+M7_FULL_INVENTORY
+================================================================================
+
+
+CELL 7 | OUTPUT 18
+--------------------------------------------------------------------------------
+                    Variable  Observations           VIF  Tolerance  \
+77                     white           312  1.250325e+07     0.0000   
+78                      hisp           312  1.184646e+07     0.0000   
+79                     asian           312  5.212789e+06     0.0000   
+80                 pop_10_64           312  4.147616e+06     0.0000   
+81                  pop_ov64           312  3.076996e+06     0.0000   
+82                 pop_und10           312  1.216638e+06     0.0000   
+83                     black           312  7.840263e+05     0.0000   
+84                   othmult           312  2.997733e+05     0.0000   
+85                    pacisl           312  3.008595e+04     0.0000   
+86                     amind           312  4.117378e+03     0.0002   
+87           food_insecurity           312  1.677542e+03     0.0006   
+88        housing_insecurity           312  1.495732e+03     0.0007   
+89       lack_transportation           312  6.649004e+02     0.0015   
+90     lack_health_insurance           312  2.277976e+02     0.0044   
+91        obesity_prevalence           312  1.213364e+02     0.0082   
+92        smoking_prevalence           312  1.137845e+02     0.0088   
+93                  diabetes           312  7.796840e+01     0.0128   
+94           copd_prevalence           312  6.121630e+01     0.0163   
+95           routine_checkup           312  3.903310e+01     0.0256   
+96   adult_asthma_prevalence           312  1.738110e+01     0.0575   
+97                       edu           312  1.648160e+01     0.0607   
+98                       pov           312  1.029910e+01     0.0971   
+99                       cvd           312  9.168900e+00     0.1091   
+100                  RSEIhaz           312  8.531500e+00     0.1172   
+101                       pm           312  6.992800e+00     0.1430   
+102                gwthreats           312  4.395400e+00     0.2275   
+103                     lead           312  3.907600e+00     0.2559   
+104                      haz           312  3.609300e+00     0.2771   
+105                     ling           312  3.412800e+00     0.2930   
+106                 cleanups           312  3.301600e+00     0.3029   
+107                    ozone           312  3.256800e+00     0.3071   
+108                 housingB           312  3.022200e+00     0.3309   
+109                     swis           312  2.406300e+00     0.4156   
+110                   diesel           312  2.372200e+00     0.4216   
+111                    SmATS           312  2.311600e+00     0.4326   
+112                    unemp           312  1.631800e+00     0.6128   
+113                      iwb           312  1.518200e+00     0.6587   
+114                    drink           312  1.447600e+00     0.6908   
+115                      lbw           312  1.389600e+00     0.7196   
+116                  traffic           312  1.370900e+00     0.7295   
+117                     pest           312  1.199700e+00     0.8335   
+
+       Severity  
+77       Severe  
+78       Severe  
+79       Severe  
+80       Severe  
+81       Severe  
+82       Severe  
+83       Severe  
+84       Severe  
+85       Severe  
+86       Severe  
+87       Severe  
+88       Severe  
+89       Severe  
+90       Severe  
+91       Severe  
+92       Severe  
+93       Severe  
+94       Severe  
+95       Severe  
+96       Severe  
+97       Severe  
+98       Severe  
+99     Elevated  
+100    Elevated  
+101    Elevated  
+102  Acceptable  
+103  Acceptable  
+104  Acceptable  
+105  Acceptable  
+106  Acceptable  
+107  Acceptable  
+108  Acceptable  
+109  Acceptable  
+110  Acceptable  
+111  Acceptable  
+112  Acceptable  
+113  Acceptable  
+114  Acceptable  
+115  Acceptable  
+116  Acceptable  
+117  Acceptable  
+
+CELL 7 | OUTPUT 19
+--------------------------------------------------------------------------------
+
+ALTERNATIVE POLLUTION SPECIFICATIONS
+================================================================================
+
+
+CELL 7 | OUTPUT 20
+--------------------------------------------------------------------------------
+              Model  Observations  Predictors  Matrix_Rank  Expected_Rank  \
+0  Both_PM_and_RSEI           318          10           11             11   
+1           PM_Only           318           9           10             10   
+2         RSEI_Only           318           9           10             10   
+
+   Rank_Deficient  Condition_Number  Mean_VIF  Median_VIF  Max_VIF  \
+0           False            6.1939    2.7409      2.3220   5.3327   
+1           False            4.4838    2.0140      1.5764   3.4758   
+2           False            4.5016    2.0252      1.5784   3.5539   
+
+   VIF_Below_5  VIF_5_to_10  VIF_10_or_Higher  
+0            8            2                 0  
+1            9            0                 0  
+2            9            0                 0  
+
+CELL 7 | OUTPUT 21
+--------------------------------------------------------------------------------
+
+POLLUTION SPECIFICATION VARIABLE-LEVEL VIF
+================================================================================
+
+
+CELL 7 | OUTPUT 22
+--------------------------------------------------------------------------------
+               Model  Variable  Observations     VIF  Tolerance    Severity
+0   Both_PM_and_RSEI   RSEIhaz           318  5.3327     0.1875    Elevated
+1   Both_PM_and_RSEI        pm           318  5.3260     0.1878    Elevated
+2   Both_PM_and_RSEI       pov           318  3.5698     0.2801  Acceptable
+3   Both_PM_and_RSEI       edu           318  3.3344     0.2999  Acceptable
+4   Both_PM_and_RSEI      ling           318  2.4073     0.4154  Acceptable
+5   Both_PM_and_RSEI  housingB           318  2.2366     0.4471  Acceptable
+6   Both_PM_and_RSEI     ozone           318  1.4807     0.6754  Acceptable
+7   Both_PM_and_RSEI     unemp           318  1.4108     0.7088  Acceptable
+8   Both_PM_and_RSEI    diesel           318  1.2067     0.8287  Acceptable
+9   Both_PM_and_RSEI   traffic           318  1.1040     0.9058  Acceptable
+10           PM_Only       pov           318  3.4758     0.2877  Acceptable
+11           PM_Only       edu           318  3.3339     0.2999  Acceptable
+12           PM_Only      ling           318  2.3919     0.4181  Acceptable
+13           PM_Only  housingB           318  2.2223     0.4500  Acceptable
+14           PM_Only        pm           318  1.5764     0.6344  Acceptable
+15           PM_Only     ozone           318  1.4553     0.6871  Acceptable
+16           PM_Only     unemp           318  1.3768     0.7263  Acceptable
+17           PM_Only    diesel           318  1.2056     0.8295  Acceptable
+18           PM_Only   traffic           318  1.0880     0.9191  Acceptable
+19         RSEI_Only       pov           318  3.5539     0.2814  Acceptable
+20         RSEI_Only       edu           318  3.2717     0.3057  Acceptable
+21         RSEI_Only      ling           318  2.4072     0.4154  Acceptable
+22         RSEI_Only  housingB           318  2.2292     0.4486  Acceptable
+23         RSEI_Only   RSEIhaz           318  1.5784     0.6336  Acceptable
+24         RSEI_Only     ozone           318  1.4780     0.6766  Acceptable
+25         RSEI_Only     unemp           318  1.4027     0.7129  Acceptable
+26         RSEI_Only    diesel           318  1.2064     0.8289  Acceptable
+27         RSEI_Only   traffic           318  1.0994     0.9095  Acceptable
+
+CELL 7 | OUTPUT 23
+--------------------------------------------------------------------------------
+
+ALTERNATIVE HEALTHCARE ACCESS SPECIFICATIONS
+================================================================================
+
+
+CELL 7 | OUTPUT 24
+--------------------------------------------------------------------------------
+                     Model  Observations  Predictors  Matrix_Rank  \
+0              Full_Access           318          16           17   
+1           Reduced_Access           318          13           14   
+2           Insurance_Only           318          11           12   
+3             Smoking_Only           318          11           12   
+4  Housing_Insecurity_Only           318          11           12   
+5    Insurance_and_Checkup           318          12           13   
+
+   Expected_Rank  Rank_Deficient  Condition_Number  Mean_VIF  Median_VIF  \
+0             17           False           56.8250   40.0011      6.0105   
+1             14           False           11.7255    4.7453      2.5062   
+2             12           False           10.5070    4.5197      2.4211   
+3             12           False            7.0189    3.3323      2.5032   
+4             12           False            9.4793    4.1649      2.4672   
+5             13           False           10.9527    4.3688      2.3707   
+
+    Max_VIF  VIF_Below_5  VIF_5_to_10  VIF_10_or_Higher  
+0  260.1948            7            3                 6  
+1   15.9991            7            4                 2  
+2   14.6051            7            3                 1  
+3    5.8242            8            3                 0  
+4   12.4325            6            4                 1  
+5   15.0137            8            3                 1  
+
+CELL 7 | OUTPUT 25
+--------------------------------------------------------------------------------
+
+DEMOGRAPHIC COMPOSITION SENSITIVITY
+================================================================================
+
+
+CELL 7 | OUTPUT 26
+--------------------------------------------------------------------------------
+                        Model  Observations  Predictors  Matrix_Rank  \
+0        Full_Age_Composition           319           3            4   
+1     Reduced_Age_Composition           319           2            3   
+2     Full_Racial_Composition           319           7            8   
+3  Reduced_Racial_Composition           319           6            7   
+
+   Expected_Rank  Rank_Deficient  Condition_Number      Mean_VIF  \
+0              4           False         4172.5010  3.029121e+06   
+1              3           False            1.1056  1.010100e+00   
+2              8           False         7755.9815  3.796148e+06   
+3              7           False            2.0266  1.227700e+00   
+
+     Median_VIF       Max_VIF  VIF_Below_5  VIF_5_to_10  VIF_10_or_Higher  
+0  3.449750e+06  4.331219e+06            0            0                 3  
+1  1.010100e+00  1.010100e+00            2            0                 0  
+2  7.728265e+05  1.081517e+07            0            0                 7  
+3  1.159000e+00  1.566500e+00            6            0                 0  
+
+CELL 7 | OUTPUT 27
+--------------------------------------------------------------------------------
+<Figure size 1440x840 with 1 Axes>
+
+CELL 7 | OUTPUT 28
+--------------------------------------------------------------------------------
+<Figure size 1800x1440 with 2 Axes>
+
+CELL 7 | OUTPUT 29
+--------------------------------------------------------------------------------
+<Figure size 1200x960 with 2 Axes>
+
+CELL 7 | OUTPUT 30
+--------------------------------------------------------------------------------
+
+STEP 16 COMPLETE
+================================================================================
+Observations available: 319
+Primary specifications: 8
+Pollution alternatives: 3
+Healthcare alternatives: 6
+Demographic specifications: 4
+Total diagnostic specifications: 21
+Predictors permanently removed: 0
+Master dataset modified: No
+CSV files exported: 8
+Visualizations exported: 3
+Total files exported: 11
+Output directory: /Users/e-money/Documents/MSBA 503 PROJ/EDA_Outputs
+
+
+CELL 8 | OUTPUT 1
+--------------------------------------------------------------------------------
+FEATURE SPECIFICATION VALIDATION
+================================================================================
+Core specifications: 6
+Sensitivity specifications: 7
+Target leakage checks: PASSED
+Duplicate feature checks: PASSED
+
+CORE MODEL DIAGNOSTICS
+================================================================================
+
+
+CELL 8 | OUTPUT 2
+--------------------------------------------------------------------------------
+                       Model  Observations  Predictors  Matrix_Rank  \
+0           S0_Socioeconomic           318           5            6   
+1           S1_Environmental           319           5            6   
+2                S2_Combined           318          10           11   
+3  S3_Expanded_Environmental           314          14           15   
+4   S4_Behavioral_Healthcare           318          12           13   
+5       S5_Asthma_Prevalence           318          13           14   
+
+   Expected_Rank  Rank_Deficient  Condition_Number  Mean_VIF  Median_VIF  \
+0              6           False            3.9831    2.3746      2.2049   
+1              6           False            4.6202    2.6984      1.2418   
+2             11           False            6.1939    2.7409      2.3220   
+3             15           False            7.2930    2.7093      2.0202   
+4             13           False            7.2628    3.2417      2.4301   
+5             14           False            7.5823    3.3177      2.3903   
+
+   Max_VIF  VIF_Below_5  VIF_5_to_10  VIF_10_or_Higher Specification_Type  \
+0   3.2747            5            0                 0               Core   
+1   5.0837            4            1                 0               Core   
+2   5.3327            8            2                 0               Core   
+3   6.1235           12            2                 0               Core   
+4   5.8388            8            4                 0               Core   
+5   6.8712            8            5                 0               Core   
+
+  VIF_Assessment  
+0     Acceptable  
+1       Elevated  
+2       Elevated  
+3       Elevated  
+4       Elevated  
+5       Elevated  
+
+CELL 8 | OUTPUT 3
+--------------------------------------------------------------------------------
+
+SENSITIVITY MODEL DIAGNOSTICS
+================================================================================
+
+
+CELL 8 | OUTPUT 4
+--------------------------------------------------------------------------------
+                        Model  Observations  Predictors  Matrix_Rank  \
+6          SA_PM_Without_RSEI           318           9           10   
+7          SB_RSEI_Without_PM           318           9           10   
+8           SC_Age_Adjustment           318          12           13   
+9   SD_Demographic_Adjustment           318          16           17   
+10          SE_Lead_Extension           314          11           12   
+11     SF_Insurance_Extension           318          11           12   
+12            SG_Smoking_Only           318          11           12   
+
+    Expected_Rank  Rank_Deficient  Condition_Number  Mean_VIF  Median_VIF  \
+6              10           False            4.4838    2.0140      1.5764   
+7              10           False            4.5016    2.0252      1.5784   
+8              13           False            6.2922    2.5617      1.9849   
+9              17           False            7.6931    2.8882      1.9381   
+10             12           False            6.7727    2.8380      2.1076   
+11             12           False           10.5070    4.5197      2.4211   
+12             12           False            7.0189    3.3323      2.5032   
+
+    Max_VIF  VIF_Below_5  VIF_5_to_10  VIF_10_or_Higher Specification_Type  \
+6    3.4758            9            0                 0        Sensitivity   
+7    3.5539            9            0                 0        Sensitivity   
+8    5.3549           10            2                 0        Sensitivity   
+9    6.9604           12            4                 0        Sensitivity   
+10   5.7517            9            2                 0        Sensitivity   
+11  14.6051            7            3                 1        Sensitivity   
+12   5.8242            8            3                 0        Sensitivity   
+
+   VIF_Assessment  
+6      Acceptable  
+7      Acceptable  
+8        Elevated  
+9        Elevated  
+10       Elevated  
+11         Severe  
+12       Elevated  
+
+CELL 8 | OUTPUT 5
+--------------------------------------------------------------------------------
+
+FEATURE SELECTION DECISION REGISTER
+================================================================================
+
+
+CELL 8 | OUTPUT 6
+--------------------------------------------------------------------------------
+                   Variable                      Category            Status  \
+0                     ozone       Environmental - Primary              Core   
+1                        pm       Environmental - Primary              Core   
+2                    diesel       Environmental - Primary              Core   
+3                   traffic       Environmental - Primary              Core   
+4                   RSEIhaz       Environmental - Primary              Core   
+5                      pest  Environmental - Supplemental  Descriptive Only   
+6                     drink  Environmental - Supplemental  Descriptive Only   
+7                      lead  Environmental - Supplemental    Expanded Model   
+8                  cleanups  Environmental - Supplemental  Descriptive Only   
+9                 gwthreats  Environmental - Supplemental    Expanded Model   
+10                      haz  Environmental - Supplemental  Descriptive Only   
+11                      iwb  Environmental - Supplemental    Expanded Model   
+12                     swis  Environmental - Supplemental    Expanded Model   
+13                    SmATS  Environmental - Supplemental  Descriptive Only   
+14                      edu                 Socioeconomic              Core   
+15                     ling                 Socioeconomic              Core   
+16                      pov                 Socioeconomic              Core   
+17                    unemp                 Socioeconomic              Core   
+18                 housingB                 Socioeconomic              Core   
+19                pop_und10              Age Demographics  Sensitivity Only   
+20                pop_10_64              Age Demographics  Descriptive Only   
+21                 pop_ov64              Age Demographics  Sensitivity Only   
+22                     hisp    Racial/Ethnic Demographics  Sensitivity Only   
+23                    white    Racial/Ethnic Demographics  Descriptive Only   
+24                    black    Racial/Ethnic Demographics  Sensitivity Only   
+25                    amind    Racial/Ethnic Demographics  Sensitivity Only   
+26                    asian    Racial/Ethnic Demographics  Sensitivity Only   
+27                   pacisl    Racial/Ethnic Demographics  Sensitivity Only   
+28                  othmult    Racial/Ethnic Demographics  Sensitivity Only   
+29       smoking_prevalence  Behavioral Health and Access    Extended Model   
+30    lack_health_insurance  Behavioral Health and Access  Sensitivity Only   
+31          routine_checkup  Behavioral Health and Access    Extended Model   
+32      lack_transportation  Behavioral Health and Access  Descriptive Only   
+33          food_insecurity  Behavioral Health and Access  Descriptive Only   
+34       housing_insecurity  Behavioral Health and Access  Descriptive Only   
+35  adult_asthma_prevalence      Existing Health Outcomes   Secondary Model   
+36          copd_prevalence      Existing Health Outcomes  Descriptive Only   
+37       obesity_prevalence      Existing Health Outcomes  Descriptive Only   
+38                 diabetes      Existing Health Outcomes  Descriptive Only   
+39                      lbw           Supplemental Health  Descriptive Only   
+40                      cvd           Supplemental Health  Descriptive Only   
+
+                                               Reason  Missing  \
+0   Primary environmental exposure; substantive re...        0   
+1   Primary environmental exposure; substantive re...        0   
+2   Primary environmental exposure; substantive re...        0   
+3   Primary environmental exposure; substantive re...        0   
+4   Primary environmental exposure; substantive re...        0   
+5   Lower priority for parsimonious respiratory-fo...        0   
+6   Lower priority for parsimonious respiratory-fo...        0   
+7   Supplemental environmental burden; exploratory...        5   
+8   Lower priority for parsimonious respiratory-fo...        0   
+9   Supplemental environmental burden; exploratory...        0   
+10  Lower priority for parsimonious respiratory-fo...        0   
+11  Supplemental environmental burden; exploratory...        0   
+12  Supplemental environmental burden; exploratory...        0   
+13  Lower priority for parsimonious respiratory-fo...        0   
+14  Socioeconomic adjustment and baseline vulnerab...        0   
+15  Socioeconomic adjustment and baseline vulnerab...        0   
+16  Socioeconomic adjustment and baseline vulnerab...        0   
+17  Socioeconomic adjustment and baseline vulnerab...        0   
+18  Socioeconomic adjustment and baseline vulnerab...        1   
+19  Alternative specification or demographic adjus...        0   
+20  Reference category omitted from regression com...        0   
+21  Alternative specification or demographic adjus...        0   
+22  Alternative specification or demographic adjus...        0   
+23  Reference category omitted from regression com...        0   
+24  Alternative specification or demographic adjus...        0   
+25  Alternative specification or demographic adjus...        0   
+26  Alternative specification or demographic adjus...        0   
+27  Alternative specification or demographic adjus...        0   
+28  Alternative specification or demographic adjus...        0   
+29  Behavioral risk or healthcare access; requires...        0   
+30  Alternative specification or demographic adjus...        0   
+31  Behavioral risk or healthcare access; requires...        0   
+32  Severe redundancy with other socioeconomic and...        0   
+33  Severe redundancy with other socioeconomic and...        0   
+34  Severe redundancy with other socioeconomic and...        0   
+35  Existing asthma prevalence; possible mediator ...        0   
+36  Related health outcomes; excluded from primary...        0   
+37  Related health outcomes; excluded from primary...        0   
+38  Related health outcomes; excluded from primary...        0   
+39  Related health outcomes; excluded from primary...        5   
+40  Related health outcomes; excluded from primary...        0   
+
+    Asthma_Pearson  Asthma_Spearman  \
+0          -0.3502          -0.3154   
+1           0.5210           0.7527   
+2           0.1527           0.1766   
+3           0.0655           0.0195   
+4           0.4176           0.7124   
+5          -0.0872          -0.2610   
+6          -0.0310           0.0672   
+7           0.6277           0.5825   
+8           0.1013           0.2295   
+9           0.1897           0.3619   
+10          0.1016           0.0673   
+11          0.4184           0.3902   
+12          0.2269           0.3779   
+13          0.0661           0.0847   
+14          0.7025           0.7075   
+15          0.4107           0.3412   
+16          0.5672           0.5467   
+17          0.2911           0.3024   
+18          0.3504           0.3603   
+19          0.1452           0.1536   
+20          0.0692           0.0460   
+21         -0.1668          -0.1398   
+22          0.7078           0.7630   
+23         -0.6861          -0.6209   
+24          0.5993           0.6496   
+25          0.0193           0.0775   
+26         -0.1815          -0.1677   
+27          0.1382           0.0515   
+28         -0.3294          -0.3489   
+29          0.7129           0.7592   
+30          0.7660           0.8079   
+31         -0.3144          -0.3349   
+32          0.7194           0.7369   
+33          0.7636           0.7609   
+34          0.7844           0.7814   
+35          0.3325           0.3686   
+36          0.4641           0.5135   
+37          0.7251           0.7332   
+38          0.6210           0.5744   
+39          0.3195           0.3297   
+40          0.8853           0.8816   
+
+                                      Included_Models  
+0   S1_Environmental; S2_Combined; S3_Expanded_Env...  
+1   S1_Environmental; S2_Combined; S3_Expanded_Env...  
+2   S1_Environmental; S2_Combined; S3_Expanded_Env...  
+3   S1_Environmental; S2_Combined; S3_Expanded_Env...  
+4   S1_Environmental; S2_Combined; S3_Expanded_Env...  
+5                                                      
+6                                                      
+7        S3_Expanded_Environmental; SE_Lead_Extension  
+8                                                      
+9                           S3_Expanded_Environmental  
+10                                                     
+11                          S3_Expanded_Environmental  
+12                          S3_Expanded_Environmental  
+13                                                     
+14  S0_Socioeconomic; S2_Combined; S3_Expanded_Env...  
+15  S0_Socioeconomic; S2_Combined; S3_Expanded_Env...  
+16  S0_Socioeconomic; S2_Combined; S3_Expanded_Env...  
+17  S0_Socioeconomic; S2_Combined; S3_Expanded_Env...  
+18  S0_Socioeconomic; S2_Combined; S3_Expanded_Env...  
+19                                  SC_Age_Adjustment  
+20                                                     
+21                                  SC_Age_Adjustment  
+22                          SD_Demographic_Adjustment  
+23                                                     
+24                          SD_Demographic_Adjustment  
+25                          SD_Demographic_Adjustment  
+26                          SD_Demographic_Adjustment  
+27                          SD_Demographic_Adjustment  
+28                          SD_Demographic_Adjustment  
+29  S4_Behavioral_Healthcare; S5_Asthma_Prevalence...  
+30                             SF_Insurance_Extension  
+31     S4_Behavioral_Healthcare; S5_Asthma_Prevalence  
+32                                                     
+33                                                     
+34                                                     
+35                               S5_Asthma_Prevalence  
+36                                                     
+37                                                     
+38                                                     
+39                                                     
+40                                                     
+
+CELL 8 | OUTPUT 7
+--------------------------------------------------------------------------------
+
+FEATURE STATUS COUNTS
+================================================================================
+
+
+CELL 8 | OUTPUT 8
+--------------------------------------------------------------------------------
+             Status  Predictor_Count
+0  Descriptive Only               15
+1              Core               10
+2  Sensitivity Only                9
+3    Expanded Model                4
+4    Extended Model                2
+5   Secondary Model                1
+
+CELL 8 | OUTPUT 9
+--------------------------------------------------------------------------------
+
+MATCHED-SAMPLE COMPARISON GROUPS
+================================================================================
+
+
+CELL 8 | OUTPUT 10
+--------------------------------------------------------------------------------
+                    Comparison_Group  \
+0                 Primary_Comparison   
+1  Expanded_Environmental_Comparison   
+2              Healthcare_Comparison   
+3   Pollution_Sensitivity_Comparison   
+4                All_Core_Comparison   
+
+                                              Models  Required_Predictors  \
+0    S0_Socioeconomic; S1_Environmental; S2_Combined                   10   
+1             S2_Combined; S3_Expanded_Environmental                   14   
+2  S2_Combined; S4_Behavioral_Healthcare; S5_Asth...                   13   
+3  S2_Combined; SA_PM_Without_RSEI; SB_RSEI_Witho...                   10   
+4  S0_Socioeconomic; S1_Environmental; S2_Combine...                   17   
+
+   Complete_Cases  Incomplete_Cases  Coverage_Pct  
+0             318                 1       99.6865  
+1             314                 5       98.4326  
+2             318                 1       99.6865  
+3             318                 1       99.6865  
+4             314                 5       98.4326  
+
+CELL 8 | OUTPUT 11
+--------------------------------------------------------------------------------
+<Figure size 1800x1800 with 1 Axes>
+
+CELL 8 | OUTPUT 12
+--------------------------------------------------------------------------------
+<Figure size 1440x840 with 1 Axes>
+
+CELL 8 | OUTPUT 13
+--------------------------------------------------------------------------------
+
+STEP 17 COMPLETE
+================================================================================
+Observations preserved: 319
+Original candidate predictors: 41
+Unique core-model predictors: 17
+Core model specifications: 6
+Sensitivity specifications: 7
+Comparison groups: 5
+Predictors permanently removed: 0
+Master dataset modified: No
+CSV files exported: 6
+JSON manifests exported: 1
+Visualizations exported: 2
+Total files exported: 9
+Manifest location: /Users/e-money/Documents/MSBA 503 PROJ/EDA_Outputs/Model_Feature_Manifest.json
+Output directory: /Users/e-money/Documents/MSBA 503 PROJ/EDA_Outputs
+
+
+CELL 9 | OUTPUT 1
+--------------------------------------------------------------------------------
+FINAL DATASET INTEGRITY
+================================================================================
+Master observations: 322
+Model-eligible observations: 319
+District 8 observations: 32
+Districts represented: 9
+Missing target values: 0
+Duplicate tract identifiers: 0
+Integrity validation: PASSED
+
+ASTHMA OUTCOME GRANULARITY AUDIT
+================================================================================
+
+
+CELL 9 | OUTPUT 2
+--------------------------------------------------------------------------------
+                                            Metric  Value
+0                                     Total tracts  319.0
+1                              Unique asthma rates  204.0
+2                      Repeated asthma rate groups   32.0
+3                    Tracts sharing an asthma rate  147.0
+4                       Unique populated ZIP codes   40.0
+5             ZIP codes containing multiple tracts   33.0
+6  Multi-tract ZIP codes with uniform asthma rates    0.0
+7               Uniform multi-tract ZIP percentage    0.0
+8                               Tracts missing ZIP    0.0
+
+CELL 9 | OUTPUT 3
+--------------------------------------------------------------------------------
+
+MOST FREQUENT ASTHMA RATE VALUES
+
+
+CELL 9 | OUTPUT 4
+--------------------------------------------------------------------------------
+     asthma  Tract_Count  Unique_ZIPs  Unique_Districts
+127   38.74           12            2                 1
+12    13.64           12            1                 2
+75    26.04           10            1                 1
+23    14.83           10            2                 2
+54    19.40            7            1                 1
+2      9.66            7            1                 1
+133   40.03            7            1                 1
+187   58.66            7            1                 2
+193   64.05            6            2                 2
+8     13.35            6            1                 1
+61    21.09            5            1                 1
+111   33.49            5            1                 2
+15    13.92            5            1                 2
+101   30.93            4            1                 1
+203   68.69            4            1                 1
+94    30.09            3            1                 1
+83    28.46            3            3                 2
+35    16.60            3            1                 1
+124   35.87            3            1                 2
+160   49.34            3            1                 1
+
+CELL 9 | OUTPUT 5
+--------------------------------------------------------------------------------
+
+ZIP-LEVEL OUTCOME CONSISTENCY
+
+
+CELL 9 | OUTPUT 6
+--------------------------------------------------------------------------------
+   zipcode  Tract_Count  Unique_Asthma_Rates  Mean_Asthma  Min_Asthma  \
+38   92154           16                   10      40.7812       39.90   
+13   92109           15                    4      13.6987       13.64   
+9    92105           15                    8      56.4113       49.33   
+5    92101           15                    5      39.8727       38.05   
+17   92114           14                   10      67.4879       62.68   
+27   92126           13                    4      25.8577       24.65   
+30   92129           13                    7      19.2815       15.94   
+18   92115           12                   11      47.8092       42.38   
+31   92130           12                    6       9.7933        9.64   
+16   92113           12                    8      63.1333       58.59   
+6    92102           12                   10      49.0667       38.86   
+29   92128           11                    9      16.9473       16.49   
+24   92122           11                    6      13.5718       13.35   
+19   92116           11                   10      19.5455       16.99   
+2    92037           11                    3      14.7736       14.42   
+8    92104           11                    7      34.2173       31.80   
+7    92103           10                    8      29.9680       28.40   
+20   92117            9                    8      28.7556       26.31   
+15   92111            9                    7      34.8256       33.41   
+11   92107            9                    4      21.0889       19.12   
+14   92110            8                    8      26.2112       23.96   
+25   92123            8                    8      39.5737       35.25   
+32   92131            7                    3      14.2471       13.92   
+35   92139            7                    6      51.5729       51.04   
+22   92120            6                    3      31.2083       30.93   
+
+    Max_Asthma  Unique_Districts  Asthma_Range  Uniform_Asthma_Rate  
+38       44.61                 1          4.71                False  
+13       14.02                 2          0.38                False  
+9        58.66                 2          9.33                False  
+5        54.57                 2         16.52                False  
+17       68.69                 1          6.01                False  
+27       26.04                 1          1.39                False  
+30       24.03                 3          8.09                False  
+18       51.45                 1          9.07                False  
+31       10.37                 1          0.73                False  
+16       65.33                 3          6.74                False  
+6        57.97                 4         19.11                False  
+29       17.96                 1          1.47                False  
+24       14.68                 1          1.33                False  
+19       24.75                 2          7.76                False  
+2        14.83                 2          0.41                False  
+8        38.85                 2          7.05                False  
+7        31.03                 1          2.63                False  
+20       30.11                 1          3.80                False  
+15       35.87                 2          2.46                False  
+11       23.23                 1          4.11                False  
+14       29.76                 2          5.80                False  
+25       42.50                 2          7.25                False  
+32       15.59                 2          1.67                False  
+35       52.36                 1          1.32                False  
+22       32.02                 1          1.09                False  
+
+CELL 9 | OUTPUT 7
+--------------------------------------------------------------------------------
+<Figure size 1440x720 with 1 Axes>
+
+CELL 9 | OUTPUT 8
+--------------------------------------------------------------------------------
+
+FINAL DISTRICT BENCHMARKING
+================================================================================
+
+
+CELL 9 | OUTPUT 9
+--------------------------------------------------------------------------------
+   council_district  Tract_Count  Asthma_Mean  Asthma_Median  Asthma_Min  \
+3                 4           31      61.0984          62.68       51.04   
+7                 8           32      49.1800          46.94       39.90   
+8                 9           35      45.0286          49.21       16.99   
+2                 3           47      34.5481          33.53       18.67   
+6                 7           33      33.0876          32.02       24.76   
+1                 2           35      24.0789          23.96       13.64   
+5                 6           32      20.6941          24.34       13.35   
+4                 5           35      17.1203          16.85       13.25   
+0                 1           39      12.7703          13.64        9.30   
+
+   Asthma_Max  PM25_Mean  RSEIhaz_Mean  Diesel_Mean  Traffic_Mean  \
+3       68.69     9.4126     1291.4554       0.0647      712.8552   
+7       64.05    11.1054     4747.6551       0.3708     1185.6431   
+8       58.66     9.4215      945.9410       0.1096     1159.1848   
+2       49.34     9.3266     1182.7672       0.4040      719.5463   
+6       42.50     8.9950      724.9770       0.0757      901.1984   
+1       35.87     8.7532      944.9049       0.0716      578.2103   
+5       40.40     8.4442      201.9376       0.0823      917.3347   
+4       24.71     8.0947       27.5017       0.0617      876.5949   
+0       15.94     8.3150      331.4966       0.0833      679.0779   
+
+   Poverty_Mean  Education_Burden_Mean  Insurance_Gap_Mean  \
+3       32.0795                19.4631             13.1419   
+7       36.5404                24.8562             18.4906   
+8       37.4140                19.5581             12.9743   
+2       21.6461                 5.1495              6.4809   
+6       21.0331                 5.8099              6.4424   
+1       18.6016                 4.4381              5.5629   
+5       21.1424                 5.9896              5.4469   
+4       10.2236                 3.0288              3.7171   
+0       15.1098                 2.1138              3.8949   
+
+   Food_Insecurity_Mean  Housing_Insecurity_Mean  Asthma_Rank  
+3               24.7065                  20.2290            1  
+7               29.1875                  24.1375            2  
+8               24.8486                  20.3771            3  
+2               11.9511                  11.6574            4  
+6               12.7758                  11.7818            5  
+1               10.3971                  10.0086            6  
+5               12.4344                   9.9312            7  
+4                7.7857                   7.1314            8  
+0                7.9000                   7.5641            9  
+
+CELL 9 | OUTPUT 10
+--------------------------------------------------------------------------------
+
+DISTRICT 8 SUMMARY
+tract_count : 32
+asthma_mean : 49.18
+asthma_rank : 2
+citywide_tract_mean : 32.4818
+other_districts_mean : 30.6199
+relative_asthma_difference_pct : 60.6143
+upper_quartile_tracts : 18
+upper_decile_tracts : 8
+
+MODEL READINESS REGISTER
+================================================================================
+
+
+CELL 9 | OUTPUT 11
+--------------------------------------------------------------------------------
+                        Model  Observations  Predictors  Max_VIF  \
+0            S0_Socioeconomic           318           5   3.2747   
+1            S1_Environmental           319           5   5.0837   
+2                 S2_Combined           318          10   5.3327   
+3   S3_Expanded_Environmental           314          14   6.1235   
+4    S4_Behavioral_Healthcare           318          12   5.8388   
+5        S5_Asthma_Prevalence           318          13   6.8712   
+6          SA_PM_Without_RSEI           318           9   3.4758   
+7          SB_RSEI_Without_PM           318           9   3.5539   
+8           SC_Age_Adjustment           318          12   5.3549   
+9   SD_Demographic_Adjustment           318          16   6.9604   
+10          SE_Lead_Extension           314          11   5.7517   
+11     SF_Insurance_Extension           318          11  14.6051   
+12            SG_Smoking_Only           318          11   5.8242   
+
+   VIF_Assessment                           Readiness_Status  
+0      Acceptable  Provisional - outcome source verification  
+1        Elevated  Provisional - outcome source verification  
+2        Elevated  Provisional - outcome source verification  
+3        Elevated  Provisional - outcome source verification  
+4        Elevated      Conditional - CDC source verification  
+5        Elevated      Conditional - CDC source verification  
+6      Acceptable  Provisional - outcome source verification  
+7      Acceptable  Provisional - outcome source verification  
+8        Elevated  Provisional - outcome source verification  
+9        Elevated  Provisional - outcome source verification  
+10       Elevated  Provisional - outcome source verification  
+11         Severe               Diagnostic only - severe VIF  
+12       Elevated      Conditional - CDC source verification  
+
+CELL 9 | OUTPUT 12
+--------------------------------------------------------------------------------
+
+METHODOLOGICAL REQUIREMENTS
+================================================================================
+
+
+CELL 9 | OUTPUT 13
+--------------------------------------------------------------------------------
+                           Requirement      Status  Priority  \
+0  Asthma source geographic resolution        OPEN  Critical   
+1  CalEnviroScreen measurement periods        OPEN      High   
+2       CDC PLACES measurement periods        OPEN      High   
+3    CDC PLACES estimation methodology        OPEN      High   
+4             Spatial cross-validation     PENDING  Critical   
+5                      Spatial weights     PENDING      High   
+6               Feature selection bias  DOCUMENTED      High   
+7                         Missing data  DOCUMENTED    Medium   
+8                  District assignment  DOCUMENTED      High   
+9                Causal interpretation  DOCUMENTED  Critical   
+
+                                              Action  
+0  Verify whether outcome rates originate at trac...  
+1  Verify indicator definitions, units and measur...  
+2  Verify underlying survey years before using be...  
+3  Document shared demographic estimation inputs ...  
+4  Create shared geographic folds for OLS and Ran...  
+5  Construct Queen contiguity weights; audit isla...  
+6  Treat full-sample feature screening as explora...  
+7  Use matched complete-case samples for primary ...  
+8  District assignment uses geographic area overl...  
+9  Interpret findings as ecological associations ...  
+
+CELL 9 | OUTPUT 14
+--------------------------------------------------------------------------------
+
+================================================================================
+STEP 18 COMPLETE
+================================================================================
+Data engineering: COMPLETE
+Exploratory data analysis: COMPLETE
+Feature specification: COMPLETE - PROVISIONAL
+Formal modeling: NOT STARTED
+Source verification: PENDING
+Observations preserved: 319
+Master dataset modified: No
+Core model specifications: 6
+Sensitivity specifications: 7
+Handoff CSV files: 8
+Handoff directory: /Users/e-money/Documents/MSBA 503 PROJ/Modeling_Handoff
+Archive files: 91
+Archive size (MB): 9.91
+Archive integrity: PASSED
+Source file integrity: PASSED
+Handoff archive: /Users/e-money/Documents/MSBA 503 PROJ/MSBA503_EDA_Modeling_Handoff.zip

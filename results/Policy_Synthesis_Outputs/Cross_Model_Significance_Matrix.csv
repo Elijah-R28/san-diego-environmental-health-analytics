@@ -1,0 +1,5 @@
+Variable,OLS,SAR,SEM
+RSEIhaz,True,False,False
+edu,True,True,False
+pm,True,False,False
+pov,True,True,False

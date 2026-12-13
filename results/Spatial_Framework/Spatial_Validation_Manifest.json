@@ -1,0 +1,21 @@
+{
+    "project": "MSBA 503 Environmental Justice Analysis",
+    "validation_method": "ZIP-grouped geographic K-Means blocking",
+    "observations": 319,
+    "unique_zip_codes": 40,
+    "folds": 5,
+    "random_seed": 42,
+    "projected_crs": "EPSG:3310",
+    "target_used_for_fold_assignment": false,
+    "zip_codes_split_across_folds": 0,
+    "master_dataset_modified": false,
+    "formal_modeling_started": false,
+    "limitations": [
+        "Assigned tract ZIP codes may not fully represent the original outcome estimation geography.",
+        "Geographic blocking reduces but does not eliminate spatial leakage.",
+        "K-Means does not guarantee contiguous or equally sized geographic regions.",
+        "CalEnviroScreen asthma estimates may contain source-induced spatial dependence.",
+        "Buffered spatial validation should be evaluated as a sensitivity analysis.",
+        "Feature specifications were informed by full-sample exploratory analysis."
+    ]
+}

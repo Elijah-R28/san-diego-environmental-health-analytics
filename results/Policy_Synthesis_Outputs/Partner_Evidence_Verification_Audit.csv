@@ -1,0 +1,7 @@
+Evidence_ID,Notebook,Cell,Verified_Value,Contextual_Review,Status
+SP01,03_Spatial_Hotspot_Analysis.ipynb,6,0.93796,"Global Moran I, 322 tested tracts.",Verified
+SP02,03_Spatial_Hotspot_Analysis.ipynb,8,18.0,18 District 8 hotspots and zero elsewhere.,Verified
+SP03,03_Spatial_Hotspot_Analysis.ipynb,8,9.0,Nine District 8 asthma hotspots.,Verified
+PC01,04_Peer_Tract_Clustering.ipynb,7,7.017,District 8 mean 49.180 versus peer mean 42.163.,Verified
+PC02,04_Peer_Tract_Clustering.ipynb,7,2.043,District 8 mean 11.105 versus peer mean 9.062.,Verified
+PC03,04_Peer_Tract_Clustering.ipynb,4,0.423,Selected k=2 solution; smallest cluster 57.,Verified

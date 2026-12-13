@@ -1,0 +1,11 @@
+Claim_ID,Potential_Claim,Evidence_Status,Justification
+C01,District 8 experiences disproportionate asthma-related emergency care burden.,Supported,Descriptive district and peer comparisons.
+C02,District 8 experiences disproportionate environmental exposure.,Supported,Multiple environmental indicators and hotspots.
+C03,Socioeconomic vulnerability should be considered in resource prioritization.,Supported,Convergent descriptive and predictive evidence.
+C04,PM2.5 causes the observed District 8 asthma disparity.,Not established,Observational design and spatial attenuation.
+C05,Reducing PM2.5 by a specified amount will reduce asthma ED visits by a predictable amount.,Not established,No causal intervention effect estimated.
+C06,SAR identifies causal spillovers between neighborhoods.,Not established,Spatial dependence is not causal identification.
+C07,The RF model is suitable for operational neighborhood-level funding allocation.,Not established,Weak geographic holdout performance.
+C08,District 8 warrants consideration for targeted environmental justice resources.,Supported,Overlapping documented burdens.
+C09,District 8 should receive a specific funding amount.,Requires external evidence,"Requires program costs, eligibility, budget constraints and comparison with competing needs."
+C10,A specific intervention will be effective in District 8.,Requires external evidence,Requires intervention research and local implementation assessment.

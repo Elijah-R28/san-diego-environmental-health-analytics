@@ -1,0 +1,104 @@
+Variable,Data_Type,Non_Null,Missing,Missing_Pct,Unique_Values,Preliminary_Role
+tract,object,319,0,0.0,319,Geographic Identifier
+zipcode,object,319,0,0.0,40,Geographic Identifier
+approx_loc,object,319,0,0.0,6,Geographic Identifier
+county,object,319,0,0.0,1,Geographic Identifier
+region,object,319,0,0.0,1,Other Metadata
+ACS2024Pop,int64,319,0,0.0,307,Numeric - Requires Review
+CIscore,float64,316,3,0.94,316,Target Leakage
+CIscoreP,float64,316,3,0.94,316,Target Leakage
+ozone,float64,319,0,0.0,319,Numeric - Requires Review
+ozoneP,float64,319,0,0.0,319,Possible Percentile
+pm,float64,319,0,0.0,282,Numeric - Requires Review
+pmP,float64,319,0,0.0,282,Possible Percentile
+diesel,float64,319,0,0.0,319,Numeric - Requires Review
+dieselP,float64,319,0,0.0,319,Possible Percentile
+pest,float64,319,0,0.0,32,Numeric - Requires Review
+pestP,float64,319,0,0.0,32,Possible Percentile
+RSEIhaz,float64,319,0,0.0,319,Numeric - Requires Review
+RSEIhazP,float64,319,0,0.0,319,Possible Percentile
+traffic,float64,319,0,0.0,319,Numeric - Requires Review
+trafficP,float64,319,0,0.0,319,Possible Percentile
+drink,float64,319,0,0.0,65,Numeric - Requires Review
+drinkP,float64,319,0,0.0,65,Possible Percentile
+lead,float64,314,5,1.57,314,Numeric - Requires Review
+leadP,float64,314,5,1.57,314,Possible Percentile
+cleanups,float64,319,0,0.0,126,Numeric - Requires Review
+cleanupsP,float64,319,0,0.0,126,Possible Percentile
+gwthreats,float64,319,0,0.0,119,Numeric - Requires Review
+gwthreatsP,float64,319,0,0.0,119,Possible Percentile
+haz,float64,319,0,0.0,202,Numeric - Requires Review
+hazP,float64,319,0,0.0,202,Possible Percentile
+iwb,int64,319,0,0.0,29,Numeric - Requires Review
+iwbP,float64,319,0,0.0,29,Possible Percentile
+swis,float64,319,0,0.0,86,Numeric - Requires Review
+swisP,float64,319,0,0.0,86,Possible Percentile
+SmATS,float64,319,0,0.0,298,Numeric - Requires Review
+SmATSP,float64,319,0,0.0,298,Possible Percentile
+Pollution,float64,319,0,0.0,319,Numeric - Requires Review
+PollutionS,float64,319,0,0.0,319,Numeric - Requires Review
+PollutionP,float64,319,0,0.0,319,Possible Percentile
+asthma,float64,319,0,0.0,204,Target
+asthmaP,float64,319,0,0.0,204,Target Leakage
+lbw,float64,314,5,1.57,238,Numeric - Requires Review
+lbwP,float64,314,5,1.57,238,Possible Percentile
+cvd,float64,319,0,0.0,177,Numeric - Requires Review
+cvdP,float64,319,0,0.0,177,Possible Percentile
+diabetes,float64,319,0,0.0,110,Numeric - Requires Review
+diabetesP,float64,319,0,0.0,110,Possible Percentile
+edu,float64,319,0,0.0,311,Numeric - Requires Review
+eduP,float64,319,0,0.0,311,Possible Percentile
+ling,float64,319,0,0.0,290,Numeric - Requires Review
+lingP,float64,319,0,0.0,290,Possible Percentile
+pov,float64,319,0,0.0,318,Numeric - Requires Review
+povP,float64,319,0,0.0,318,Possible Percentile
+unemp,float64,319,0,0.0,314,Numeric - Requires Review
+unempP,float64,319,0,0.0,314,Possible Percentile
+housingB,float64,318,1,0.31,310,Numeric - Requires Review
+housingBP,float64,318,1,0.31,310,Possible Percentile
+PopChar,float64,316,3,0.94,316,Target Leakage
+PopCharSco,float64,316,3,0.94,316,Target Leakage
+PopCharP,float64,316,3,0.94,316,Target Leakage
+pop_und10,float64,319,0,0.0,289,Numeric - Requires Review
+pop_10_64,float64,319,0,0.0,302,Numeric - Requires Review
+pop_ov64,float64,319,0,0.0,300,Numeric - Requires Review
+hisp,float64,319,0,0.0,309,Numeric - Requires Review
+white,float64,319,0,0.0,316,Numeric - Requires Review
+black,float64,319,0,0.0,261,Numeric - Requires Review
+amind,float64,319,0,0.0,56,Numeric - Requires Review
+asian,float64,319,0,0.0,304,Numeric - Requires Review
+pacisl,float64,319,0,0.0,80,Numeric - Requires Review
+othmult,float64,319,0,0.0,288,Numeric - Requires Review
+flag_zero_population,int64,319,0,0.0,1,Validation Flag
+flag_missing_core,int64,319,0,0.0,1,Validation Flag
+council_district,int64,319,0,0.0,9,Geographic Identifier
+district_overlap_pct,float64,319,0,0.0,159,Spatial Metadata
+city_overlap_pct,float64,319,0,0.0,88,Spatial Metadata
+districts_intersected,int64,319,0,0.0,3,Spatial Metadata
+flag_multi_district,int64,319,0,0.0,2,Validation Flag
+flag_partial_city,int64,319,0,0.0,2,Validation Flag
+flag_district_8,int64,319,0,0.0,2,Validation Flag
+flag_low_city_overlap,int64,319,0,0.0,1,Validation Flag
+flag_low_district_overlap,int64,319,0,0.0,2,Validation Flag
+flag_model_eligible,int64,319,0,0.0,1,Validation Flag
+adult_asthma_prevalence,float64,319,0,0.0,35,Numeric - Requires Review
+adult_asthma_prevalence_95ci,object,319,0,0.0,85,Confidence Interval
+smoking_prevalence,float64,319,0,0.0,105,Numeric - Requires Review
+smoking_prevalence_95ci,object,319,0,0.0,280,Confidence Interval
+lack_health_insurance,float64,319,0,0.0,135,Numeric - Requires Review
+lack_health_insurance_95ci,object,319,0,0.0,275,Confidence Interval
+routine_checkup,float64,319,0,0.0,133,Numeric - Requires Review
+routine_checkup_95ci,object,319,0,0.0,250,Confidence Interval
+copd_prevalence,float64,319,0,0.0,58,Numeric - Requires Review
+copd_prevalence_95ci,object,319,0,0.0,193,Confidence Interval
+lack_transportation,float64,319,0,0.0,121,Numeric - Requires Review
+lack_transportation_95ci,object,319,0,0.0,263,Confidence Interval
+food_insecurity,float64,319,0,0.0,184,Numeric - Requires Review
+food_insecurity_95ci,object,319,0,0.0,305,Confidence Interval
+housing_insecurity,float64,319,0,0.0,163,Numeric - Requires Review
+housing_insecurity_95ci,object,319,0,0.0,299,Confidence Interval
+obesity_prevalence,float64,319,0,0.0,134,Numeric - Requires Review
+obesity_prevalence_95ci,object,319,0,0.0,268,Confidence Interval
+flag_places_matched,int64,319,0,0.0,1,Validation Flag
+flag_missing_places,int64,319,0,0.0,1,Validation Flag
+flag_enriched_model_eligible,int64,319,0,0.0,1,Validation Flag

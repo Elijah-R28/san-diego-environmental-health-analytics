@@ -1,0 +1,24 @@
+Variable_1,Variable_2,Category_1,Category_2,Observations,Pearson_r,Spearman_r,Max_Absolute_Correlation,Same_Category
+hisp,lack_health_insurance,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.9218418429577098,0.8725554121704951,0.9218418429577098,False
+edu,lack_health_insurance,Socioeconomic,Behavioral Health and Access,319,0.9153510734169079,0.8097330335177039,0.9153510734169079,False
+pov,lack_transportation,Socioeconomic,Behavioral Health and Access,319,0.8993074245525147,0.8665886814277648,0.8993074245525147,False
+housing_insecurity,obesity_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.8836687538073047,0.8163326744350494,0.8836687538073047,False
+smoking_prevalence,obesity_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.8676171337985661,0.8455814847760402,0.8676171337985661,False
+pov,food_insecurity,Socioeconomic,Behavioral Health and Access,319,0.8632745040440574,0.844159235628577,0.8632745040440574,False
+edu,housing_insecurity,Socioeconomic,Behavioral Health and Access,319,0.8586077344504794,0.7754365986026304,0.8586077344504794,False
+lack_health_insurance,obesity_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.8555348123819443,0.8144375393585264,0.8555348123819443,False
+edu,food_insecurity,Socioeconomic,Behavioral Health and Access,319,0.8545558681516271,0.7876794644905051,0.8545558681516271,False
+hisp,housing_insecurity,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.8518510677848292,0.849366711227085,0.8518510677848292,False
+pov,smoking_prevalence,Socioeconomic,Behavioral Health and Access,319,0.842013061402454,0.8172691760513375,0.842013061402454,False
+lack_health_insurance,cvd,Behavioral Health and Access,Supplemental Health,319,0.8405737997644637,0.7660898446354604,0.8405737997644637,False
+pov,housing_insecurity,Socioeconomic,Behavioral Health and Access,319,0.8378136145696391,0.8363590983854596,0.8378136145696391,False
+edu,hisp,Socioeconomic,Racial/Ethnic Demographics,319,0.8339148125772494,0.7580205816284902,0.8339148125772494,False
+food_insecurity,obesity_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.8319801639274996,0.7404700832563991,0.8319801639274996,False
+lack_transportation,obesity_prevalence,Behavioral Health and Access,Existing Health Outcomes,319,0.8110464447399444,0.7566011006053158,0.8110464447399444,False
+pop_ov64,routine_checkup,Age Demographics,Behavioral Health and Access,319,0.8083657042705528,0.7823220754907778,0.8083657042705528,False
+pov,lack_health_insurance,Socioeconomic,Behavioral Health and Access,319,0.7391230399924703,0.8054609532612783,0.8054609532612783,False
+housing_insecurity,cvd,Behavioral Health and Access,Supplemental Health,319,0.8047874952078271,0.7323463713968448,0.8047874952078271,False
+hisp,obesity_prevalence,Racial/Ethnic Demographics,Existing Health Outcomes,319,0.8006404253046517,0.8044317845423259,0.8044317845423259,False
+hisp,food_insecurity,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.8009665223225387,0.8035642055023972,0.8035642055023972,False
+hisp,cvd,Racial/Ethnic Demographics,Supplemental Health,319,0.8021189304468808,0.689482892930914,0.8021189304468808,False
+hisp,lack_transportation,Racial/Ethnic Demographics,Behavioral Health and Access,319,0.7340228001907153,0.8012287232324389,0.8012287232324389,False

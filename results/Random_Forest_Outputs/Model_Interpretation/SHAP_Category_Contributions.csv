@@ -1,0 +1,11 @@
+Model,Category,Total_Mean_Absolute_SHAP,Importance_Share_Pct,Geography
+S0_Socioeconomic,Socioeconomic,12.998648756589542,100.0,Citywide
+S2_Combined,Environmental,10.673906966234833,59.808796402566436,Citywide
+S2_Combined,Socioeconomic,7.172810587467365,40.19120359743356,Citywide
+S3_Expanded_Environmental,Environmental,12.004241197840656,65.55866794296459,Citywide
+S3_Expanded_Environmental,Socioeconomic,6.3064438335944395,34.44133205703541,Citywide
+S0_Socioeconomic,Socioeconomic,20.276082263990975,100.0,District 8
+S2_Combined,Environmental,12.491226991440229,54.176552995504196,District 8
+S2_Combined,Socioeconomic,10.565291559078856,45.82344700449579,District 8
+S3_Expanded_Environmental,Environmental,15.490107895085155,62.80597732776995,District 8
+S3_Expanded_Environmental,Socioeconomic,9.173321533368515,37.19402267223005,District 8

@@ -1,0 +1,4 @@
+Weights,Observations,Directed_Links,Mean_Neighbors,Min_Neighbors,Max_Neighbors,Islands,Connected_Components,Largest_Component,Binary_Asymmetric_Links,Mean_Link_Distance_KM,Max_Link_Distance_KM,Row_Standardization_Passed
+Queen,318,1912,6.012578616352202,1,15,0,2,297,0,1.805809012905874,11.240628307992477,True
+Rook,318,1540,4.8427672955974845,1,15,0,2,297,0,1.729383015075832,9.510374347175443,True
+KNN_6,318,2324,7.3081761006289305,6,12,0,2,297,0,1.7733310066520374,9.100313209140046,True

@@ -1,0 +1,9 @@
+Required_File,Available
+Cleaned_Data/San_Diego_Master_Enriched.csv,True
+Cleaned_Data/San_Diego_Model_Ready_Enriched.csv,True
+EDA_Outputs/Model_Feature_Manifest.json,True
+EDA_Outputs/Model_Comparison_Sample_Membership.csv,True
+Spatial_Framework/Spatial_Fold_Assignments.csv,True
+Spatial_Econometrics_Outputs/Final_Models/Primary_Model_Comparison.csv,True
+Spatial_Econometrics_Outputs/Final_Models/Final_Econometric_Coefficients.csv,True
+Spatial_Econometrics_Outputs/Final_Models/Primary_SAR_Impacts.csv,True

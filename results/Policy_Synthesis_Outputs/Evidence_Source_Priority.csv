@@ -1,0 +1,6 @@
+Priority,Source,Use
+1,Exported analytical tables,Primary numerical evidence
+2,Saved executed notebook outputs,Numerical evidence and cross-validation
+3,Saved figures and HTML tables,Visual and tabular supporting evidence
+4,Notebook markdown,Methodology and narrative; verify against results
+5,Prior interpretations,Context only; verify against primary evidence

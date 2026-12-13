@@ -1,0 +1,11 @@
+Comparison_Group,Model,Fold,Variable,Train_Min,Train_Max,Test_Min,Test_Max,Below_Training_Range,Above_Training_Range,Outside_Training_Range,Outside_Range_Pct
+Primary_Comparison,S2_Combined,0,pm,7.406561564,9.599262733,9.834866291,13.96657244,0,21,21,100.0
+Primary_Comparison,S2_Combined,0,RSEIhaz,14.1330000666667,5199.949707,4225.273112,9026.7533366,0,18,18,85.71428571428571
+Primary_Comparison,S2_Combined,0,traffic,29.411,3624.934,62.532,6136.471,0,2,2,9.523809523809524
+Primary_Comparison,S2_Combined,0,ling,0.0,31.4055636896047,3.18681318681319,35.9472588480222,0,2,2,9.523809523809524
+Primary_Comparison,S2_Combined,0,ozone,0.03900547925,0.04968010373,0.04036240905,0.0450252643,0,0,0,0.0
+Primary_Comparison,S2_Combined,0,diesel,0.006544639,3.438924343,0.038406653,0.722122932,0,0,0,0.0
+Primary_Comparison,S2_Combined,0,edu,0.0,58.9765828274068,5.98623853211009,41.984982043748,0,0,0,0.0
+Primary_Comparison,S2_Combined,0,pov,0.0,100.0,10.2829162132753,46.2149285336157,0,0,0,0.0
+Primary_Comparison,S2_Combined,0,unemp,0.0,25.0730994152047,1.24056094929881,19.0338860850757,0,0,0,0.0
+Primary_Comparison,S2_Combined,0,housingB,0.0,100.0,1.49253731343284,39.4273127753304,0,0,0,0.0

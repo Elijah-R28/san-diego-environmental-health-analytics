@@ -1,0 +1,8 @@
+Model,Category,Weighted_Mean_RMSE_Increase,Std_Across_Folds,Positive_Folds
+S0_Socioeconomic,Socioeconomic,2.789769018413056,1.1384823823407346,5
+S2_Combined,Environmental,0.9060778449111934,0.8000685872039798,4
+S2_Combined,PM2.5 + Toxic Exposure,0.6586975409445119,0.8363249191925741,5
+S2_Combined,Socioeconomic,1.4185067668581504,0.5688431493394693,5
+S3_Expanded_Environmental,Environmental,0.8359767411611773,0.7928723942449812,4
+S3_Expanded_Environmental,PM2.5 + Toxic Exposure,0.5908209457702199,0.5479419527745367,5
+S3_Expanded_Environmental,Socioeconomic,1.2434228517210484,0.644737747330305,5

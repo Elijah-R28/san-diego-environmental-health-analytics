@@ -1,0 +1,30 @@
+{
+    "phase": "Held-Out Random Forest Interpretation",
+    "models": [
+        "S0_Socioeconomic",
+        "S2_Combined",
+        "S3_Expanded_Environmental"
+    ],
+    "focus_model": "S3_Expanded_Environmental",
+    "comparison_group": "All_Core_Comparison",
+    "observations": 314,
+    "district_8_observations": 31,
+    "spatial_folds": 5,
+    "permutation_repetitions": 30,
+    "shap_method": "TreeExplainer",
+    "shap_feature_perturbation": "tree_path_dependent",
+    "new_models_trained": 0,
+    "master_dataset_modified": false,
+    "limitations": [
+        "SHAP explains model predictions, not causal effects.",
+        "Fold-specific models have different expected values.",
+        "District comparisons combine explanations from different geographic fold models.",
+        "Correlated predictors may share or redistribute SHAP importance.",
+        "Permutation importance can disrupt spatial and predictor dependence.",
+        "Grouped permutation preserves relationships within shuffled groups but not between groups.",
+        "Negative permutation importance is retained.",
+        "Importance shares are not percentages of asthma burden caused by each category.",
+        "The expanded model was selected after observing outer-fold results, so its ranking is exploratory.",
+        "Weak within-fold predictive performance limits tract-level interpretation."
+    ]
+}

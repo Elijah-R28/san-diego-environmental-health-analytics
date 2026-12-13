@@ -1,0 +1,9 @@
+Finding,Result,Implication
+Asthma geographic burden,District 8 ranks second among nine districts in mean asthma ED visit rate.,Elevated respiratory health burden
+District 8 environmental exposure,"District 8 ranks first in mean PM2.5, RSEIhaz and traffic density.",Multiple environmental burdens
+Socioeconomic vulnerability,"District 8 ranks first in education burden, linguistic isolation and unemployment.",Cumulative community disadvantage
+Adjusted environmental associations,"Lead, PM2.5 and RSEIhaz retain positive partial correlations after socioeconomic adjustment.",Justifies formal incremental-value testing
+Pollution multicollinearity,Removing either PM2.5 or RSEIhaz reduces maximum combined-model VIF below 4.,Use alternative pollution specifications
+CDC PLACES redundancy,Full healthcare and access specification produces maximum VIF above 260.,Use parsimonious healthcare extensions
+Demographic composition,Full demographic compositions produce near-perfect linear dependence.,Omit reference categories in regression
+Model sample coverage,Matched core comparisons retain 314 to 318 observations.,Minimal missing-data burden

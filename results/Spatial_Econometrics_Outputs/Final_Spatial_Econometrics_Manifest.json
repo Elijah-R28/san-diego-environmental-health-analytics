@@ -1,0 +1,103 @@
+{
+    "project": "MSBA 503 Environmental Justice",
+    "phase": "Spatial Econometrics Complete",
+    "target": "asthma",
+    "observations": 318,
+    "district_8_observations": 32,
+    "model_specifications": {
+        "S0_Socioeconomic": [
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "S1_Environmental": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz"
+        ],
+        "S2_Combined": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "SA_PM_Without_RSEI": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "SB_RSEI_Without_PM": [
+            "ozone",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "SC_Neither_Pollutant": [
+            "ozone",
+            "diesel",
+            "traffic",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ]
+    },
+    "primary_weights": "Queen",
+    "alternative_weights": [
+        "Rook",
+        "KNN_6"
+    ],
+    "ols_models": 6,
+    "sar_models": 18,
+    "sem_models": 18,
+    "total_models": 42,
+    "predictors_standardized": true,
+    "outcome_standardized": false,
+    "spatial_estimation": "Maximum likelihood",
+    "primary_diagnostic_preference": "SAR",
+    "lowest_primary_AIC_model": "SAR",
+    "lowest_primary_AIC": 1759.016250635294,
+    "primary_model_selection_finalized": false,
+    "master_dataset_modified": false,
+    "limitations": [
+        "The outcome is spatially modeled from underlying geographic source estimates.",
+        "Spatial dependence may partly reflect the source estimation methodology.",
+        "SAR and SEM maximum likelihood inference uses model-based standard errors.",
+        "Heteroskedasticity was detected in the combined OLS specification.",
+        "Spatial model confidence intervals are not heteroskedasticity-robust.",
+        "SAR impacts are model-implied point estimates without uncertainty intervals.",
+        "SAR indirect impacts do not establish causal geographic spillovers.",
+        "District 8 recipient impacts summarize model-implied responses received by D8 tracts.",
+        "Residual permutation tests are descriptive because innovations are estimated.",
+        "SAR reduced-form fitted values are used for comparable fitted performance metrics.",
+        "SEM fitted values use the systematic component X beta.",
+        "Structural SAR predictions condition on observed neighboring outcomes.",
+        "All spatial econometric performance metrics are in-sample.",
+        "Spatial econometric fitted performance must not be compared directly with Random Forest out-of-fold performance.",
+        "AIC and BIC count residual variance consistently across model families.",
+        "Final model preference requires review of fit, innovation diagnostics, coefficient stability and estimation warnings."
+    ],
+    "next_workstream": "Integrated policy synthesis"
+}

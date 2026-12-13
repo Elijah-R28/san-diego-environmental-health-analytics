@@ -1,0 +1,1051 @@
+Model,Fold,Test_N,Category,Variables,Repeat,Original_RMSE,Shuffled_RMSE,RMSE_Increase
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",0,11.151419280489451,12.59437753069035,1.442958250200899
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",1,11.151419280489451,13.69503421183266,2.5436149313432086
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",2,11.151419280489451,12.490749184032195,1.339329903542744
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",3,11.151419280489451,13.241092886440768,2.089673605951317
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",4,11.151419280489451,12.551081147028082,1.3996618665386311
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",5,11.151419280489451,13.081957298524488,1.9305380180350369
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",6,11.151419280489451,13.625326166859283,2.473906886369832
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",7,11.151419280489451,13.56165148797042,2.41023220748097
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",8,11.151419280489451,11.543530357658648,0.39211107716919713
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",9,11.151419280489451,14.08404304509747,2.932623764608019
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",10,11.151419280489451,14.251589578574231,3.1001702980847803
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",11,11.151419280489451,11.87025862349676,0.7188393430073088
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",12,11.151419280489451,13.001517704997717,1.850098424508266
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",13,11.151419280489451,11.48292380184677,0.3315045213573189
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",14,11.151419280489451,12.448787250610092,1.297367970120641
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",15,11.151419280489451,12.996166816425959,1.8447475359365075
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",16,11.151419280489451,12.98076790255244,1.829348622062989
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",17,11.151419280489451,13.278260769346913,2.126841488857462
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",18,11.151419280489451,13.93416867124954,2.782749390760088
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",19,11.151419280489451,13.350330784883463,2.1989115043940117
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",20,11.151419280489451,11.914663272600938,0.7632439921114873
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",21,11.151419280489451,12.493967804431517,1.3425485239420656
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",22,11.151419280489451,12.833350481820426,1.6819312013309755
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",23,11.151419280489451,12.20164598675362,1.0502267062641693
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",24,11.151419280489451,13.67919351559566,2.527774235106209
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",25,11.151419280489451,11.793377464305118,0.6419581838156674
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",26,11.151419280489451,13.163825856328154,2.0124065758387033
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",27,11.151419280489451,14.11843211604884,2.967012835559389
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",28,11.151419280489451,11.56870448933677,0.41728520884731957
+S0_Socioeconomic,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",29,11.151419280489451,13.980736460331052,2.829317179841601
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",0,18.713920172024775,23.36577459482215,4.651854422797374
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",1,18.713920172024775,22.64073332311298,3.9268131510882043
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",2,18.713920172024775,22.502074363550133,3.788154191525358
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",3,18.713920172024775,23.06345183590955,4.349531663884775
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",4,18.713920172024775,23.02976330800629,4.315843135981517
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",5,18.713920172024775,23.739258661463634,5.025338489438859
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",6,18.713920172024775,23.355624120186754,4.641703948161979
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",7,18.713920172024775,23.122856935127363,4.408936763102588
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",8,18.713920172024775,23.399144645404522,4.685224473379748
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",9,18.713920172024775,23.985348291404108,5.271428119379333
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",10,18.713920172024775,22.371230615076154,3.6573104430513794
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",11,18.713920172024775,23.113075845199447,4.399155673174672
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",12,18.713920172024775,24.391885673720743,5.677965501695969
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",13,18.713920172024775,23.161779783873605,4.4478596118488305
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",14,18.713920172024775,22.16447875752135,3.4505585854965766
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",15,18.713920172024775,23.705556358489137,4.991636186464362
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",16,18.713920172024775,22.640601224318207,3.926681052293432
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",17,18.713920172024775,22.25345554200315,3.539535369978374
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",18,18.713920172024775,23.504342714096186,4.790422542071411
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",19,18.713920172024775,23.380065650317718,4.666145478292943
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",20,18.713920172024775,22.985801788581647,4.271881616556872
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",21,18.713920172024775,23.214354154170753,4.500433982145978
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",22,18.713920172024775,22.86837731890005,4.154457146875274
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",23,18.713920172024775,22.05164558793302,3.3377254159082455
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",24,18.713920172024775,24.68001911382354,5.966098941798766
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",25,18.713920172024775,23.665654541713906,4.951734369689131
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",26,18.713920172024775,23.625523389767967,4.911603217743192
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",27,18.713920172024775,22.21081189456504,3.4968917225402656
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",28,18.713920172024775,23.497038807629654,4.783118635604879
+S0_Socioeconomic,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",29,18.713920172024775,23.915519104512896,5.201598932488121
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",0,13.187427626688892,15.08673442329824,1.8993067966093484
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",1,13.187427626688892,14.744703537533333,1.5572759108444405
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",2,13.187427626688892,14.820108251840498,1.6326806251516057
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",3,13.187427626688892,15.075414445572394,1.8879868188835012
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",4,13.187427626688892,14.375417878066196,1.187990251377304
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",5,13.187427626688892,15.778750006084934,2.5913223793960416
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",6,13.187427626688892,15.711766344282992,2.5243387175941
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",7,13.187427626688892,14.691068771491059,1.5036411448021667
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",8,13.187427626688892,14.761140342033084,1.5737127153441914
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",9,13.187427626688892,15.166349257404685,1.9789216307157922
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",10,13.187427626688892,14.344157325452782,1.1567296987638898
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",11,13.187427626688892,14.301151439666757,1.1137238129778648
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",12,13.187427626688892,15.05961792000008,1.8721902933111885
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",13,13.187427626688892,13.617980463448818,0.43055283675992584
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",14,13.187427626688892,15.190565941918145,2.0031383152292523
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",15,13.187427626688892,15.334140952285436,2.1467133255965436
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",16,13.187427626688892,15.392790416398382,2.20536278970949
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",17,13.187427626688892,15.096546604620487,1.9091189779315947
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",18,13.187427626688892,14.082408408233047,0.8949807815441542
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",19,13.187427626688892,14.480442264360804,1.2930146376719112
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",20,13.187427626688892,14.96760171340687,1.7801740867179774
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",21,13.187427626688892,14.418586343932093,1.2311587172432006
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",22,13.187427626688892,14.678392791593076,1.4909651649041837
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",23,13.187427626688892,14.82821523162622,1.6407876049373282
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",24,13.187427626688892,15.3839036626889,2.196476036000007
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",25,13.187427626688892,15.620470335859274,2.4330427091703815
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",26,13.187427626688892,14.967960863156792,1.7805332364678996
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",27,13.187427626688892,15.007946102346526,1.820518475657634
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",28,13.187427626688892,14.632094145199646,1.4446665185107541
+S0_Socioeconomic,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",29,13.187427626688892,13.546481696490249,0.35905406980135623
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",0,12.584894964782807,14.63023760056302,2.045342635780214
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",1,12.584894964782807,13.366487251355919,0.7815922865731117
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",2,12.584894964782807,13.689039587089638,1.1041446223068316
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",3,12.584894964782807,15.90962054192454,3.3247255771417326
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",4,12.584894964782807,14.223221702586557,1.6383267378037498
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",5,12.584894964782807,15.161206259364805,2.5763112945819984
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",6,12.584894964782807,15.760102580947178,3.1752076161643714
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",7,12.584894964782807,14.148380626063565,1.5634856612807582
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",8,12.584894964782807,15.683037785780579,3.098142820997772
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",9,12.584894964782807,15.541770130188038,2.956875165405231
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",10,12.584894964782807,13.780640150942308,1.1957451861595008
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",11,12.584894964782807,14.204906144664443,1.6200111798816366
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",12,12.584894964782807,14.90382591572981,2.318930950947003
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",13,12.584894964782807,15.561361240406185,2.9764662756233786
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",14,12.584894964782807,15.166629176686337,2.5817342119035303
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",15,12.584894964782807,15.548514420048589,2.963619455265782
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",16,12.584894964782807,15.906526284932132,3.3216313201493257
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",17,12.584894964782807,15.232979568287027,2.64808460350422
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",18,12.584894964782807,15.237020720437453,2.6521257556546463
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",19,12.584894964782807,14.429386595106129,1.844491630323322
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",20,12.584894964782807,16.23973921258551,3.6548442478027017
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",21,12.584894964782807,13.540149214668524,0.9552542498857175
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",22,12.584894964782807,15.027114161640293,2.4422191968574865
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",23,12.584894964782807,15.190758144505216,2.6058631797224088
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",24,12.584894964782807,16.134433873152545,3.5495389083697386
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",25,12.584894964782807,14.3562500291036,1.7713550643207938
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",26,12.584894964782807,16.184771438679153,3.5998764738963462
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",27,12.584894964782807,15.221834848116911,2.6369398833341045
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",28,12.584894964782807,15.505987413001384,2.9210924482185767
+S0_Socioeconomic,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",29,12.584894964782807,15.83038103792362,3.245486073140814
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",0,12.394176197235268,14.903404164470976,2.5092279672357076
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",1,12.394176197235268,14.479783573220985,2.0856073759857168
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",2,12.394176197235268,13.932815406549231,1.5386392093139634
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",3,12.394176197235268,14.47019481709716,2.076018619861893
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",4,12.394176197235268,14.960793360104468,2.5666171628692
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",5,12.394176197235268,14.46794403299052,2.073767835755252
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",6,12.394176197235268,14.647839038489098,2.2536628412538295
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",7,12.394176197235268,14.565475095315648,2.17129889808038
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",8,12.394176197235268,14.27635708688931,1.8821808896540428
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",9,12.394176197235268,14.912192957010422,2.518016759775154
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",10,12.394176197235268,14.738044189087281,2.3438679918520133
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",11,12.394176197235268,14.833483879509094,2.439307682273826
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",12,12.394176197235268,14.696282434954252,2.3021062377189843
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",13,12.394176197235268,14.945133761067606,2.5509575638323376
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",14,12.394176197235268,14.835431942978769,2.4412557457435007
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",15,12.394176197235268,14.349417744633737,1.9552415473984688
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",16,12.394176197235268,14.176286510862866,1.782110313627598
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",17,12.394176197235268,14.055572321778767,1.661396124543499
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",18,12.394176197235268,14.269772745706915,1.8755965484716466
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",19,12.394176197235268,15.358309997518464,2.9641338002831965
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",20,12.394176197235268,15.392913769236223,2.9987375720009553
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",21,12.394176197235268,14.58887770949602,2.1947015122607514
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",22,12.394176197235268,15.566104631597062,3.171928434361794
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",23,12.394176197235268,14.604498941358589,2.210322744123321
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",24,12.394176197235268,15.013632303277586,2.6194561060423176
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",25,12.394176197235268,15.015445061953312,2.6212688647180435
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",26,12.394176197235268,14.64238222789826,2.248206030662992
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",27,12.394176197235268,14.697558420090761,2.303382222855493
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",28,12.394176197235268,14.565079872002679,2.170903674767411
+S0_Socioeconomic,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",29,12.394176197235268,14.204922002653305,1.810745805418037
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",0,12.719966879422469,12.512860908061002,-0.20710597136146625
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",1,12.719966879422469,12.271792300109094,-0.448174579313374
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",2,12.719966879422469,12.263448450077533,-0.4565184293449356
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",3,12.719966879422469,12.311345796555889,-0.4086210828665795
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",4,12.719966879422469,12.256959824919086,-0.4630070545033824
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",5,12.719966879422469,12.516502106650563,-0.20346477277190544
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",6,12.719966879422469,12.555113707874545,-0.16485317154792334
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",7,12.719966879422469,12.439885965475016,-0.2800809139474527
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",8,12.719966879422469,12.40529552618044,-0.3146713532420282
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",9,12.719966879422469,12.405801847350642,-0.314165032071827
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",10,12.719966879422469,12.425227616421028,-0.29473926300144093
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",11,12.719966879422469,12.28509925306381,-0.43486762635865794
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",12,12.719966879422469,12.567983158960288,-0.15198372046218012
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",13,12.719966879422469,12.633260486651094,-0.08670639277137404
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",14,12.719966879422469,12.62809563198272,-0.09187124743974806
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",15,12.719966879422469,12.491177762994154,-0.2287891164283149
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",16,12.719966879422469,12.483710776821654,-0.2362561026008141
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",17,12.719966879422469,12.512955344147153,-0.20701153527531524
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",18,12.719966879422469,12.137954076985627,-0.5820128024368412
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",19,12.719966879422469,12.35884892982792,-0.3611179495945489
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",20,12.719966879422469,12.420309674270982,-0.29965720515148675
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",21,12.719966879422469,12.562579523289713,-0.15738735613275523
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",22,12.719966879422469,12.668948687421416,-0.0510181920010524
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",23,12.719966879422469,12.312598035567946,-0.4073688438545222
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",24,12.719966879422469,12.21784996627938,-0.5021169131430891
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",25,12.719966879422469,12.602934130608299,-0.1170327488141698
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",26,12.719966879422469,12.323141075850785,-0.3968258035716836
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",27,12.719966879422469,12.4397508535833,-0.2802160258391684
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",28,12.719966879422469,12.688219363022764,-0.03174751639970452
+S2_Combined,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",29,12.719966879422469,12.31476921937681,-0.4051976600456584
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",0,12.719966879422469,13.215776355908757,0.49580947648628815
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",1,12.719966879422469,13.158640437824504,0.43867355840203537
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",2,12.719966879422469,12.883726657614064,0.16375977819159537
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",3,12.719966879422469,13.24443284517767,0.5244659657552013
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",4,12.719966879422469,13.417024822626201,0.6970579432037329
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",5,12.719966879422469,12.760406763271863,0.040439883849394676
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",6,12.719966879422469,14.31195287360068,1.591985994178211
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",7,12.719966879422469,13.589336518711471,0.8693696392890029
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",8,12.719966879422469,13.575536546261304,0.8555696668388357
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",9,12.719966879422469,13.89229998177167,1.1723331023492012
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",10,12.719966879422469,13.74204601394171,1.0220791345192417
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",11,12.719966879422469,13.09070279406776,0.3707359146452909
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",12,12.719966879422469,13.73529415477372,1.0153272753512521
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",13,12.719966879422469,13.380782470886773,0.6608155914643046
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",14,12.719966879422469,13.874189624682456,1.1542227452599878
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",15,12.719966879422469,12.930928357185639,0.21096147776317054
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",16,12.719966879422469,13.06162038053906,0.3416535011165909
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",17,12.719966879422469,13.367178181615708,0.6472113021932397
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",18,12.719966879422469,13.79554347485557,1.0755765954331018
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",19,12.719966879422469,13.279131531505543,0.5591646520830746
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",20,12.719966879422469,13.748763991368445,1.028797111945977
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",21,12.719966879422469,13.316038387400413,0.5960715079779444
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",22,12.719966879422469,12.578306687384117,-0.14166019203835134
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",23,12.719966879422469,14.48180926767006,1.761842388247592
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",24,12.719966879422469,13.30461863629288,0.5846517568704108
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",25,12.719966879422469,13.480366371527046,0.7603994921045771
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",26,12.719966879422469,13.17031801587195,0.4503511364494823
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",27,12.719966879422469,13.340663530474512,0.6206966510520431
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",28,12.719966879422469,13.533715413234122,0.813748533811653
+S2_Combined,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",29,12.719966879422469,12.966343479309327,0.24637659988685812
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",0,12.719966879422469,12.71996687942247,1.7763568394002505e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",1,12.719966879422469,12.719966879422469,0.0
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",2,12.719966879422469,12.719966879422477,8.881784197001252e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",3,12.719966879422469,12.719966879422472,3.552713678800501e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",4,12.719966879422469,12.719966879422477,8.881784197001252e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",5,12.719966879422469,12.719966879422476,7.105427357601002e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",6,12.719966879422469,12.719966879422472,3.552713678800501e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",7,12.719966879422469,12.71996687942248,1.0658141036401503e-14
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",8,12.719966879422469,12.719966879422474,5.329070518200751e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",9,12.719966879422469,12.71996687942248,1.0658141036401503e-14
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",10,12.719966879422469,12.719966879422477,8.881784197001252e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",11,12.719966879422469,12.719966879422472,3.552713678800501e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",12,12.719966879422469,12.719966879422474,5.329070518200751e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",13,12.719966879422469,12.719966879422474,5.329070518200751e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",14,12.719966879422469,12.719966879422474,5.329070518200751e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",15,12.719966879422469,12.719966879422476,7.105427357601002e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",16,12.719966879422469,12.719966879422474,5.329070518200751e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",17,12.719966879422469,12.719966879422472,3.552713678800501e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",18,12.719966879422469,12.719966879422474,5.329070518200751e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",19,12.719966879422469,12.719966879422472,3.552713678800501e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",20,12.719966879422469,12.719966879422474,5.329070518200751e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",21,12.719966879422469,12.719966879422477,8.881784197001252e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",22,12.719966879422469,12.719966879422477,8.881784197001252e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",23,12.719966879422469,12.719966879422472,3.552713678800501e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",24,12.719966879422469,12.719966879422472,3.552713678800501e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",25,12.719966879422469,12.719966879422476,7.105427357601002e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",26,12.719966879422469,12.71996687942247,1.7763568394002505e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",27,12.719966879422469,12.719966879422474,5.329070518200751e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",28,12.719966879422469,12.719966879422472,3.552713678800501e-15
+S2_Combined,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",29,12.719966879422469,12.71996687942247,1.7763568394002505e-15
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",0,19.79743814155856,20.643853521111314,0.8464153795527558
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",1,19.79743814155856,20.75229336891369,0.9548552273551323
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",2,19.79743814155856,20.827163447230518,1.0297253056719597
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",3,19.79743814155856,20.72092199005236,0.9234838484938024
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",4,19.79743814155856,20.645052601636245,0.8476144600776863
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",5,19.79743814155856,20.525219888342985,0.7277817467844265
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",6,19.79743814155856,20.677317879594906,0.8798797380363474
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",7,19.79743814155856,20.852723908268242,1.0552857667096838
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",8,19.79743814155856,20.76496821959814,0.9675300780395801
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",9,19.79743814155856,20.5237830202745,0.7263448787159419
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",10,19.79743814155856,20.62652777501635,0.8290896334577909
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",11,19.79743814155856,21.139302892557104,1.3418647509985462
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",12,19.79743814155856,20.485709424713914,0.6882712831553555
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",13,19.79743814155856,20.77375086429602,0.9763127227374611
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",14,19.79743814155856,20.658640254554676,0.8612021129961178
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",15,19.79743814155856,20.471521289428043,0.6740831478694851
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",16,19.79743814155856,20.879136402959535,1.0816982614009767
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",17,19.79743814155856,20.885968586291643,1.0885304447330846
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",18,19.79743814155856,20.987141004367416,1.1897028628088577
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",19,19.79743814155856,20.68284756779935,0.8854094262407912
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",20,19.79743814155856,20.689119282128967,0.8916811405704088
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",21,19.79743814155856,20.75373010175301,0.9562919601944522
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",22,19.79743814155856,20.689171033584152,0.891732892025594
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",23,19.79743814155856,20.712721972907094,0.9152838313485354
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",24,19.79743814155856,20.97493493884242,1.1774967972838617
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",25,19.79743814155856,20.752435548368048,0.9549974068094897
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",26,19.79743814155856,20.439356634819326,0.6419184932607678
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",27,19.79743814155856,20.519689250727705,0.7222511091691466
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",28,19.79743814155856,20.803150078636172,1.0057119370776135
+S2_Combined,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",29,19.79743814155856,20.497095866932888,0.6996577253743297
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",0,19.79743814155856,21.852031818249788,2.05459367669123
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",1,19.79743814155856,21.865504642569963,2.0680665010114048
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",2,19.79743814155856,21.942348562872056,2.1449104213134973
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",3,19.79743814155856,21.619056236223543,1.8216180946649843
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",4,19.79743814155856,21.462895433364913,1.665457291806355
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",5,19.79743814155856,21.700629770037885,1.9031916284793269
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",6,19.79743814155856,21.974318635333873,2.1768804937753146
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",7,19.79743814155856,21.986048086506212,2.188609944947654
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",8,19.79743814155856,22.341050019272593,2.543611877714035
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",9,19.79743814155856,21.849368013271267,2.0519298717127086
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",10,19.79743814155856,21.710160361369528,1.91272221981097
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",11,19.79743814155856,21.680868606680953,1.8834304651223945
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",12,19.79743814155856,21.469029333944675,1.671591192386117
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",13,19.79743814155856,22.160438614377565,2.3630004728190066
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",14,19.79743814155856,21.874247572188935,2.0768094306303766
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",15,19.79743814155856,21.698048749877643,1.9006106083190843
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",16,19.79743814155856,21.733053994810945,1.9356158532523864
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",17,19.79743814155856,21.947511731804,2.150073590245441
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",18,19.79743814155856,21.360071567112268,1.5626334255537095
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",19,19.79743814155856,21.775290587437524,1.9778524458789661
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",20,19.79743814155856,22.098654489010197,2.301216347451639
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",21,19.79743814155856,21.371897731322868,1.5744595897643094
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",22,19.79743814155856,22.103714381137515,2.306276239578956
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",23,19.79743814155856,21.394150009533625,1.596711867975067
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",24,19.79743814155856,22.16057599288307,2.363137851324513
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",25,19.79743814155856,22.254726711350045,2.457288569791487
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",26,19.79743814155856,21.736897280507787,1.9394591389492284
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",27,19.79743814155856,21.683658301479795,1.886220159921237
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",28,19.79743814155856,22.484682860829043,2.6872447192704847
+S2_Combined,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",29,19.79743814155856,22.15020793268924,2.352769791130683
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",0,19.79743814155856,19.882635832110203,0.08519769055164517
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",1,19.79743814155856,20.033984686670337,0.23654654511177853
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",2,19.79743814155856,20.033695033818695,0.2362568922601369
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",3,19.79743814155856,20.004761741868528,0.20732360030996944
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",4,19.79743814155856,19.92058462687284,0.12314648531428318
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",5,19.79743814155856,20.016405523796568,0.21896738223800938
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",6,19.79743814155856,19.957719765470454,0.16028162391189582
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",7,19.79743814155856,20.09066572825305,0.293227586694492
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",8,19.79743814155856,20.02572365327442,0.22828551171586042
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",9,19.79743814155856,20.122339315800918,0.32490117424235976
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",10,19.79743814155856,19.964888366794522,0.16745022523596376
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",11,19.79743814155856,20.056126056030585,0.2586879144720271
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",12,19.79743814155856,20.104005847816975,0.30656770625841645
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",13,19.79743814155856,19.94234654579886,0.14490840424030083
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",14,19.79743814155856,20.06021476023319,0.2627766186746321
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",15,19.79743814155856,19.96663498206044,0.16919684050188266
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",16,19.79743814155856,20.00327500890046,0.2058368673419011
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",17,19.79743814155856,19.972587605234263,0.17514946367570516
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",18,19.79743814155856,19.940894321594246,0.14345618003568816
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",19,19.79743814155856,19.882111276058012,0.0846731344994538
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",20,19.79743814155856,20.036563226478663,0.2391250849201043
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",21,19.79743814155856,20.16871971507517,0.37128157351661173
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",22,19.79743814155856,19.854361848626397,0.056923707067838336
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",23,19.79743814155856,19.923237012602023,0.12579887104346454
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",24,19.79743814155856,19.87816858830353,0.08073044674497254
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",25,19.79743814155856,19.94802931664886,0.15059117509030173
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",26,19.79743814155856,19.839835948949915,0.04239780739135668
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",27,19.79743814155856,19.91172123923192,0.11428309767336131
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",28,19.79743814155856,20.009265689953427,0.21182754839486861
+S2_Combined,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",29,19.79743814155856,19.810996165964614,0.01355802440605558
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",0,12.560294942924873,14.80992631820185,2.2496313752769765
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",1,12.560294942924873,14.301157777017359,1.7408628340924857
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",2,12.560294942924873,14.826580358638966,2.2662854157140924
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",3,12.560294942924873,14.121099378551392,1.560804435626519
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",4,12.560294942924873,14.169253565542405,1.608958622617532
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",5,12.560294942924873,13.689212070280194,1.1289171273553205
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",6,12.560294942924873,14.04372686683425,1.483431923909377
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",7,12.560294942924873,14.3490966424465,1.7888016995216276
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",8,12.560294942924873,15.264583558367013,2.70428861544214
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",9,12.560294942924873,14.408202488749446,1.8479075458245724
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",10,12.560294942924873,14.988254113919716,2.4279591709948427
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",11,12.560294942924873,14.525902548725456,1.9656076058005834
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",12,12.560294942924873,14.254979457999715,1.694684515074842
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",13,12.560294942924873,14.258425778912025,1.6981308359871523
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",14,12.560294942924873,14.34114403767231,1.7808490947474365
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",15,12.560294942924873,14.964777184669044,2.404482241744171
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",16,12.560294942924873,14.908191858258467,2.3478969153335942
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",17,12.560294942924873,14.826270534893474,2.2659755919686013
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",18,12.560294942924873,14.70586865100254,2.1455737080776665
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",19,12.560294942924873,14.082341060013569,1.5220461170886956
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",20,12.560294942924873,14.209026410540393,1.6487314676155194
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",21,12.560294942924873,14.451911312043629,1.891616369118756
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",22,12.560294942924873,14.800779466282652,2.240484523357779
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",23,12.560294942924873,13.806059783306425,1.2457648403815522
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",24,12.560294942924873,14.58903748315439,2.0287425402295174
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",25,12.560294942924873,14.103120490949257,1.5428255480243838
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",26,12.560294942924873,14.53300178611879,1.972706843193917
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",27,12.560294942924873,14.646503061882424,2.0862081189575505
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",28,12.560294942924873,14.043542063313655,1.483247120388782
+S2_Combined,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",29,12.560294942924873,14.144016152940813,1.5837212100159395
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",0,12.560294942924873,14.207707151574324,1.6474122086494507
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",1,12.560294942924873,13.69167100606636,1.1313760631414862
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",2,12.560294942924873,14.13613783268345,1.5758428897585777
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",3,12.560294942924873,13.885256693332797,1.3249617504079243
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",4,12.560294942924873,14.292189006506426,1.731894063581553
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",5,12.560294942924873,13.864099250889854,1.303804307964981
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",6,12.560294942924873,14.323822934554265,1.7635279916293918
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",7,12.560294942924873,13.410326023431088,0.8500310805062146
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",8,12.560294942924873,14.63746587327896,2.0771709303540877
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",9,12.560294942924873,13.36843824099541,0.8081432980705365
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",10,12.560294942924873,13.8459115575283,1.285616614603427
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",11,12.560294942924873,14.248595571161347,1.6883006282364743
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",12,12.560294942924873,13.508441500431902,0.9481465575070285
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",13,12.560294942924873,14.176301513054701,1.6160065701298283
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",14,12.560294942924873,14.232944406091129,1.6726494631662554
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",15,12.560294942924873,14.294059317774527,1.7337643748496543
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",16,12.560294942924873,14.330553735608962,1.7702587926840891
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",17,12.560294942924873,13.954043676065023,1.39374873314015
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",18,12.560294942924873,13.620624945517193,1.0603300025923197
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",19,12.560294942924873,13.809293195811835,1.2489982528869614
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",20,12.560294942924873,14.778205110143757,2.217910167218884
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",21,12.560294942924873,13.710810522892075,1.1505155799672018
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",22,12.560294942924873,13.563869761480442,1.0035748185555686
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",23,12.560294942924873,14.176225537888223,1.6159305949633502
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",24,12.560294942924873,14.16724382992394,1.6069488869990671
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",25,12.560294942924873,14.047447112732621,1.4871521698077483
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",26,12.560294942924873,13.781750808318488,1.2214558653936152
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",27,12.560294942924873,14.377214209703201,1.8169192667783278
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",28,12.560294942924873,13.76481392552711,1.2045189826022362
+S2_Combined,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",29,12.560294942924873,13.82228437406316,1.2619894311382875
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",0,12.560294942924873,14.365984981942024,1.8056900390171506
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",1,12.560294942924873,14.471406888982942,1.9111119460580692
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",2,12.560294942924873,14.044888535147626,1.484593592222753
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",3,12.560294942924873,14.261073395131643,1.7007784522067695
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",4,12.560294942924873,14.286929597314943,1.72663465439007
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",5,12.560294942924873,15.216770488721828,2.6564755457969547
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",6,12.560294942924873,14.056748897007171,1.4964539540822983
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",7,12.560294942924873,13.734364186048648,1.1740692431237747
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",8,12.560294942924873,14.308556448570565,1.7482615056456918
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",9,12.560294942924873,14.888299323532149,2.3280043806072754
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",10,12.560294942924873,14.547121175702562,1.9868262327776893
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",11,12.560294942924873,14.79422296395868,2.2339280210338064
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",12,12.560294942924873,14.079726175712453,1.5194312327875803
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",13,12.560294942924873,14.41655854052776,1.8562635976028865
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",14,12.560294942924873,14.481046479468919,1.9207515365440457
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",15,12.560294942924873,14.181182043004775,1.6208871000799014
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",16,12.560294942924873,15.105234739370692,2.544939796445819
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",17,12.560294942924873,14.777360361467144,2.217065418542271
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",18,12.560294942924873,14.696183990495484,2.135889047570611
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",19,12.560294942924873,14.887670706620698,2.3273757636958248
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",20,12.560294942924873,15.733663831901028,3.173368888976155
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",21,12.560294942924873,14.833695875729743,2.2734009328048703
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",22,12.560294942924873,14.957565541150666,2.397270598225793
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",23,12.560294942924873,14.595005567921364,2.0347106249964906
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",24,12.560294942924873,15.065811615061449,2.505516672136576
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",25,12.560294942924873,13.799151378828489,1.2388564359036156
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",26,12.560294942924873,14.880078015395766,2.3197830724708925
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",27,12.560294942924873,14.871458871799097,2.3111639288742243
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",28,12.560294942924873,14.614729078494168,2.054434135569295
+S2_Combined,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",29,12.560294942924873,14.705054332977106,2.144759390052233
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",0,12.092054568570582,12.701458136505188,0.6094035679346064
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",1,12.092054568570582,11.242922408370417,-0.8491321602001651
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",2,12.092054568570582,11.859840324819066,-0.23221424375151578
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",3,12.092054568570582,12.812345610607602,0.7202910420370205
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",4,12.092054568570582,12.49302193624517,0.40096736767458907
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",5,12.092054568570582,14.172022668192525,2.0799680996219436
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",6,12.092054568570582,12.622149450570424,0.5300948819998421
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",7,12.092054568570582,13.15488558909629,1.0628310205257083
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",8,12.092054568570582,11.260267911495285,-0.8317866570752965
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",9,12.092054568570582,12.414906024515135,0.3228514559445532
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",10,12.092054568570582,12.833738518053186,0.7416839494826046
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",11,12.092054568570582,13.007433973343996,0.9153794047734145
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",12,12.092054568570582,11.336294812433321,-0.7557597561372607
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",13,12.092054568570582,12.398012056909431,0.3059574883388496
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",14,12.092054568570582,10.99091180011198,-1.101142768458601
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",15,12.092054568570582,11.807991149730432,-0.28406341884014985
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",16,12.092054568570582,13.895153938881432,1.80309937031085
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",17,12.092054568570582,12.112341996993441,0.020287428422859577
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",18,12.092054568570582,12.527169131085532,0.4351145625149506
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",19,12.092054568570582,10.985724081826588,-1.1063304867439943
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",20,12.092054568570582,13.6646847062747,1.5726301377041185
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",21,12.092054568570582,12.393145550513374,0.30109098194279227
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",22,12.092054568570582,13.162686705484099,1.0706321369135168
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",23,12.092054568570582,11.461427223272405,-0.6306273452981763
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",24,12.092054568570582,13.514306876198598,1.4222523076280158
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",25,12.092054568570582,11.329333796137291,-0.7627207724332905
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",26,12.092054568570582,11.543218760241563,-0.5488358083290183
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",27,12.092054568570582,11.959068006803365,-0.13298656176721657
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",28,12.092054568570582,13.690402391020418,1.5983478224498366
+S2_Combined,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",29,12.092054568570582,13.122573843510374,1.0305192749397918
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",0,12.092054568570582,13.777481028168589,1.6854264595980073
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",1,12.092054568570582,12.121083455502967,0.02902888693238559
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",2,12.092054568570582,13.02803283584183,0.9359782672712473
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",3,12.092054568570582,11.884189024349904,-0.20786554422067738
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",4,12.092054568570582,11.632932984135113,-0.4591215844354686
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",5,12.092054568570582,12.890987964238057,0.7989333956674756
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",6,12.092054568570582,13.585785044554875,1.493730475984293
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",7,12.092054568570582,12.366460526908403,0.27440595833782133
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",8,12.092054568570582,12.694703227843616,0.6026486592730347
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",9,12.092054568570582,12.681449109499109,0.5893945409285273
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",10,12.092054568570582,12.616191421685667,0.5241368531150847
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",11,12.092054568570582,13.082111907293857,0.9900573387232754
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",12,12.092054568570582,14.190734144662851,2.0986795760922696
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",13,12.092054568570582,13.72388239108746,1.631827822516879
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",14,12.092054568570582,12.657838407944668,0.5657838393740864
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",15,12.092054568570582,12.1630973324188,0.07104276384821873
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",16,12.092054568570582,13.793309986226166,1.7012554176555845
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",17,12.092054568570582,13.976482173569552,1.8844276049989706
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",18,12.092054568570582,12.173470605207394,0.08141603663681174
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",19,12.092054568570582,12.475275781777313,0.3832212132067312
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",20,12.092054568570582,11.526823264178322,-0.5652313043922597
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",21,12.092054568570582,12.61083511225838,0.5187805436877984
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",22,12.092054568570582,12.04374294823967,-0.048311620330911964
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",23,12.092054568570582,12.120905363654693,0.028850795084110814
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",24,12.092054568570582,12.173005034210911,0.08095046564032948
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",25,12.092054568570582,13.472019889216243,1.3799653206456615
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",26,12.092054568570582,12.747377004741972,0.6553224361713905
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",27,12.092054568570582,13.969105663308536,1.8770510947379542
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",28,12.092054568570582,13.390184261238401,1.2981296926678194
+S2_Combined,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",29,12.092054568570582,12.203203288141534,0.11114871957095218
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",0,12.092054568570582,12.937483279940063,0.8454287113694807
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",1,12.092054568570582,13.458257615466197,1.366203046895615
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",2,12.092054568570582,10.695882277427616,-1.3961722911429657
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",3,12.092054568570582,11.387323645602583,-0.7047309229679986
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",4,12.092054568570582,12.560045777538079,0.46799120896749713
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",5,12.092054568570582,12.056091931299697,-0.035962637270884557
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",6,12.092054568570582,11.097698709109537,-0.9943558594610451
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",7,12.092054568570582,11.719834737272024,-0.3722198312985583
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",8,12.092054568570582,12.591634902504886,0.4995803339343041
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",9,12.092054568570582,13.00072903383989,0.9086744652693088
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",10,12.092054568570582,13.86611019869218,1.7740556301215982
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",11,12.092054568570582,12.38363760064908,0.29158303207849734
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",12,12.092054568570582,13.293285789425006,1.2012312208544245
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",13,12.092054568570582,12.3426395918299,0.250585023259319
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",14,12.092054568570582,12.335110365274822,0.24305579670424038
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",15,12.092054568570582,12.45270043013974,0.360645861569159
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",16,12.092054568570582,12.322615470601395,0.23056090203081325
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",17,12.092054568570582,10.747876306382883,-1.3441782621876985
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",18,12.092054568570582,13.095547320158357,1.0034927515877747
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",19,12.092054568570582,12.405940451855262,0.31388588328468003
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",20,12.092054568570582,11.245535863689092,-0.8465187048814897
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",21,12.092054568570582,11.370012042856477,-0.7220425257141052
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",22,12.092054568570582,12.833529244163781,0.7414746755931994
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",23,12.092054568570582,12.88604736228843,0.7939927937178481
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",24,12.092054568570582,14.972112496344803,2.880057927774221
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",25,12.092054568570582,12.903312749680351,0.8112581811097694
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",26,12.092054568570582,10.601530908818251,-1.4905236597523306
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",27,12.092054568570582,12.64419373961703,0.5521391710464485
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",28,12.092054568570582,12.51254447274391,0.4204899041733281
+S2_Combined,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",29,12.092054568570582,10.60939561303475,-1.4826589555358325
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",0,7.125119553186649,7.608625879362799,0.4835063261761503
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",1,7.125119553186649,7.653305774446111,0.5281862212594621
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",2,7.125119553186649,7.736129971932282,0.6110104187456331
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",3,7.125119553186649,7.741779640942127,0.616660087755478
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",4,7.125119553186649,7.570714621516867,0.4455950683302179
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",5,7.125119553186649,7.730120858349639,0.6050013051629897
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",6,7.125119553186649,7.627302963703131,0.5021834105164817
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",7,7.125119553186649,7.309349764896513,0.1842302117098642
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",8,7.125119553186649,7.688565898428662,0.5634463452420126
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",9,7.125119553186649,7.511038854542407,0.3859193013557576
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",10,7.125119553186649,7.822543783428887,0.6974242302422375
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",11,7.125119553186649,7.8948535062789365,0.7697339530922873
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",12,7.125119553186649,7.7805571018381245,0.6554375486514754
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",13,7.125119553186649,7.768334148701129,0.6432145955144799
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",14,7.125119553186649,7.933160682277445,0.8080411290907961
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",15,7.125119553186649,7.705712483705104,0.5805929305184545
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",16,7.125119553186649,7.606113986587433,0.4809944334007836
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",17,7.125119553186649,7.6531571473348645,0.5280375941482154
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",18,7.125119553186649,8.041042991831096,0.9159234386444473
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",19,7.125119553186649,7.65668921486184,0.5315696616751913
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",20,7.125119553186649,7.785721020109147,0.6606014669224978
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",21,7.125119553186649,7.582219860803703,0.4571003076170541
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",22,7.125119553186649,7.630564611283366,0.5054450580967167
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",23,7.125119553186649,7.74140843569344,0.6162888825067911
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",24,7.125119553186649,7.633255458950426,0.5081359057637771
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",25,7.125119553186649,7.750581135177888,0.6254615819912388
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",26,7.125119553186649,7.95532189976485,0.8302023465782007
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",27,7.125119553186649,7.746480746507475,0.6213611933208263
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",28,7.125119553186649,7.802495704216797,0.6773761510301481
+S2_Combined,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz",29,7.125119553186649,7.719045059922581,0.5939255067359319
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",0,7.125119553186649,7.855177486791406,0.7300579336047566
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",1,7.125119553186649,7.881368829586426,0.7562492763997772
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",2,7.125119553186649,8.180894331439129,1.0557747782524798
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",3,7.125119553186649,8.766981587420583,1.6418620342339336
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",4,7.125119553186649,8.79924604300507,1.6741264898184207
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",5,7.125119553186649,8.226166805460226,1.1010472522735766
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",6,7.125119553186649,8.505534507098897,1.3804149539122479
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",7,7.125119553186649,8.364735019944044,1.239615466757395
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",8,7.125119553186649,8.276458739125935,1.1513391859392863
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",9,7.125119553186649,8.321593662386718,1.1964741092000688
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",10,7.125119553186649,8.278544127198854,1.153424574012205
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",11,7.125119553186649,8.31513145343173,1.1900119002450813
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",12,7.125119553186649,8.294528975630271,1.1694094224436222
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",13,7.125119553186649,8.297194490048929,1.1720749368622796
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",14,7.125119553186649,8.61287243655666,1.4877528833700113
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",15,7.125119553186649,8.884398881748345,1.7592793285616954
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",16,7.125119553186649,8.951769139334283,1.8266495861476342
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",17,7.125119553186649,8.550733278655557,1.4256137254689074
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",18,7.125119553186649,8.017345855476677,0.8922263022900276
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",19,7.125119553186649,8.207101497670614,1.0819819444839647
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",20,7.125119553186649,8.555534603568502,1.4304150503818525
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",21,7.125119553186649,8.56470743114834,1.4395878779616913
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",22,7.125119553186649,8.178847230856794,1.0537276776701452
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",23,7.125119553186649,8.432971531571942,1.307851978385293
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",24,7.125119553186649,8.251430630138419,1.1263110769517697
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",25,7.125119553186649,8.61072088443329,1.4856013312466407
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",26,7.125119553186649,8.232996715857217,1.107877162670568
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",27,7.125119553186649,8.676336523843982,1.5512169706573333
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",28,7.125119553186649,8.366722819254104,1.2416032660674547
+S2_Combined,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",29,7.125119553186649,8.500892242794762,1.3757726896081133
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",0,7.125119553186649,7.474939276020014,0.3498197228333648
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",1,7.125119553186649,7.496409468646037,0.3712899154593883
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",2,7.125119553186649,7.7522144400604365,0.6270948868737873
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",3,7.125119553186649,7.634214241393743,0.5090946882070941
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",4,7.125119553186649,7.298395558824308,0.17327600563765877
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",5,7.125119553186649,7.3387013216979025,0.21358176851125332
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",6,7.125119553186649,7.65050190938709,0.5253823562004412
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",7,7.125119553186649,7.329589848876538,0.20447029568988917
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",8,7.125119553186649,7.660444161078569,0.53532460789192
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",9,7.125119553186649,7.541508076832744,0.4163885236460949
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",10,7.125119553186649,7.406727579290387,0.28160802610373814
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",11,7.125119553186649,7.257931939551313,0.1328123863646642
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",12,7.125119553186649,7.143227947575119,0.018108394388470117
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",13,7.125119553186649,7.141622784692911,0.01650323150626143
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",14,7.125119553186649,7.398602797311689,0.2734832441250399
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",15,7.125119553186649,7.208877364219826,0.08375781103317692
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",16,7.125119553186649,7.609808457714844,0.4846889045281948
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",17,7.125119553186649,7.415218265485613,0.2900987122989642
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",18,7.125119553186649,7.32459933731705,0.1994797841304008
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",19,7.125119553186649,7.6011922313443225,0.4760726781576734
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",20,7.125119553186649,7.2171558363465245,0.09203628315987533
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",21,7.125119553186649,7.209625416236871,0.08450586305022156
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",22,7.125119553186649,7.783571983335781,0.6584524301491319
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",23,7.125119553186649,7.485719183015705,0.36059962982905613
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",24,7.125119553186649,7.191362018438922,0.06624246525227306
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",25,7.125119553186649,7.28750914278339,0.16238958959674044
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",26,7.125119553186649,7.315746647684719,0.19062709449806992
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",27,7.125119553186649,7.16500870656879,0.039889153382141274
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",28,7.125119553186649,7.805128861249066,0.6800093080624166
+S2_Combined,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",29,7.125119553186649,7.489662852923572,0.3645432997369227
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",0,11.759022239711511,11.762717516616249,0.00369527690473781
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",1,11.759022239711511,11.737840139298825,-0.021182100412685756
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",2,11.759022239711511,11.024030043563288,-0.7349921961482231
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",3,11.759022239711511,11.403793000799956,-0.355229238911555
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",4,11.759022239711511,11.42011473209936,-0.3389075076121504
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",5,11.759022239711511,11.604336529633647,-0.1546857100778638
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",6,11.759022239711511,11.213263516536895,-0.5457587231746164
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",7,11.759022239711511,10.65399757459655,-1.1050246651149607
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",8,11.759022239711511,11.265218711169373,-0.4938035285421378
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",9,11.759022239711511,10.795642441631722,-0.9633797980797887
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",10,11.759022239711511,11.30831356583837,-0.45070867387314095
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",11,11.759022239711511,10.412341520225889,-1.3466807194856223
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",12,11.759022239711511,11.20090520546952,-0.5581170342419917
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",13,11.759022239711511,11.121546168452554,-0.6374760712589573
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",14,11.759022239711511,11.282516510458553,-0.476505729252958
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",15,11.759022239711511,11.583880252464951,-0.17514198724656005
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",16,11.759022239711511,11.756308531663844,-0.0027137080476666853
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",17,11.759022239711511,11.700401584047778,-0.058620655663732535
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",18,11.759022239711511,11.224277838252963,-0.5347444014585481
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",19,11.759022239711511,10.511678420977201,-1.2473438187343096
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",20,11.759022239711511,11.58955467494401,-0.16946756476750124
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",21,11.759022239711511,11.888236631607736,0.12921439189622497
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",22,11.759022239711511,11.40774817707539,-0.3512740626361204
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",23,11.759022239711511,11.155274353666988,-0.6037478860445233
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",24,11.759022239711511,11.230479972519293,-0.5285422671922184
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",25,11.759022239711511,11.879048987124607,0.12002674741309605
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",26,11.759022239711511,12.167357302044762,0.4083350623332507
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",27,11.759022239711511,11.615086649852524,-0.14393558985898736
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",28,11.759022239711511,10.8379740674698,-0.9210481722417114
+S3_Expanded_Environmental,0,21,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",29,11.759022239711511,11.09943966807179,-0.6595825716397208
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",0,11.759022239711511,12.623765976405602,0.8647437366940913
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",1,11.759022239711511,12.085481605463261,0.3264593657517505
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",2,11.759022239711511,12.373233777867014,0.6142115381555033
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",3,11.759022239711511,11.64467676268545,-0.11434547702606146
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",4,11.759022239711511,12.43016349916997,0.6711412594584587
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",5,11.759022239711511,11.109573348208864,-0.6494488915026473
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",6,11.759022239711511,11.952752576749953,0.193730337038442
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",7,11.759022239711511,11.993514114586178,0.23449187487466716
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",8,11.759022239711511,12.355771096106967,0.5967488563954557
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",9,11.759022239711511,12.357587015672294,0.5985647759607833
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",10,11.759022239711511,12.161704879584827,0.40268263987331565
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",11,11.759022239711511,11.506430816529058,-0.2525914231824533
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",12,11.759022239711511,11.627446349559692,-0.1315758901518187
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",13,11.759022239711511,12.099598591098376,0.34057635138686493
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",14,11.759022239711511,12.191355000943828,0.4323327612323169
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",15,11.759022239711511,12.594001606557969,0.8349793668464578
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",16,11.759022239711511,12.351701938634266,0.5926796989227547
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",17,11.759022239711511,11.475975905789836,-0.2830463339216749
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",18,11.759022239711511,11.705455172653219,-0.053567067058292395
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",19,11.759022239711511,11.945814816868625,0.18679257715711373
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",20,11.759022239711511,11.674618147247113,-0.08440409246439806
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",21,11.759022239711511,12.017948142533491,0.25892590282198036
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",22,11.759022239711511,11.380850688903461,-0.37817155080804987
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",23,11.759022239711511,12.227410508606718,0.46838826889520746
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",24,11.759022239711511,12.138612947303667,0.37959070759215585
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",25,11.759022239711511,12.181445137372066,0.42242289766055485
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",26,11.759022239711511,10.97362346392426,-0.7853987757872503
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",27,11.759022239711511,11.65429485071085,-0.10472738900066147
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",28,11.759022239711511,11.051881497738286,-0.707140741973225
+S3_Expanded_Environmental,0,21,Socioeconomic,"edu, ling, pov, unemp, housingB",29,11.759022239711511,12.086556994936101,0.3275347552245904
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",0,11.759022239711511,11.75902223971151,-1.7763568394002505e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",1,11.759022239711511,11.75902223971151,-1.7763568394002505e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",2,11.759022239711511,11.75902223971151,-1.7763568394002505e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",3,11.759022239711511,11.759022239711511,0.0
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",4,11.759022239711511,11.759022239711511,0.0
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",5,11.759022239711511,11.759022239711515,3.552713678800501e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",6,11.759022239711511,11.759022239711511,0.0
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",7,11.759022239711511,11.759022239711516,5.329070518200751e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",8,11.759022239711511,11.759022239711511,0.0
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",9,11.759022239711511,11.759022239711516,5.329070518200751e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",10,11.759022239711511,11.759022239711513,1.7763568394002505e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",11,11.759022239711511,11.759022239711515,3.552713678800501e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",12,11.759022239711511,11.759022239711513,1.7763568394002505e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",13,11.759022239711511,11.759022239711513,1.7763568394002505e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",14,11.759022239711511,11.759022239711515,3.552713678800501e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",15,11.759022239711511,11.759022239711513,1.7763568394002505e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",16,11.759022239711511,11.759022239711513,1.7763568394002505e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",17,11.759022239711511,11.759022239711515,3.552713678800501e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",18,11.759022239711511,11.759022239711513,1.7763568394002505e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",19,11.759022239711511,11.759022239711511,0.0
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",20,11.759022239711511,11.75902223971151,-1.7763568394002505e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",21,11.759022239711511,11.759022239711513,1.7763568394002505e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",22,11.759022239711511,11.75902223971151,-1.7763568394002505e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",23,11.759022239711511,11.759022239711513,1.7763568394002505e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",24,11.759022239711511,11.759022239711513,1.7763568394002505e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",25,11.759022239711511,11.759022239711513,1.7763568394002505e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",26,11.759022239711511,11.759022239711507,-3.552713678800501e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",27,11.759022239711511,11.75902223971151,-1.7763568394002505e-15
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",28,11.759022239711511,11.759022239711511,0.0
+S3_Expanded_Environmental,0,21,PM2.5 + Toxic Exposure,"pm, RSEIhaz",29,11.759022239711511,11.759022239711511,0.0
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",0,19.190122192112337,20.420863189943496,1.230740997831159
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",1,19.190122192112337,20.17769329528729,0.9875711031749539
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",2,19.190122192112337,20.257433064753712,1.0673108726413751
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",3,19.190122192112337,20.356623086025557,1.16650089391322
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",4,19.190122192112337,20.559073684626625,1.368951492514288
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",5,19.190122192112337,20.524138230421823,1.3340160383094855
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",6,19.190122192112337,20.05753422820375,0.8674120360914124
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",7,19.190122192112337,20.36661194083185,1.1764897487195114
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",8,19.190122192112337,20.1895727509761,0.9994505588637637
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",9,19.190122192112337,20.287027421795838,1.0969052296835002
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",10,19.190122192112337,20.294326078734567,1.10420388662223
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",11,19.190122192112337,20.517278983872746,1.3271567917604088
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",12,19.190122192112337,20.244328222009383,1.0542060298970455
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",13,19.190122192112337,20.622585727850613,1.4324635357382753
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",14,19.190122192112337,20.21172041053974,1.0215982184274033
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",15,19.190122192112337,20.15356395252212,0.9634417604097827
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",16,19.190122192112337,20.378065567425008,1.1879433753126705
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",17,19.190122192112337,20.281775647497955,1.091653455385618
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",18,19.190122192112337,20.633042158184107,1.44291996607177
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",19,19.190122192112337,20.40612074726942,1.215998555157082
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",20,19.190122192112337,20.292063862819848,1.101941670707511
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",21,19.190122192112337,20.465383548670847,1.2752613565585094
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",22,19.190122192112337,19.918405136136762,0.728282944024425
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",23,19.190122192112337,20.2595717244379,1.0694495323255637
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",24,19.190122192112337,20.220786364916517,1.0306641728041797
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",25,19.190122192112337,20.246811390208965,1.0566891980966275
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",26,19.190122192112337,19.97693701807329,0.7868148259609526
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",27,19.190122192112337,20.495027321995995,1.3049051298836574
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",28,19.190122192112337,20.773367044838963,1.5832448527266259
+S3_Expanded_Environmental,1,96,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",29,19.190122192112337,20.342354853381277,1.1522326612689398
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",0,19.190122192112337,21.344018573426293,2.153896381313956
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",1,19.190122192112337,20.997460263568843,1.8073380714565062
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",2,19.190122192112337,21.29404771435835,2.103925522246012
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",3,19.190122192112337,21.07462665666067,1.884504464548332
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",4,19.190122192112337,21.29914809008529,2.109025897972952
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",5,19.190122192112337,20.402227889009385,1.2121056968970478
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",6,19.190122192112337,21.45528944635619,2.2651672542438526
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",7,19.190122192112337,21.32242690097567,2.132304708863334
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",8,19.190122192112337,20.814993895197873,1.6248717030855353
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",9,19.190122192112337,21.412462348367583,2.222340156255246
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",10,19.190122192112337,21.075054289068387,1.8849320969560495
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",11,19.190122192112337,21.285145332391735,2.095023140279398
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",12,19.190122192112337,21.06523004309248,1.875107850980143
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",13,19.190122192112337,20.545444662556285,1.355322470443948
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",14,19.190122192112337,21.166095772447562,1.975973580335225
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",15,19.190122192112337,21.498774603044627,2.3086524109322895
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",16,19.190122192112337,20.950965717495592,1.7608435253832546
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",17,19.190122192112337,20.9679908601622,1.7778686680498623
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",18,19.190122192112337,21.055059009185722,1.864936817073385
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",19,19.190122192112337,21.014438943352033,1.8243167512396958
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",20,19.190122192112337,21.1503504962233,1.960228304110963
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",21,19.190122192112337,20.78310251009743,1.5929803179850914
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",22,19.190122192112337,20.825344207059846,1.6352220149475087
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",23,19.190122192112337,20.711914851485396,1.5217926593730589
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",24,19.190122192112337,20.995390395138283,1.8052682030259461
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",25,19.190122192112337,21.246757008430663,2.0566348163183257
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",26,19.190122192112337,21.07984417795771,1.889721985845373
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",27,19.190122192112337,21.202909278221966,2.012787086109629
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",28,19.190122192112337,21.129662169277125,1.939539977164788
+S3_Expanded_Environmental,1,96,Socioeconomic,"edu, ling, pov, unemp, housingB",29,19.190122192112337,20.878285757230042,1.688163565117705
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",0,19.190122192112337,19.48412173566463,0.2939995435522924
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",1,19.190122192112337,19.500639833077976,0.3105176409656387
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",2,19.190122192112337,19.4014743016018,0.21135210948946437
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",3,19.190122192112337,19.488211636733283,0.29808944462094544
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",4,19.190122192112337,19.45798288313651,0.26786069102417187
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",5,19.190122192112337,19.367130471666584,0.17700827955424714
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",6,19.190122192112337,19.72672362813103,0.5366014360186924
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",7,19.190122192112337,19.449478879869172,0.25935668775683496
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",8,19.190122192112337,19.41597754049974,0.22585534838740173
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",9,19.190122192112337,19.550914889473496,0.36079269736115904
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",10,19.190122192112337,19.451093886343173,0.260971694230836
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",11,19.190122192112337,19.527334089864645,0.337211897752308
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",12,19.190122192112337,19.487238967368796,0.29711677525645896
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",13,19.190122192112337,19.51080462527163,0.32068243315929124
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",14,19.190122192112337,19.538136598152068,0.3480144060397308
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",15,19.190122192112337,19.323721827139604,0.13359963502726657
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",16,19.190122192112337,19.533373364262395,0.3432511721500582
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",17,19.190122192112337,19.387651518401494,0.19752932628915687
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",18,19.190122192112337,19.54196378163789,0.3518415895255522
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",19,19.190122192112337,19.408049360361645,0.21792716824930736
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",20,19.190122192112337,19.400545317721452,0.2104231256091147
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",21,19.190122192112337,19.351614355228538,0.16149216311620052
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",22,19.190122192112337,19.554566863994797,0.36444467188245966
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",23,19.190122192112337,19.471992596027192,0.28187040391485496
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",24,19.190122192112337,19.484939005723668,0.2948168136113303
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",25,19.190122192112337,19.44280626378438,0.2526840716720429
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",26,19.190122192112337,19.47162481890455,0.28150262679221427
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",27,19.190122192112337,19.432614805704365,0.24249261359202734
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",28,19.190122192112337,19.358278507442872,0.16815631533053477
+S3_Expanded_Environmental,1,96,PM2.5 + Toxic Exposure,"pm, RSEIhaz",29,19.190122192112337,19.4990330746093,0.3089108824969635
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",0,11.678291229521696,13.330245463215578,1.651954233693882
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",1,11.678291229521696,13.523454311279558,1.8451630817578621
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",2,11.678291229521696,13.891373261516689,2.2130820319949933
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",3,11.678291229521696,12.847135671872591,1.1688444423508955
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",4,11.678291229521696,13.19827169771563,1.5199804681939337
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",5,11.678291229521696,13.53972162307311,1.861430393551414
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",6,11.678291229521696,13.234882221788737,1.5565909922670418
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",7,11.678291229521696,13.857818484024557,2.1795272545028617
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",8,11.678291229521696,14.284335551385778,2.6060443218640827
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",9,11.678291229521696,13.27222769891916,1.5939364693974643
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",10,11.678291229521696,13.152767713024952,1.4744764835032562
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",11,11.678291229521696,13.087528556100063,1.409237326578367
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",12,11.678291229521696,13.568790504278747,1.890499274757051
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",13,11.678291229521696,13.301176850471684,1.6228856209499884
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",14,11.678291229521696,13.281017555300638,1.6027263257789421
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",15,11.678291229521696,13.02167756593243,1.3433863364107346
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",16,11.678291229521696,13.314519521762,1.636228292240304
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",17,11.678291229521696,13.102127834449258,1.423836604927562
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",18,11.678291229521696,12.969490068717938,1.2911988391962428
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",19,11.678291229521696,12.816937231973533,1.1386460024518374
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",20,11.678291229521696,13.532604369683574,1.854313140161878
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",21,11.678291229521696,12.717296323531444,1.0390050940097488
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",22,11.678291229521696,12.455816289902305,0.7775250603806096
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",23,11.678291229521696,12.928125852286877,1.2498346227651815
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",24,11.678291229521696,13.440517831834354,1.7622266023126585
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",25,11.678291229521696,13.402426220079956,1.7241349905582606
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",26,11.678291229521696,13.995014582996053,2.316723353474357
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",27,11.678291229521696,12.966448539745658,1.288157310223962
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",28,11.678291229521696,13.06636298770005,1.388071758178354
+S3_Expanded_Environmental,2,78,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",29,11.678291229521696,13.062856607627296,1.3845653781056004
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",0,11.678291229521696,12.875497179340396,1.1972059498187004
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",1,11.678291229521696,13.189350559569919,1.511059330048223
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",2,11.678291229521696,12.688932408658278,1.0106411791365826
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",3,11.678291229521696,12.418802194743051,0.7405109652213557
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",4,11.678291229521696,13.168446100592227,1.4901548710705317
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",5,11.678291229521696,13.447432782356065,1.7691415528343697
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",6,11.678291229521696,12.233016229281727,0.5547249997600314
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",7,11.678291229521696,12.592210347011966,0.9139191174902699
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",8,11.678291229521696,12.549300392341372,0.8710091628196768
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",9,11.678291229521696,12.413050832927494,0.7347596034057986
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",10,11.678291229521696,12.274450334385309,0.596159104863613
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",11,11.678291229521696,12.43089006083451,0.7525988313128149
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",12,11.678291229521696,12.285396950814482,0.6071057212927862
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",13,11.678291229521696,12.566404684908818,0.8881134553871224
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",14,11.678291229521696,12.126641991632223,0.44835076211052716
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",15,11.678291229521696,13.239469263447237,1.5611780339255414
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",16,11.678291229521696,12.77427802095542,1.0959867914337238
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",17,11.678291229521696,12.447694293835635,0.7694030643139396
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",18,11.678291229521696,12.384707273541913,0.7064160440202176
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",19,11.678291229521696,12.39831034905203,0.7200191195303347
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",20,11.678291229521696,12.310146749393725,0.6318555198720297
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",21,11.678291229521696,12.957321534379028,1.2790303048573328
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",22,11.678291229521696,13.092766865084794,1.4144756355630985
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",23,11.678291229521696,12.4943524116999,0.8160611821782044
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",24,11.678291229521696,13.048310627658344,1.3700193981366482
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",25,11.678291229521696,12.271304199365742,0.5930129698440467
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",26,11.678291229521696,12.653693740625874,0.9754025111041784
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",27,11.678291229521696,12.531101268302358,0.8528100387806621
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",28,11.678291229521696,12.484749317620246,0.8064580880985499
+S3_Expanded_Environmental,2,78,Socioeconomic,"edu, ling, pov, unemp, housingB",29,11.678291229521696,12.424972140369752,0.7466809108480561
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",0,11.678291229521696,12.90642577712805,1.2281345476063539
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",1,11.678291229521696,12.990946863819836,1.3126556342981406
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",2,11.678291229521696,12.887199165954325,1.2089079364326292
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",3,11.678291229521696,13.410349034968892,1.7320578054471962
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",4,11.678291229521696,13.383818201046939,1.7055269715252432
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",5,11.678291229521696,13.270687539729117,1.5923963102074215
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",6,11.678291229521696,12.889376324967204,1.2110850954455081
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",7,11.678291229521696,13.137270067851373,1.4589788383296778
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",8,11.678291229521696,12.985405803331819,1.3071145738101233
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",9,11.678291229521696,13.142607765770668,1.4643165362489725
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",10,11.678291229521696,13.423413799268252,1.745122569746556
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",11,11.678291229521696,13.511806347826758,1.833515118305062
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",12,11.678291229521696,12.968439733212575,1.2901485036908795
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",13,11.678291229521696,13.17182650026936,1.493535270747664
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",14,11.678291229521696,12.895791274016126,1.2175000444944306
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",15,11.678291229521696,12.95965811275746,1.2813668832357639
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",16,11.678291229521696,13.435101393102958,1.756810163581262
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",17,11.678291229521696,13.915315761108179,2.237024531586483
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",18,11.678291229521696,13.134858736988907,1.456567507467211
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",19,11.678291229521696,13.096737376243697,1.418446146722001
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",20,11.678291229521696,12.7715883059408,1.0932970764191037
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",21,11.678291229521696,13.561222881756049,1.8829316522343529
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",22,11.678291229521696,12.69433508320813,1.0160438536864351
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",23,11.678291229521696,13.21895048832511,1.540659258803414
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",24,11.678291229521696,13.195642844184691,1.5173516146629957
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",25,11.678291229521696,12.861190034233578,1.1828988047118827
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",26,11.678291229521696,12.885871340245675,1.2075801107239794
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",27,11.678291229521696,12.83422666697891,1.1559354374572148
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",28,11.678291229521696,13.102598584123776,1.42430735460208
+S3_Expanded_Environmental,2,78,PM2.5 + Toxic Exposure,"pm, RSEIhaz",29,11.678291229521696,12.704417814951183,1.0261265854294876
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",0,11.851486008513724,11.564886689397271,-0.2865993191164531
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",1,11.851486008513724,11.855821078240057,0.004335069726332463
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",2,11.851486008513724,12.047037454978229,0.1955514464645045
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",3,11.851486008513724,11.458344956641614,-0.3931410518721101
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",4,11.851486008513724,13.043936907890268,1.192450899376544
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",5,11.851486008513724,11.421679003028819,-0.42980700548490525
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",6,11.851486008513724,12.840851361268014,0.9893653527542892
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",7,11.851486008513724,13.936679764004229,2.0851937554905042
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",8,11.851486008513724,11.241498009894284,-0.6099879986194399
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",9,11.851486008513724,13.355447542003187,1.5039615334894627
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",10,11.851486008513724,11.631389028700067,-0.2200969798136576
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",11,11.851486008513724,12.571434022871902,0.7199480143581773
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",12,11.851486008513724,11.421023487180339,-0.4304625213333857
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",13,11.851486008513724,13.41925000333789,1.5677639948241655
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",14,11.851486008513724,12.620828685098573,0.7693426765848486
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",15,11.851486008513724,10.670021686163036,-1.1814643223506884
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",16,11.851486008513724,10.604558844235134,-1.2469271642785902
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",17,11.851486008513724,10.689065738197664,-1.1624202703160602
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",18,11.851486008513724,13.079854841566771,1.2283688330530467
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",19,11.851486008513724,13.293205090930824,1.4417190824170998
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",20,11.851486008513724,11.553618636146348,-0.29786737236737615
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",21,11.851486008513724,11.81135141200549,-0.04013459650823492
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",22,11.851486008513724,13.044187456900248,1.192701448386524
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",23,11.851486008513724,11.545627613385756,-0.3058583951279683
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",24,11.851486008513724,14.196794850638128,2.3453088421244033
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",25,11.851486008513724,12.728921093302802,0.8774350847890773
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",26,11.851486008513724,12.440126170889698,0.5886401623759738
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",27,11.851486008513724,10.886445630092165,-0.9650403784215591
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",28,11.851486008513724,11.25923277096552,-0.5922532375482046
+S3_Expanded_Environmental,3,52,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",29,11.851486008513724,11.05002286370965,-0.8014631448040745
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",0,11.851486008513724,12.384695658332134,0.53320964981841
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",1,11.851486008513724,11.992704793320115,0.14121878480639083
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",2,11.851486008513724,12.176634640426965,0.3251486319132404
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",3,11.851486008513724,12.294441888519342,0.44295588000561814
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",4,11.851486008513724,12.630012255674824,0.7785262471610999
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",5,11.851486008513724,12.557931780059139,0.7064457715454147
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",6,11.851486008513724,13.03778311168567,1.1862971031719454
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",7,11.851486008513724,11.955829311765722,0.10434330325199781
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",8,11.851486008513724,12.605405124370375,0.7539191158566503
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",9,11.851486008513724,13.144403621953122,1.292917613439398
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",10,11.851486008513724,12.3344847350833,0.4829987265695763
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",11,11.851486008513724,12.769344948712268,0.9178589401985437
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",12,11.851486008513724,13.620360152759591,1.768874144245867
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",13,11.851486008513724,13.016666176985275,1.1651801684715508
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",14,11.851486008513724,12.026035810826274,0.17454980231254957
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",15,11.851486008513724,12.003561989861444,0.1520759813477195
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",16,11.851486008513724,12.888086147304843,1.036600138791119
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",17,11.851486008513724,13.309425120708445,1.4579391121947207
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",18,11.851486008513724,12.19124074722459,0.3397547387108659
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",19,11.851486008513724,12.68889683824667,0.8374108297329457
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",20,11.851486008513724,12.825365683344707,0.9738796748309824
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",21,11.851486008513724,12.519575251230942,0.6680892427172171
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",22,11.851486008513724,12.651127264528043,0.7996412560143185
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",23,11.851486008513724,12.528739237164539,0.6772532286508142
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",24,11.851486008513724,11.746780774877315,-0.10470523363640893
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",25,11.851486008513724,11.903370360888893,0.05188435237516842
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",26,11.851486008513724,13.04389673115783,1.1924107226441052
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",27,11.851486008513724,12.953665544129196,1.1021795356154716
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",28,11.851486008513724,12.840945294781527,0.9894592862678024
+S3_Expanded_Environmental,3,52,Socioeconomic,"edu, ling, pov, unemp, housingB",29,11.851486008513724,13.67309259716666,1.8216065886529353
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",0,11.851486008513724,11.965824532879198,0.11433852436547376
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",1,11.851486008513724,11.500245329201018,-0.3512406793127063
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",2,11.851486008513724,12.597489827095359,0.7460038185816344
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",3,11.851486008513724,12.56968728555759,0.7182012770438657
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",4,11.851486008513724,11.826270453463298,-0.025215555050426275
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",5,11.851486008513724,12.333984120547445,0.4824981120337206
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",6,11.851486008513724,11.991347978120228,0.13986196960650332
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",7,11.851486008513724,11.506541892499394,-0.3449441160143305
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",8,11.851486008513724,12.694883183532745,0.843397175019021
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",9,11.851486008513724,13.21651185322703,1.3650258447133048
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",10,11.851486008513724,12.886499679046379,1.0350136705326545
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",11,11.851486008513724,13.636617906744288,1.7851318982305635
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",12,11.851486008513724,13.790394609772155,1.9389086012584311
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",13,11.851486008513724,12.681180757247851,0.8296947487341271
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",14,11.851486008513724,11.677160373855832,-0.17432563465789208
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",15,11.851486008513724,12.044816438690154,0.19333043017642915
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",16,11.851486008513724,11.01207923592602,-0.8394067725877044
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",17,11.851486008513724,11.431718679877601,-0.419767328636123
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",18,11.851486008513724,11.196439663255509,-0.6550463452582154
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",19,11.851486008513724,12.027425802090228,0.1759397935765037
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",20,11.851486008513724,13.004879530902976,1.1533935223892513
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",21,11.851486008513724,13.178190846200447,1.326704837686723
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",22,11.851486008513724,11.689305702305063,-0.1621803062086613
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",23,11.851486008513724,11.672997747893685,-0.17848826062003909
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",24,11.851486008513724,12.300240871593232,0.4487548630795075
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",25,11.851486008513724,13.430201440686316,1.5787154321725918
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",26,11.851486008513724,12.55154180398436,0.7000557954706359
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",27,11.851486008513724,11.826451300026072,-0.025034708487652324
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",28,11.851486008513724,13.16380420670447,1.312318198190745
+S3_Expanded_Environmental,3,52,PM2.5 + Toxic Exposure,"pm, RSEIhaz",29,11.851486008513724,12.710515755671853,0.8590297471581287
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",0,6.55247881328394,6.948120733986273,0.3956419207023325
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",1,6.55247881328394,6.8236923063482156,0.2712134930642751
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",2,6.55247881328394,7.150605700808248,0.598126887524308
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",3,6.55247881328394,6.992390140989022,0.43991132770508123
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",4,6.55247881328394,6.95230632872686,0.3998275154429196
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",5,6.55247881328394,6.873268951919106,0.32079013863516526
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",6,6.55247881328394,6.962168762303325,0.40968994901938416
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",7,6.55247881328394,6.978882155812899,0.4264033425289586
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",8,6.55247881328394,6.967963972160754,0.41548515887681337
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",9,6.55247881328394,6.702226977873883,0.14974816458994233
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",10,6.55247881328394,6.6075850284739115,0.05510621518997105
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",11,6.55247881328394,6.882638132794193,0.3301593195102521
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",12,6.55247881328394,6.963886333482347,0.41140752019840665
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",13,6.55247881328394,6.738307258659076,0.18582844537513576
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",14,6.55247881328394,6.6423613327912365,0.08988251950729609
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",15,6.55247881328394,7.17345086213855,0.6209720488546093
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",16,6.55247881328394,6.71231929662366,0.15984048333971934
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",17,6.55247881328394,7.033701283736869,0.4812224704529289
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",18,6.55247881328394,7.1459204209614064,0.593441607677466
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",19,6.55247881328394,7.168461030695313,0.6159822174113723
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",20,6.55247881328394,6.652827709252635,0.10034889596869423
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",21,6.55247881328394,6.751069048005679,0.1985902347217383
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",22,6.55247881328394,7.159015234699023,0.6065364214150826
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",23,6.55247881328394,6.456027546428655,-0.09645126685528549
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",24,6.55247881328394,7.118476257425212,0.5659974441412716
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",25,6.55247881328394,6.72910812868192,0.17662931539797988
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",26,6.55247881328394,7.123573438465459,0.5710946251815185
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",27,6.55247881328394,7.2610607135399015,0.708581900255961
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",28,6.55247881328394,7.197499086496829,0.6450202732128885
+S3_Expanded_Environmental,4,67,Environmental,"ozone, pm, diesel, traffic, RSEIhaz, lead, gwthreats, iwb, swis",29,6.55247881328394,6.578783747835187,0.026304934551246717
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",0,6.55247881328394,7.548633351852407,0.9961545385684669
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",1,6.55247881328394,7.40519629248335,0.8527174791994092
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",2,6.55247881328394,7.732522407951334,1.180043594667394
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",3,6.55247881328394,8.244532111021197,1.6920532977372567
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",4,6.55247881328394,7.67998431340353,1.1275055001195895
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",5,6.55247881328394,8.312111799758062,1.7596329864741218
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",6,6.55247881328394,8.195627076219305,1.6431482629353642
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",7,6.55247881328394,8.055633540342514,1.5031547270585737
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",8,6.55247881328394,7.836146492518036,1.283667679234096
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",9,6.55247881328394,8.479871116996796,1.927392303712855
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",10,6.55247881328394,7.831912003640517,1.2794331903565768
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",11,6.55247881328394,8.160796136114525,1.608317322830585
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",12,6.55247881328394,7.882766564538192,1.330287751254252
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",13,6.55247881328394,7.891380921280688,1.3389021079967476
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",14,6.55247881328394,7.600497533148421,1.0480187198644808
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",15,6.55247881328394,8.179355077955586,1.6268762646716457
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",16,6.55247881328394,8.08007896801872,1.5276001547347793
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",17,6.55247881328394,7.719040165237807,1.1665613519538667
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",18,6.55247881328394,7.741537548179283,1.189058734895343
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",19,6.55247881328394,8.089248870455135,1.5367700571711946
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",20,6.55247881328394,7.506246037556943,0.9537672242730029
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",21,6.55247881328394,7.935967618286291,1.3834888050023508
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",22,6.55247881328394,7.926202420843307,1.3737236075593664
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",23,6.55247881328394,7.764865414653005,1.2123866013690643
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",24,6.55247881328394,8.04951497077987,1.4970361574959288
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",25,6.55247881328394,8.313387761214923,1.7609089479309823
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",26,6.55247881328394,7.885871607351604,1.333392794067664
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",27,6.55247881328394,8.003125390513091,1.4506465772291506
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",28,6.55247881328394,7.923796778070281,1.371317964786341
+S3_Expanded_Environmental,4,67,Socioeconomic,"edu, ling, pov, unemp, housingB",29,6.55247881328394,8.299171336241717,1.746692522957776
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",0,6.55247881328394,6.951095582386818,0.3986167691028779
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",1,6.55247881328394,6.6831078089245235,0.13062899564058306
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",2,6.55247881328394,6.935479819420879,0.3830010061369382
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",3,6.55247881328394,6.714659542180679,0.16218072889673874
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",4,6.55247881328394,6.732785700605155,0.18030688732121458
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",5,6.55247881328394,7.038715725075014,0.48623691179107364
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",6,6.55247881328394,7.032746894545165,0.480268081261225
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",7,6.55247881328394,6.71699814566619,0.16451933238224914
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",8,6.55247881328394,6.787686882159896,0.2352080688759557
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",9,6.55247881328394,6.836616419372173,0.28413760608823235
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",10,6.55247881328394,6.78023217234551,0.22775335906156968
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",11,6.55247881328394,6.678314415982368,0.12583560269842753
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",12,6.55247881328394,6.796142582033142,0.24366376874920181
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",13,6.55247881328394,7.005704759479635,0.4532259461956949
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",14,6.55247881328394,6.945379326311689,0.3929005130277483
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",15,6.55247881328394,6.52711218219324,-0.025366631090700587
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",16,6.55247881328394,6.932860252409371,0.380381439125431
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",17,6.55247881328394,6.855135458073804,0.302656644789864
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",18,6.55247881328394,7.2040300494198695,0.651551236135929
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",19,6.55247881328394,6.806618250747959,0.25413943746401824
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",20,6.55247881328394,7.1459682125438615,0.5934893992599211
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",21,6.55247881328394,6.982777216737657,0.4302984034537163
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",22,6.55247881328394,7.036246684171368,0.48376787088742734
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",23,6.55247881328394,6.816462632556094,0.26398381927215375
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",24,6.55247881328394,7.091903628529445,0.5394248152455043
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",25,6.55247881328394,7.066934567673117,0.5144557543891768
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",26,6.55247881328394,6.426301462134138,-0.12617735114980277
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",27,6.55247881328394,6.65089214105738,0.09841332777343936
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",28,6.55247881328394,6.962603912420935,0.41012509913699446
+S3_Expanded_Environmental,4,67,PM2.5 + Toxic Exposure,"pm, RSEIhaz",29,6.55247881328394,7.218164494752344,0.6656856814684033

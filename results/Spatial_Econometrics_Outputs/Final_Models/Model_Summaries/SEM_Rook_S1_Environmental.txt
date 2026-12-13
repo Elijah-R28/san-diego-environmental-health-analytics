@@ -1,0 +1,27 @@
+REGRESSION RESULTS
+------------------
+
+SUMMARY OF OUTPUT: ML SPATIAL ERROR (METHOD = ord)
+------------------------------------------------------------------------------------
+Data set            :     unknown
+Weights matrix      :        Rook
+Dependent Variable  :      asthma                Number of Observations:         318
+Mean dependent var  :     32.4621                Number of Variables   :           6
+S.D. dependent var  :     16.6022                Degrees of Freedom    :         312
+Pseudo R-squared    :      0.0006
+Log likelihood      :   -867.6819
+Sigma-square ML     :      9.2938                Akaike info criterion :    1747.364
+S.E of regression   :      3.0486                Schwarz criterion     :    1769.936
+
+------------------------------------------------------------------------------------
+            Variable     Coefficient       Std.Error     z-Statistic     Probability
+------------------------------------------------------------------------------------
+            CONSTANT        31.64863         7.08652         4.46603         0.00001
+               ozone         1.16817         1.45807         0.80117         0.42303
+                  pm         0.51231         0.96557         0.53058         0.59571
+              diesel        -0.04008         0.33955        -0.11805         0.90603
+             traffic         0.01442         0.23027         0.06262         0.95007
+             RSEIhaz         0.42328         1.06371         0.39793         0.69068
+              lambda         0.97579         0.00840       116.13798         0.00000
+------------------------------------------------------------------------------------
+================================ END OF REPORT =====================================

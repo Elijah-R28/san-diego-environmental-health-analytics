@@ -1,0 +1,244 @@
+{
+    "project": "MSBA 503 Environmental Justice Analysis",
+    "phase": "EDA Complete - Modeling Preparation",
+    "generated": "2026-12-03T14:15:07.180167",
+    "target": "asthma",
+    "unit_of_analysis": "Census tract",
+    "master_observations": 322,
+    "model_eligible_observations": 319,
+    "focus_district": 8,
+    "district_8_summary": {
+        "tract_count": 32,
+        "asthma_mean": 49.18,
+        "asthma_rank": 2,
+        "citywide_tract_mean": 32.481755485893416,
+        "other_districts_mean": 30.61993031358885,
+        "relative_asthma_difference_pct": 60.61434332583819,
+        "upper_quartile_tracts": 18,
+        "upper_decile_tracts": 8
+    },
+    "core_model_specifications": {
+        "S0_Socioeconomic": [
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "S1_Environmental": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz"
+        ],
+        "S2_Combined": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "S3_Expanded_Environmental": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB",
+            "lead",
+            "gwthreats",
+            "iwb",
+            "swis"
+        ],
+        "S4_Behavioral_Healthcare": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB",
+            "smoking_prevalence",
+            "routine_checkup"
+        ],
+        "S5_Asthma_Prevalence": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB",
+            "smoking_prevalence",
+            "routine_checkup",
+            "adult_asthma_prevalence"
+        ]
+    },
+    "sensitivity_specifications": {
+        "SA_PM_Without_RSEI": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "SB_RSEI_Without_PM": [
+            "ozone",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "SC_Age_Adjustment": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB",
+            "pop_und10",
+            "pop_ov64"
+        ],
+        "SD_Demographic_Adjustment": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB",
+            "hisp",
+            "black",
+            "amind",
+            "asian",
+            "pacisl",
+            "othmult"
+        ],
+        "SE_Lead_Extension": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB",
+            "lead"
+        ],
+        "SF_Insurance_Extension": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB",
+            "lack_health_insurance"
+        ],
+        "SG_Smoking_Only": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB",
+            "smoking_prevalence"
+        ]
+    },
+    "comparison_groups": {
+        "Primary_Comparison": [
+            "S0_Socioeconomic",
+            "S1_Environmental",
+            "S2_Combined"
+        ],
+        "Expanded_Environmental_Comparison": [
+            "S2_Combined",
+            "S3_Expanded_Environmental"
+        ],
+        "Healthcare_Comparison": [
+            "S2_Combined",
+            "S4_Behavioral_Healthcare",
+            "S5_Asthma_Prevalence"
+        ],
+        "Pollution_Sensitivity_Comparison": [
+            "S2_Combined",
+            "SA_PM_Without_RSEI",
+            "SB_RSEI_Without_PM"
+        ],
+        "All_Core_Comparison": [
+            "S0_Socioeconomic",
+            "S1_Environmental",
+            "S2_Combined",
+            "S3_Expanded_Environmental",
+            "S4_Behavioral_Healthcare",
+            "S5_Asthma_Prevalence"
+        ]
+    },
+    "primary_missing_data_strategy": "Matched complete-case analysis",
+    "outcome_granularity_verified": false,
+    "cdc_measurement_periods_verified": false,
+    "spatial_folds_created": false,
+    "master_dataset_modified": false,
+    "formal_modeling_started": false,
+    "next_workstreams": {
+        "Partner": [
+            "Spatial hotspot analysis",
+            "Peer-tract clustering",
+            "OLS regression",
+            "OLS residual spatial diagnostics"
+        ],
+        "Technical_Lead": [
+            "Source methodology verification",
+            "Shared spatial validation framework",
+            "Random Forest",
+            "SHAP interpretation",
+            "Spatial econometrics"
+        ],
+        "Shared": [
+            "Spatial weights",
+            "Model comparison",
+            "Policy synthesis",
+            "Final presentation"
+        ]
+    }
+}

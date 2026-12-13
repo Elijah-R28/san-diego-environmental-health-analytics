@@ -1,0 +1,32 @@
+REGRESSION RESULTS
+------------------
+
+SUMMARY OF OUTPUT: MAXIMUM LIKELIHOOD SPATIAL LAG (METHOD = ORD)
+------------------------------------------------------------------------------------
+Data set            :     unknown
+Weights matrix      :        Rook
+Dependent Variable  :      asthma                Number of Observations:         318
+Mean dependent var  :     32.4621                Number of Variables   :          11
+S.D. dependent var  :     16.6022                Degrees of Freedom    :         307
+Pseudo R-squared    :      0.9685
+Spatial Pseudo R-squared:  0.7958
+Log likelihood      :   -848.2890
+Sigma-square ML     :      8.8013                Akaike info criterion :    1718.578
+S.E of regression   :      2.9667                Schwarz criterion     :    1759.961
+
+------------------------------------------------------------------------------------
+            Variable     Coefficient       Std.Error     z-Statistic     Probability
+------------------------------------------------------------------------------------
+            CONSTANT         2.01491         0.47396         4.25121         0.00002
+               ozone         0.13632         0.20238         0.67358         0.50058
+              diesel        -0.10687         0.18274        -0.58482         0.55867
+             traffic        -0.16799         0.17448        -0.96280         0.33565
+             RSEIhaz         0.02227         0.21579         0.10320         0.91780
+                 edu         0.91309         0.31937         2.85906         0.00425
+                ling        -0.04510         0.25903        -0.17412         0.86177
+                 pov         0.77617         0.31677         2.45022         0.01428
+               unemp        -0.10575         0.19723        -0.53618         0.59184
+            housingB        -0.12676         0.24843        -0.51026         0.60987
+            W_asthma         0.93732         0.01397        67.11251         0.00000
+------------------------------------------------------------------------------------
+================================ END OF REPORT =====================================

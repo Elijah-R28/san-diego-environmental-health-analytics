@@ -1,0 +1,74 @@
+NOTEBOOK: 05_OLS_Regression.ipynb
+WORKSTREAM: OLS Regression
+================================================================================
+
+CELL 2 | OUTPUT 1
+--------------------------------------------------------------------------------
+Matched sample: 318 tracts
+District 8 tracts: 32
+Environmental predictors: ozone, pm, diesel, traffic, RSEIhaz
+
+
+CELL 4 | OUTPUT 1
+--------------------------------------------------------------------------------
+                   n      r2  adjusted_r2  in_sample_rmse
+Socioeconomic  318.0  0.5519       0.5447         11.0961
+Pollution      318.0  0.3191       0.3082         13.6779
+Combined       318.0  0.6055       0.5926         10.4115
+Added in-sample R² over socioeconomic model: 0.054
+     term  estimate  hc3_se  ci_low  ci_high      p_hc3    model
+Intercept     32.46  0.6076   31.27    33.66 1.694e-157 Combined
+    ozone   -0.7262  0.5988  -1.904    0.452     0.2261 Combined
+       pm     6.974   1.672   3.684    10.26   3.95e-05 Combined
+   diesel    0.5691  0.5899 -0.5917     1.73     0.3355 Combined
+  traffic   -0.7685  0.6281  -2.004   0.4674      0.222 Combined
+  RSEIhaz    -3.986    1.74  -7.411   -0.562    0.02266 Combined
+      edu     10.48   1.225   8.074    12.89   5.52e-16 Combined
+     ling    -3.604  0.9428   -5.46   -1.749  0.0001595 Combined
+      pov     3.309   1.232  0.8846    5.733   0.007631 Combined
+    unemp  -0.09479  0.8189  -1.706    1.516     0.9079 Combined
+ housingB    0.0491   1.058  -2.034    2.132      0.963 Combined
+
+
+CELL 4 | OUTPUT 2
+--------------------------------------------------------------------------------
+<Figure size 700x400 with 1 Axes>
+
+CELL 5 | OUTPUT 1
+--------------------------------------------------------------------------------
+Variance inflation factors
+ozone       1.48
+pm          5.33
+diesel      1.21
+traffic     1.10
+RSEIhaz     5.33
+edu         3.33
+ling        2.41
+pov         3.57
+unemp       1.41
+housingB    2.24
+Koenker–Breusch–Pagan: 24.608, p = 0.006141 (classical reference).
+
+Five highest Cook’s distances
+      tract  council_district  asthma  fitted  residual  leverage  cooks_d
+06073003800                 8   64.05  45.441    18.609     0.325    0.199
+06073005000                 8   64.05  40.996    23.054     0.134    0.077
+06073002707                 9   52.32  78.012   -25.692     0.106    0.071
+06073010013                 8   53.23  71.701   -18.471     0.115    0.040
+06073010004                 8   42.49  64.186   -21.696     0.084    0.038
+Sensitivity refit excludes tract 06073003800.
+
+
+CELL 5 | OUTPUT 2
+--------------------------------------------------------------------------------
+<Figure size 900x360 with 2 Axes>
+
+CELL 7 | OUTPUT 1
+--------------------------------------------------------------------------------
+Tracts without an eligible neighbor: []
+Residual Moran’s I = 0.627; normal reference p = 3.314e-89
+                   statistic  p_classical_reference
+LM error               350.2              3.752e-78
+LM lag                 482.4             6.348e-107
+Adjusted LM error      3.239                 0.0719
+Adjusted LM lag        135.4              2.674e-31

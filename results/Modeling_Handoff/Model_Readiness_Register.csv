@@ -1,0 +1,14 @@
+Model,Observations,Predictors,Matrix_Rank,Expected_Rank,Rank_Deficient,Condition_Number,Mean_VIF,Median_VIF,Max_VIF,VIF_Below_5,VIF_5_to_10,VIF_10_or_Higher,Specification_Type,VIF_Assessment,Readiness_Status
+S0_Socioeconomic,318,5,6,6,False,3.98309362932481,2.3746221338130247,2.2048679442539663,3.2746835273870047,5,0,0,Core,Acceptable,Provisional - outcome source verification
+S1_Environmental,319,5,6,6,False,4.620189287326994,2.698441678848785,1.2417873668301036,5.083698354973159,4,1,0,Core,Elevated,Provisional - outcome source verification
+S2_Combined,318,10,11,11,False,6.1938699400914725,2.7409045886973566,2.3219661024364537,5.332654922038818,8,2,0,Core,Elevated,Provisional - outcome source verification
+S3_Expanded_Environmental,314,14,15,15,False,7.29296457236695,2.709258999997272,2.0201900762822156,6.123545928725144,12,2,0,Core,Elevated,Provisional - outcome source verification
+S4_Behavioral_Healthcare,318,12,13,13,False,7.26278572904407,3.241690978980207,2.4300830715675503,5.838797019629343,8,4,0,Core,Elevated,Conditional - CDC source verification
+S5_Asthma_Prevalence,318,13,14,14,False,7.5822545278000595,3.31770085501796,2.390349793235884,6.871239512726945,8,5,0,Core,Elevated,Conditional - CDC source verification
+SA_PM_Without_RSEI,318,9,10,10,False,4.483828182308613,2.014004383155973,1.5764019311734614,3.4757658956823674,9,0,0,Sensitivity,Acceptable,Provisional - outcome source verification
+SB_RSEI_Without_PM,318,9,10,10,False,4.5015861648256195,2.0252090117166532,1.5783603820261642,3.5538965566575653,9,0,0,Sensitivity,Acceptable,Provisional - outcome source verification
+SC_Age_Adjustment,318,12,13,13,False,6.292169553625631,2.5616917200110034,1.9849088809511595,5.354947593578757,10,2,0,Sensitivity,Elevated,Provisional - outcome source verification
+SD_Demographic_Adjustment,318,16,17,17,False,7.693118584041503,2.8882297805760624,1.938072772706753,6.960407543929782,12,4,0,Sensitivity,Elevated,Provisional - outcome source verification
+SE_Lead_Extension,314,11,12,12,False,6.772695194824601,2.838004797459846,2.107647320634006,5.751727543073973,9,2,0,Sensitivity,Elevated,Provisional - outcome source verification
+SF_Insurance_Extension,318,11,12,12,False,10.506950495249114,4.519661441466915,2.421125306270006,14.605112273000469,7,3,1,Sensitivity,Severe,Diagnostic only - severe VIF
+SG_Smoking_Only,318,11,12,12,False,7.018861109028478,3.332260574952571,2.5031847316907148,5.824231230843346,8,3,0,Sensitivity,Elevated,Conditional - CDC source verification

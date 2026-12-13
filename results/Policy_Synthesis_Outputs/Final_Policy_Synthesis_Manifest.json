@@ -1,0 +1,24 @@
+{
+    "project": "MSBA 503 District 8 Environmental Justice",
+    "phase": "Internal Quantitative Evidence Synthesis",
+    "status": "Numerical evidence verified",
+    "created_utc": "2026-12-07T18:36:25.668761+00:00",
+    "quantitative_findings": 61,
+    "verified_findings": 61,
+    "verified_from_exported_data": 55,
+    "verified_from_notebook_outputs": 6,
+    "integrated_findings": 7,
+    "methodological_limitations": 16,
+    "stakeholder_claim_boundaries": 10,
+    "external_policy_research_domains": 5,
+    "master_dataset_modified": false,
+    "models_retrained": false,
+    "causal_effects_identified": false,
+    "external_policy_research_complete": false,
+    "remaining_limitations": [
+        "Original data engineering notebook unavailable",
+        "Partner standalone output folders unavailable",
+        "Source measurement periods require final documentation",
+        "External intervention evidence and funding research pending"
+    ]
+}

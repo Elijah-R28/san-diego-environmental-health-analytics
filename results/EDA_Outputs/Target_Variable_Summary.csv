@@ -1,0 +1,19 @@
+Statistic,Value
+Observations,319.0
+Missing,0.0
+Mean,32.481755485893416
+Median,30.09
+Standard Deviation,16.579846333900328
+Minimum,9.3
+Maximum,68.69
+Q1,17.034999999999997
+Q3,42.495000000000005
+IQR,25.460000000000008
+Skewness,0.5554927056744711
+Excess Kurtosis,-0.7445137751330955
+Coefficient of Variation (%),51.04356610621256
+Lower Outlier Bound,-21.155000000000015
+Upper Outlier Bound,80.68500000000002
+IQR Outliers,0.0
+Shapiro-Wilk Statistic,0.9303607992000631
+Shapiro-Wilk P-Value,4.648719401507145e-11

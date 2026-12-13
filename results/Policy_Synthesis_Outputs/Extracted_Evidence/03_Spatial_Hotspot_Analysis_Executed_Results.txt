@@ -1,0 +1,33 @@
+NOTEBOOK: 03_Spatial_Hotspot_Analysis.ipynb
+WORKSTREAM: Spatial Hotspot Analysis
+================================================================================
+
+CELL 4 | OUTPUT 1
+--------------------------------------------------------------------------------
+Queen graph has 2 connected component(s).
+Tracts with no neighbors: []
+
+
+CELL 6 | OUTPUT 1
+--------------------------------------------------------------------------------
+                indicator  tested  missing  no_eligible_neighbors  moran_i  expected_i  p_permutation
+ Asthma-related ED visits     322        0                      0  0.93796  -0.0031153          5e-05
+                    PM2.5     322        0                      0   0.9458  -0.0031153          5e-05
+Diesel particulate matter     322        0                      0   0.5686  -0.0031153          5e-05
+          Traffic density     322        0                      0  0.37147  -0.0031153          5e-05
+                  Poverty     319        3                      0  0.51388  -0.0031447          5e-05
+
+
+CELL 8 | OUTPUT 1
+--------------------------------------------------------------------------------
+                indicator        comparison  total_tracts  tested  hot_spots  cold_spots  hot_spot_pct  cold_spot_pct
+ Asthma-related ED visits        District 8            32      32          9           0          28.1            0.0
+ Asthma-related ED visits Rest of San Diego           290     290         42          22          14.5            7.6
+Diesel particulate matter        District 8            32      32          1           0           3.1            0.0
+Diesel particulate matter Rest of San Diego           290     290          7           0           2.4            0.0
+                    PM2.5        District 8            32      32         18           0          56.2            0.0
+                    PM2.5 Rest of San Diego           290     290          0           0           0.0            0.0
+                  Poverty        District 8            32      32          7           0          21.9            0.0
+                  Poverty Rest of San Diego           290     287          6           0           2.1            0.0
+          Traffic density        District 8            32      32          0           0           0.0            0.0
+          Traffic density Rest of San Diego           290     290          0           0           0.0            0.0

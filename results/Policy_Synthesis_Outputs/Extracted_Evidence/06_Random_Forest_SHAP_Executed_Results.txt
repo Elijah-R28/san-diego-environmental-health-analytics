@@ -1,0 +1,2374 @@
+NOTEBOOK: 06_Random_Forest_SHAP.ipynb
+WORKSTREAM: Random Forest and SHAP
+================================================================================
+
+CELL 1 | OUTPUT 1
+--------------------------------------------------------------------------------
+MODELING DATA INITIALIZATION
+================================================================================
+Observations: 319
+Variables: 103
+Unique ZIP codes: 40
+Target: asthma
+Core specifications: 6
+Sensitivity specifications: 7
+Initialization: PASSED
+
+SPATIAL GEOMETRY AUDIT
+================================================================================
+Matched geometries: 319
+Projected CRS: EPSG:3310
+Invalid geometries repaired: 0
+
+SPATIAL FOLD CONSTRUCTION
+================================================================================
+Geographic folds: 5
+ZIP groups: 40
+Outcome used in fold construction: No
+
+ZIP GROUP LEAKAGE AUDIT
+================================================================================
+ZIP codes split across folds: 0
+ZIP group integrity: PASSED
+
+SPATIAL FOLD SUMMARY
+================================================================================
+
+
+CELL 1 | OUTPUT 2
+--------------------------------------------------------------------------------
+   spatial_fold  Observations  ZIP_Codes  Districts  Asthma_Mean  Asthma_Std  \
+0             0            21          2          1      43.4052      5.0143   
+1             1            99         11          5      49.4079     13.3305   
+2             2            78          9          4      20.3679      7.6181   
+3             3            54          9          4      33.2661     10.3554   
+4             4            67          9          3      17.5182      5.4991   
+
+   Asthma_Min  Asthma_Max  District_8_Tracts  Observation_Pct  \
+0       39.90       53.23                 21           6.5831   
+1       16.02       68.69                 11          31.0345   
+2       13.35       35.87                  0          24.4514   
+3       15.22       51.45                  0          16.9279   
+4        9.30       26.04                  0          21.0031   
+
+   Training_Observations  
+0                    298  
+1                    220  
+2                    241  
+3                    265  
+4                    252  
+
+CELL 1 | OUTPUT 3
+--------------------------------------------------------------------------------
+
+DISTRICT DISTRIBUTION ACROSS FOLDS
+
+
+CELL 1 | OUTPUT 4
+--------------------------------------------------------------------------------
+spatial_fold       0   1   2   3   4  All
+council_district                         
+1                  0   0  24   0  15   39
+2                  0   1  34   0   0   35
+3                  0  40   0   7   0   47
+4                  0  31   0   0   0   31
+5                  0   0   0   0  35   35
+6                  0   0  12   3  17   32
+7                  0   0   8  25   0   33
+8                 21  11   0   0   0   32
+9                  0  16   0  19   0   35
+All               21  99  78  54  67  319
+
+CELL 1 | OUTPUT 5
+--------------------------------------------------------------------------------
+
+GEOGRAPHIC SEPARATION AUDIT
+================================================================================
+
+
+CELL 1 | OUTPUT 6
+--------------------------------------------------------------------------------
+   Fold  Test_Observations  Minimum_Distance_km  Median_Distance_km  \
+0     0                 21               9.1751             10.9739   
+1     1                 99               0.5540              4.3567   
+2     2                 78               1.0665              4.6287   
+3     3                 54               0.5540              2.5599   
+4     4                 67               2.5162              7.5971   
+
+   Mean_Distance_km  Maximum_Distance_km  Test_Tracts_Within_1km  \
+0           11.3239              15.3901                       0   
+1            4.0587               8.4355                      11   
+2            4.8489              10.0900                       0   
+3            3.3322               9.3349                       9   
+4            8.9342              19.6214                       0   
+
+   Test_Tracts_Within_2km  
+0                       0  
+1                      26  
+2                       8  
+3                      24  
+4                       0  
+
+CELL 1 | OUTPUT 7
+--------------------------------------------------------------------------------
+
+MATCHED-SAMPLE SPATIAL VALIDATION
+================================================================================
+
+
+CELL 1 | OUTPUT 8
+--------------------------------------------------------------------------------
+                     Comparison_Group  Fold  Total_Observations  \
+0                  Primary_Comparison     0                 318   
+1                  Primary_Comparison     1                 318   
+2                  Primary_Comparison     2                 318   
+3                  Primary_Comparison     3                 318   
+4                  Primary_Comparison     4                 318   
+5   Expanded_Environmental_Comparison     0                 314   
+6   Expanded_Environmental_Comparison     1                 314   
+7   Expanded_Environmental_Comparison     2                 314   
+8   Expanded_Environmental_Comparison     3                 314   
+9   Expanded_Environmental_Comparison     4                 314   
+10              Healthcare_Comparison     0                 318   
+11              Healthcare_Comparison     1                 318   
+12              Healthcare_Comparison     2                 318   
+13              Healthcare_Comparison     3                 318   
+14              Healthcare_Comparison     4                 318   
+15   Pollution_Sensitivity_Comparison     0                 318   
+16   Pollution_Sensitivity_Comparison     1                 318   
+17   Pollution_Sensitivity_Comparison     2                 318   
+18   Pollution_Sensitivity_Comparison     3                 318   
+19   Pollution_Sensitivity_Comparison     4                 318   
+20                All_Core_Comparison     0                 314   
+21                All_Core_Comparison     1                 314   
+22                All_Core_Comparison     2                 314   
+23                All_Core_Comparison     3                 314   
+24                All_Core_Comparison     4                 314   
+
+    Train_Observations  Test_Observations  Train_ZIPs  Test_ZIPs  Shared_ZIPs  \
+0                  297                 21          37          2            0   
+1                  220                 98          29         10            0   
+2                  240                 78          30          9            0   
+3                  264                 54          30          9            0   
+4                  251                 67          30          9            0   
+5                  293                 21          35          2            0   
+6                  218                 96          29          8            0   
+7                  236                 78          28          9            0   
+8                  262                 52          28          9            0   
+9                  247                 67          28          9            0   
+10                 297                 21          37          2            0   
+11                 220                 98          29         10            0   
+12                 240                 78          30          9            0   
+13                 264                 54          30          9            0   
+14                 251                 67          30          9            0   
+15                 297                 21          37          2            0   
+16                 220                 98          29         10            0   
+17                 240                 78          30          9            0   
+18                 264                 54          30          9            0   
+19                 251                 67          30          9            0   
+20                 293                 21          35          2            0   
+21                 218                 96          29          8            0   
+22                 236                 78          28          9            0   
+23                 262                 52          28          9            0   
+24                 247                 67          28          9            0   
+
+    Test_Asthma_Mean  Test_Asthma_Std  
+0            43.4052           5.0143  
+1            49.5167          13.3548  
+2            20.3679           7.6181  
+3            33.2661          10.3554  
+4            17.5182           5.4991  
+5            43.4052           5.0143  
+6            49.7143          12.9627  
+7            20.3679           7.6181  
+8            33.3873          10.5373  
+9            17.5182           5.4991  
+10           43.4052           5.0143  
+11           49.5167          13.3548  
+12           20.3679           7.6181  
+13           33.2661          10.3554  
+14           17.5182           5.4991  
+15           43.4052           5.0143  
+16           49.5167          13.3548  
+17           20.3679           7.6181  
+18           33.2661          10.3554  
+19           17.5182           5.4991  
+20           43.4052           5.0143  
+21           49.7143          12.9627  
+22           20.3679           7.6181  
+23           33.3873          10.5373  
+24           17.5182           5.4991  
+
+CELL 1 | OUTPUT 9
+--------------------------------------------------------------------------------
+<Figure size 1200x1200 with 1 Axes>
+
+CELL 1 | OUTPUT 10
+--------------------------------------------------------------------------------
+<Figure size 1500x600 with 2 Axes>
+
+CELL 1 | OUTPUT 11
+--------------------------------------------------------------------------------
+
+CROSS-VALIDATION INTEGRITY
+================================================================================
+
+
+CELL 1 | OUTPUT 12
+--------------------------------------------------------------------------------
+   Fold  Train_Size  Test_Size  Tract_Overlap  ZIP_Overlap
+0     0         298         21              0            0
+1     1         220         99              0            0
+2     2         241         78              0            0
+3     3         265         54              0            0
+4     4         252         67              0            0
+
+CELL 1 | OUTPUT 13
+--------------------------------------------------------------------------------
+
+================================================================================
+STEP 19 COMPLETE
+================================================================================
+Observations preserved: 319
+Geographic validation folds: 5
+ZIP groups: 40
+ZIP leakage across folds: 0
+Tract leakage across folds: 0
+Smallest test fold: 21
+Largest test fold: 99
+Target used for fold assignment: No
+Master dataset modified: No
+Models trained: 0
+CSV files exported: 8
+GeoJSON files exported: 1
+JSON manifests exported: 1
+Visualizations exported: 2
+Total files exported: 12
+Output directory: /Users/e-money/Documents/MSBA 503 PROJ/Spatial_Framework
+
+
+CELL 2 | OUTPUT 1
+--------------------------------------------------------------------------------
+OLS BENCHMARK INITIALIZATION
+================================================================================
+Matched observations: 318
+Primary specifications: 3
+Geographic folds: 5
+District 8 observations: 32
+
+REPRODUCED IN-SAMPLE OLS PERFORMANCE
+================================================================================
+
+
+CELL 2 | OUTPUT 2
+--------------------------------------------------------------------------------
+              Model  Observations  Predictors      R2  Adjusted_R2     RMSE  \
+0  S0_Socioeconomic           318           5  0.5519       0.5447  11.0961   
+1  S1_Environmental           318           5  0.3191       0.3082  13.6779   
+2       S2_Combined           318          10  0.6055       0.5926  10.4115   
+
+       MAE        AIC        BIC  
+0   8.9419  2445.0375  2467.6098  
+1  10.7854  2578.0832  2600.6555  
+2   8.0822  2414.5377  2455.9202  
+
+CELL 2 | OUTPUT 3
+--------------------------------------------------------------------------------
+
+PARTNER MODEL RECONCILIATION
+================================================================================
+
+
+CELL 2 | OUTPUT 4
+--------------------------------------------------------------------------------
+              Model       R2  Partner_R2  R2_Difference      RMSE  \
+0  S0_Socioeconomic  0.55190      0.5519        0.00000  11.09608   
+1  S1_Environmental  0.31911      0.3191        0.00001  13.67793   
+2       S2_Combined  0.60549      0.6055       -0.00001  10.41152   
+
+   Partner_RMSE  RMSE_Difference Reconciliation_Status  
+0       11.0961         -0.00002                 MATCH  
+1       13.6779          0.00003                 MATCH  
+2       10.4115          0.00002                 MATCH  
+
+CELL 2 | OUTPUT 5
+--------------------------------------------------------------------------------
+
+SPATIAL FOLD PERFORMANCE
+================================================================================
+
+
+CELL 2 | OUTPUT 6
+--------------------------------------------------------------------------------
+                  Model  Fold  Train_N  Test_N  Train_R2  Train_RMSE  \
+0   Naive_Training_Mean     0      297      21    0.0000     16.8356   
+1   Naive_Training_Mean     1      220      98    0.0000     11.4563   
+2   Naive_Training_Mean     2      240      78    0.0000     16.8066   
+3   Naive_Training_Mean     3      264      54    0.0000     17.5864   
+4   Naive_Training_Mean     4      251      67    0.0000     16.2677   
+5      S0_Socioeconomic     0      297      21    0.5543     11.2395   
+6      S0_Socioeconomic     1      220      98    0.4705      8.3367   
+7      S0_Socioeconomic     2      240      78    0.5708     11.0101   
+8      S0_Socioeconomic     3      264      54    0.5900     11.2610   
+9      S0_Socioeconomic     4      251      67    0.4880     11.6398   
+10     S1_Environmental     0      297      21    0.6186     10.3968   
+11     S1_Environmental     1      220      98    0.4786      8.2727   
+12     S1_Environmental     2      240      78    0.3685     13.3553   
+13     S1_Environmental     3      264      54    0.3689     13.9706   
+14     S1_Environmental     4      251      67    0.2058     14.4973   
+15          S2_Combined     0      297      21    0.7624      8.2060   
+16          S2_Combined     1      220      98    0.5882      7.3518   
+17          S2_Combined     2      240      78    0.6318     10.1976   
+18          S2_Combined     3      264      54    0.6477     10.4387   
+19          S2_Combined     4      251      67    0.5393     11.0420   
+
+     Test_R2  Test_RMSE  Test_MAE  Test_Bias  
+0    -5.7332    12.6977   11.7169   -11.7169  
+1    -3.4425    28.0042   24.8322   -24.6517  
+2    -4.4822    17.7224   16.0247    16.0247  
+3    -0.0089    10.3047    8.3207    -0.9685  
+4   -12.0331    19.7039   18.9329    18.9329  
+5    -2.5099     9.1677    8.1848     1.7445  
+6    -0.7620    17.6362   14.5179   -13.3572  
+7    -1.9612    13.0251   11.5581    10.5515  
+8    -0.0507    10.5159    9.0089    -4.5740  
+9    -2.8640    10.7287    9.9733     9.9733  
+10 -763.6867   135.3179  131.0383   131.0383  
+11   -3.9783    29.6450   25.4580   -25.4183  
+12   -6.0036    20.0310   18.4077    18.3531  
+13   -0.5031    12.5779   10.2571     0.4877  
+14   -4.4214    12.7082   10.6797    10.6558  
+15 -445.4791   103.3985   99.9344    99.9344  
+16   -2.7918    25.8721   20.5371   -20.3142  
+17   -2.7855    14.7266   13.4099    12.7973  
+18   -0.0756    10.6398    9.1627    -3.0296  
+19   -3.3557    11.3909   10.5078    10.4972  
+
+CELL 2 | OUTPUT 7
+--------------------------------------------------------------------------------
+
+POOLED SPATIAL OUT-OF-FOLD PERFORMANCE
+================================================================================
+
+
+CELL 2 | OUTPUT 8
+--------------------------------------------------------------------------------
+                 Model  Observations  Pooled_OOF_R2  Pooled_OOF_RMSE  \
+0  Naive_Training_Mean           318        -0.5620          20.7172   
+1     S0_Socioeconomic           318         0.3229          13.6399   
+2     S1_Environmental           318        -4.9663          40.4889   
+3          S2_Combined           318        -2.6833          31.8130   
+
+   Pooled_OOF_MAE  Pooled_OOF_Bias  Mean_Fold_R2  Std_Fold_R2  Mean_Fold_RMSE  \
+0         17.7590          -0.6157       -5.1400       4.4019         17.6866   
+1         11.4807          -0.0885       -1.6296       1.1889         12.2147   
+2         25.0060           7.6497     -155.7186     339.8704         42.0560   
+3         19.9875           5.1753      -90.8975     198.2213         33.2056   
+
+   Worst_Fold_RMSE  RMSE_Improvement_vs_Naive_Pct  
+0          28.0042                         0.0000  
+1          17.6362                        34.1613  
+2         135.3179                       -95.4367  
+3         103.3985                       -53.5585  
+
+CELL 2 | OUTPUT 9
+--------------------------------------------------------------------------------
+
+DISTRICT 8 OUT-OF-FOLD PERFORMANCE
+================================================================================
+
+
+CELL 2 | OUTPUT 10
+--------------------------------------------------------------------------------
+                  Model  District  Observations  Actual_Mean  Predicted_Mean  \
+7   Naive_Training_Mean         8            32        49.18         29.3428   
+16     S0_Socioeconomic         8            32        49.18         46.2179   
+25     S1_Environmental         8            32        49.18        120.7401   
+34          S2_Combined         8            32        49.18        104.1601   
+
+          R2      RMSE       MAE     Bias  
+7    -5.0324   23.3729   19.8372 -19.8372  
+16   -0.6350   12.1681    9.9347  -2.9621  
+25 -138.9390  112.5738  100.4277  71.5601  
+34  -81.0290   86.1890   76.1839  54.9801  
+
+CELL 2 | OUTPUT 11
+--------------------------------------------------------------------------------
+
+ENVIRONMENTAL INCREMENTAL PREDICTIVE VALUE
+================================================================================
+
+
+CELL 2 | OUTPUT 12
+--------------------------------------------------------------------------------
+            Metric  Socioeconomic  Combined  Combined_Minus_Socioeconomic
+0    Pooled OOF R2         0.3229   -2.6833                       -3.0062
+1  Pooled OOF RMSE        13.6399   31.8130                       18.1731
+2   Pooled OOF MAE        11.4807   19.9875                        8.5068
+
+CELL 2 | OUTPUT 13
+--------------------------------------------------------------------------------
+
+GENERALIZATION GAP
+================================================================================
+
+
+CELL 2 | OUTPUT 14
+--------------------------------------------------------------------------------
+              Model      R2  Pooled_OOF_R2  R2_Generalization_Gap     RMSE  \
+0  S0_Socioeconomic  0.5519         0.3229                 0.2290  11.0961   
+1  S1_Environmental  0.3191        -4.9663                 5.2854  13.6779   
+2       S2_Combined  0.6055        -2.6833                 3.2888  10.4115   
+
+   Pooled_OOF_RMSE  RMSE_Generalization_Gap  
+0          13.6399                   2.5438  
+1          40.4889                  26.8110  
+2          31.8130                  21.4014  
+
+CELL 2 | OUTPUT 15
+--------------------------------------------------------------------------------
+<Figure size 1600x600 with 2 Axes>
+
+CELL 2 | OUTPUT 16
+--------------------------------------------------------------------------------
+<Figure size 1800x600 with 3 Axes>
+
+CELL 2 | OUTPUT 17
+--------------------------------------------------------------------------------
+<Figure size 1100x1200 with 2 Axes>
+
+CELL 2 | OUTPUT 18
+--------------------------------------------------------------------------------
+<Figure size 1100x500 with 2 Axes>
+
+CELL 2 | OUTPUT 19
+--------------------------------------------------------------------------------
+
+================================================================================
+STEP 20 COMPLETE
+================================================================================
+Original observations preserved: 319
+Matched benchmark observations: 318
+OLS specifications evaluated: 3
+Naive benchmarks evaluated: 1
+Geographic folds: 5
+Spatial model fits: 20
+Out-of-fold predictions: 1272
+Partner reconciliation matches: 3
+Partner reconciliation reviews: 0
+Master dataset modified: No
+Random Forest models trained: 0
+CSV files exported: 10
+Visualizations exported: 4
+Total files exported: 14
+Output directory: /Users/e-money/Documents/MSBA 503 PROJ/Random_Forest_Outputs
+
+
+CELL 3 | OUTPUT 1
+--------------------------------------------------------------------------------
+RANDOM FOREST INITIALIZATION
+================================================================================
+Available observations: 319
+Core specifications: 6
+Spatial folds: 5
+
+BASELINE HYPERPARAMETERS
+n_estimators: 500
+max_depth: 6
+min_samples_leaf: 5
+min_samples_split: 10
+max_features: 1.0
+bootstrap: True
+random_state: 42
+n_jobs: -1
+
+MATCHED RANDOM FOREST SAMPLES
+================================================================================
+
+
+CELL 3 | OUTPUT 2
+--------------------------------------------------------------------------------
+      Comparison_Group  Observations  Specifications  Required_Features  \
+0   Primary_Comparison           318               3                 10   
+1  All_Core_Comparison           314               6                 17   
+
+   District_8_Tracts  Spatial_Folds  
+0                 32              5  
+1                 31              5  
+
+CELL 3 | OUTPUT 3
+--------------------------------------------------------------------------------
+
+================================================================================
+COMPARISON GROUP: Primary_Comparison
+================================================================================
+
+Training S0_Socioeconomic | Features: 5
+  Fold 0 | Train: 297 | Test: 21 | R2: -4.2494 | RMSE: 11.2117
+  Fold 1 | Train: 220 | Test: 98 | R2: -0.9974 | RMSE: 18.7779
+  Fold 2 | Train: 240 | Test: 78 | R2: -2.5331 | RMSE: 14.2272
+  Fold 3 | Train: 264 | Test: 54 | R2: -0.4280 | RMSE: 12.2594
+  Fold 4 | Train: 251 | Test: 67 | R2: -4.8122 | RMSE: 13.1582
+
+Training S1_Environmental | Features: 5
+  Fold 0 | Train: 297 | Test: 21 | R2: -7.2887 | RMSE: 14.0883
+  Fold 1 | Train: 220 | Test: 98 | R2: -2.7335 | RMSE: 25.6724
+  Fold 2 | Train: 240 | Test: 78 | R2: -1.1616 | RMSE: 11.1284
+  Fold 3 | Train: 264 | Test: 54 | R2: -1.8416 | RMSE: 17.2938
+  Fold 4 | Train: 251 | Test: 67 | R2: -1.4885 | RMSE: 8.6099
+
+Training S2_Combined | Features: 10
+  Fold 0 | Train: 297 | Test: 21 | R2: -6.1849 | RMSE: 13.1167
+  Fold 1 | Train: 220 | Test: 98 | R2: -1.3373 | RMSE: 20.3127
+  Fold 2 | Train: 240 | Test: 78 | R2: -1.2431 | RMSE: 11.3362
+  Fold 3 | Train: 264 | Test: 54 | R2: -0.1772 | RMSE: 11.1311
+  Fold 4 | Train: 251 | Test: 67 | R2: -1.8009 | RMSE: 9.1343
+
+================================================================================
+COMPARISON GROUP: All_Core_Comparison
+================================================================================
+
+Training S0_Socioeconomic | Features: 5
+  Fold 0 | Train: 293 | Test: 21 | R2: -4.3999 | RMSE: 11.3712
+  Fold 1 | Train: 218 | Test: 96 | R2: -1.0495 | RMSE: 18.4607
+  Fold 2 | Train: 236 | Test: 78 | R2: -2.3505 | RMSE: 13.8547
+  Fold 3 | Train: 262 | Test: 52 | R2: -0.4583 | RMSE: 12.6020
+  Fold 4 | Train: 247 | Test: 67 | R2: -4.7916 | RMSE: 13.1349
+
+Training S1_Environmental | Features: 5
+  Fold 0 | Train: 293 | Test: 21 | R2: -6.3903 | RMSE: 13.3028
+  Fold 1 | Train: 218 | Test: 96 | R2: -2.9554 | RMSE: 25.6457
+  Fold 2 | Train: 236 | Test: 78 | R2: -1.9162 | RMSE: 12.9256
+  Fold 3 | Train: 262 | Test: 52 | R2: -1.8061 | RMSE: 17.4808
+  Fold 4 | Train: 247 | Test: 67 | R2: -1.2093 | RMSE: 8.1125
+
+Training S2_Combined | Features: 10
+  Fold 0 | Train: 293 | Test: 21 | R2: -6.1143 | RMSE: 13.0520
+  Fold 1 | Train: 218 | Test: 96 | R2: -1.4414 | RMSE: 20.1485
+  Fold 2 | Train: 236 | Test: 78 | R2: -1.6853 | RMSE: 12.4034
+  Fold 3 | Train: 262 | Test: 52 | R2: -0.1447 | RMSE: 11.1649
+  Fold 4 | Train: 247 | Test: 67 | R2: -1.3713 | RMSE: 8.4047
+
+Training S3_Expanded_Environmental | Features: 14
+  Fold 0 | Train: 293 | Test: 21 | R2: -5.5286 | RMSE: 12.5033
+  Fold 1 | Train: 218 | Test: 96 | R2: -1.3295 | RMSE: 19.6813
+  Fold 2 | Train: 236 | Test: 78 | R2: -1.4606 | RMSE: 11.8732
+  Fold 3 | Train: 262 | Test: 52 | R2: -0.1571 | RMSE: 11.2251
+  Fold 4 | Train: 247 | Test: 67 | R2: -1.0410 | RMSE: 7.7974
+
+Training S4_Behavioral_Healthcare | Features: 12
+  Fold 0 | Train: 293 | Test: 21 | R2: -5.3790 | RMSE: 12.3592
+  Fold 1 | Train: 218 | Test: 96 | R2: -1.4393 | RMSE: 20.1397
+  Fold 2 | Train: 236 | Test: 78 | R2: -1.8098 | RMSE: 12.6875
+  Fold 3 | Train: 262 | Test: 52 | R2: -0.0775 | RMSE: 10.8321
+  Fold 4 | Train: 247 | Test: 67 | R2: -1.3491 | RMSE: 8.3653
+
+Training S5_Asthma_Prevalence | Features: 13
+  Fold 0 | Train: 293 | Test: 21 | R2: -5.3919 | RMSE: 12.3717
+  Fold 1 | Train: 218 | Test: 96 | R2: -1.3983 | RMSE: 19.9696
+  Fold 2 | Train: 236 | Test: 78 | R2: -1.7496 | RMSE: 12.5509
+  Fold 3 | Train: 262 | Test: 52 | R2: -0.1012 | RMSE: 10.9506
+  Fold 4 | Train: 247 | Test: 67 | R2: -1.3509 | RMSE: 8.3685
+
+BASELINE TRAINING COMPLETE
+================================================================================
+Model fits: 45
+Elapsed seconds: 11.61
+
+PRIMARY RANDOM FOREST PERFORMANCE
+================================================================================
+
+
+CELL 3 | OUTPUT 4
+--------------------------------------------------------------------------------
+     Comparison_Group             Model  Observations  Predictors  \
+0  Primary_Comparison       S2_Combined           318          10   
+1  Primary_Comparison  S0_Socioeconomic           318           5   
+2  Primary_Comparison  S1_Environmental           318           5   
+
+   Pooled_OOF_R2  Pooled_OOF_RMSE  Pooled_OOF_MAE  Pooled_OOF_Bias  \
+0         0.2406          14.4450         12.0171          -1.2295   
+1         0.1680          15.1200         12.7914          -0.4907   
+2        -0.1391          17.6918         14.0944          -0.9360   
+
+   Mean_Train_R2  Mean_Fold_R2  Mean_Fold_RMSE  Worst_Fold_RMSE  Std_Fold_RMSE  
+0         0.9287       -2.1487         13.0062          20.3127         4.3213  
+1         0.7497       -2.6040         13.9269          18.7779         2.9311  
+2         0.9149       -2.9028         15.3586          25.6724         6.6176  
+
+CELL 3 | OUTPUT 5
+--------------------------------------------------------------------------------
+
+ALL CORE SPECIFICATIONS — MATCHED SAMPLE
+================================================================================
+
+
+CELL 3 | OUTPUT 6
+--------------------------------------------------------------------------------
+      Comparison_Group                      Model  Observations  Predictors  \
+0  All_Core_Comparison  S3_Expanded_Environmental           314          14   
+1  All_Core_Comparison       S5_Asthma_Prevalence           314          13   
+2  All_Core_Comparison   S4_Behavioral_Healthcare           314          12   
+3  All_Core_Comparison                S2_Combined           314          10   
+4  All_Core_Comparison           S0_Socioeconomic           314           5   
+5  All_Core_Comparison           S1_Environmental           314           5   
+
+   Pooled_OOF_R2  Pooled_OOF_RMSE  Pooled_OOF_MAE  Pooled_OOF_Bias  \
+0         0.2788          14.0620         11.3988          -1.3331   
+1         0.2484          14.3558         11.8614          -1.0465   
+2         0.2393          14.4421         11.9600          -1.0814   
+3         0.2362          14.4721         11.9462          -1.1316   
+4         0.1844          14.9545         12.6836          -0.4358   
+5        -0.1637          17.8624         14.2555          -0.6212   
+
+   Mean_Train_R2  Mean_Fold_R2  Mean_Fold_RMSE  Worst_Fold_RMSE  Std_Fold_RMSE  
+0         0.9402       -1.9034         12.6161          19.6813         4.3485  
+1         0.9368       -1.9984         12.8423          19.9696         4.3214  
+2         0.9353       -2.0109         12.8768          20.1397         4.4042  
+3         0.9328       -2.1514         13.0347          20.1485         4.3571  
+4         0.7601       -2.6100         13.8847          18.4607         2.7141  
+5         0.9147       -2.8554         15.4935          25.6457         6.5744  
+
+CELL 3 | OUTPUT 7
+--------------------------------------------------------------------------------
+
+DIRECT OLS VS RANDOM FOREST
+================================================================================
+
+
+CELL 3 | OUTPUT 8
+--------------------------------------------------------------------------------
+              Model  Pooled_OOF_R2_OLS  Pooled_OOF_RMSE_OLS  \
+0  S0_Socioeconomic             0.3229              13.6399   
+1  S1_Environmental            -4.9663              40.4889   
+2       S2_Combined            -2.6833              31.8130   
+
+   Pooled_OOF_MAE_OLS  Pooled_OOF_R2_RF  Pooled_OOF_RMSE_RF  \
+0             11.4807            0.1680             15.1200   
+1             25.0060           -0.1391             17.6918   
+2             19.9875            0.2406             14.4450   
+
+   Pooled_OOF_MAE_RF  R2_Improvement  RMSE_Reduction_Pct  \
+0            12.7914         -0.1549            -10.8513   
+1            14.0944          4.8272             56.3047   
+2            12.0171          2.9240             54.5941   
+
+   RF_Improvement_vs_Naive_Pct  
+0                      27.0169  
+1                      14.6034  
+2                      30.2754  
+
+CELL 3 | OUTPUT 9
+--------------------------------------------------------------------------------
+
+DISTRICT 8 RANDOM FOREST PERFORMANCE
+================================================================================
+
+
+CELL 3 | OUTPUT 10
+--------------------------------------------------------------------------------
+       Comparison_Group                      Model  District  Observations  \
+7   All_Core_Comparison           S0_Socioeconomic         8            31   
+34  All_Core_Comparison  S3_Expanded_Environmental         8            31   
+52  All_Core_Comparison       S5_Asthma_Prevalence         8            31   
+43  All_Core_Comparison   S4_Behavioral_Healthcare         8            31   
+25  All_Core_Comparison                S2_Combined         8            31   
+16  All_Core_Comparison           S1_Environmental         8            31   
+61   Primary_Comparison           S0_Socioeconomic         8            32   
+79   Primary_Comparison                S2_Combined         8            32   
+70   Primary_Comparison           S1_Environmental         8            32   
+
+    Actual_Mean  Predicted_Mean      R2     RMSE      MAE    Bias  
+7       48.7003         47.9768 -1.2318  13.8635  12.4203 -0.7235  
+34      48.7003         47.7076 -2.7617  17.9986  15.5847 -0.9927  
+52      48.7003         47.6817 -2.8795  18.2784  15.9582 -1.0187  
+43      48.7003         47.5813 -2.9174  18.3673  15.9924 -1.1191  
+25      48.7003         48.0764 -3.0414  18.6557  16.4333 -0.6239  
+16      48.7003         45.0244 -5.5843  23.8123  20.0977 -3.6759  
+61      49.1800         47.0619 -1.5787  15.2815  13.2106 -2.1181  
+79      49.1800         47.5013 -3.2402  19.5958  17.2735 -1.6787  
+70      49.1800         45.0534 -5.7095  24.6498  21.2531 -4.1266  
+
+CELL 3 | OUTPUT 11
+--------------------------------------------------------------------------------
+
+FOLD 0 — GEOGRAPHIC GENERALIZATION
+================================================================================
+
+
+CELL 3 | OUTPUT 12
+--------------------------------------------------------------------------------
+              Model  Test_R2_OLS  Test_RMSE_OLS  Test_Bias_OLS  Test_R2_RF  \
+0  S0_Socioeconomic      -2.5099         9.1677         1.7445     -4.2494   
+1  S1_Environmental    -763.6867       135.3179       131.0383     -7.2887   
+2       S2_Combined    -445.4791       103.3985        99.9344     -6.1849   
+
+   Test_RMSE_RF  Test_Bias_RF  RMSE_Reduction_Pct  
+0       11.2117        6.6230            -22.2954  
+1       14.0883       13.0488             89.5888  
+2       13.1167       11.8818             87.3145  
+
+CELL 3 | OUTPUT 13
+--------------------------------------------------------------------------------
+
+ENVIRONMENTAL INCREMENTAL PREDICTIVE VALUE
+================================================================================
+
+
+CELL 3 | OUTPUT 14
+--------------------------------------------------------------------------------
+      Comparison_Group  Observations  Socioeconomic_R2  Combined_R2  \
+0   Primary_Comparison           318            0.1680       0.2406   
+1  All_Core_Comparison           314            0.1844       0.2362   
+
+   R2_Change  Socioeconomic_RMSE  Combined_RMSE  RMSE_Change  \
+0     0.0726             15.1200        14.4450      -0.6751   
+1     0.0518             14.9545        14.4721      -0.4824   
+
+   RMSE_Reduction_Pct  
+0              4.4646  
+1              3.2257  
+
+CELL 3 | OUTPUT 15
+--------------------------------------------------------------------------------
+
+COMBINED MODEL — PRELIMINARY IMPORTANCE
+================================================================================
+
+
+CELL 3 | OUTPUT 16
+--------------------------------------------------------------------------------
+      Comparison_Group        Model  Variable  Mean_Importance  \
+75  Primary_Comparison  S2_Combined        pm           0.4669   
+71  Primary_Comparison  S2_Combined       edu           0.3083   
+69  Primary_Comparison  S2_Combined   RSEIhaz           0.1139   
+74  Primary_Comparison  S2_Combined     ozone           0.0418   
+70  Primary_Comparison  S2_Combined    diesel           0.0204   
+76  Primary_Comparison  S2_Combined       pov           0.0144   
+73  Primary_Comparison  S2_Combined      ling           0.0117   
+72  Primary_Comparison  S2_Combined  housingB           0.0096   
+77  Primary_Comparison  S2_Combined   traffic           0.0079   
+78  Primary_Comparison  S2_Combined     unemp           0.0051   
+
+    Std_Importance  Min_Importance  Max_Importance  
+75          0.2416          0.1874          0.7742  
+71          0.1814          0.1233          0.5551  
+69          0.1186          0.0322          0.3235  
+74          0.0292          0.0124          0.0895  
+70          0.0084          0.0073          0.0274  
+76          0.0065          0.0061          0.0221  
+73          0.0124          0.0048          0.0338  
+72          0.0039          0.0035          0.0133  
+77          0.0061          0.0033          0.0186  
+78          0.0049          0.0018          0.0138  
+
+CELL 3 | OUTPUT 17
+--------------------------------------------------------------------------------
+
+FOLD 0 — PREDICTOR RANGE AUDIT
+================================================================================
+
+
+CELL 3 | OUTPUT 18
+--------------------------------------------------------------------------------
+      Comparison_Group        Model  Fold  Variable  Train_Min  Train_Max  \
+51  Primary_Comparison  S2_Combined     0        pm     7.4066     9.5993   
+54  Primary_Comparison  S2_Combined     0   RSEIhaz    14.1330  5199.9497   
+53  Primary_Comparison  S2_Combined     0   traffic    29.4110  3624.9340   
+56  Primary_Comparison  S2_Combined     0      ling     0.0000    31.4056   
+50  Primary_Comparison  S2_Combined     0     ozone     0.0390     0.0497   
+52  Primary_Comparison  S2_Combined     0    diesel     0.0065     3.4389   
+55  Primary_Comparison  S2_Combined     0       edu     0.0000    58.9766   
+57  Primary_Comparison  S2_Combined     0       pov     0.0000   100.0000   
+58  Primary_Comparison  S2_Combined     0     unemp     0.0000    25.0731   
+59  Primary_Comparison  S2_Combined     0  housingB     0.0000   100.0000   
+
+     Test_Min   Test_Max  Below_Training_Range  Above_Training_Range  \
+51     9.8349    13.9666                     0                    21   
+54  4225.2731  9026.7533                     0                    18   
+53    62.5320  6136.4710                     0                     2   
+56     3.1868    35.9473                     0                     2   
+50     0.0404     0.0450                     0                     0   
+52     0.0384     0.7221                     0                     0   
+55     5.9862    41.9850                     0                     0   
+57    10.2829    46.2149                     0                     0   
+58     1.2406    19.0339                     0                     0   
+59     1.4925    39.4273                     0                     0   
+
+    Outside_Training_Range  Outside_Range_Pct  
+51                      21           100.0000  
+54                      18            85.7143  
+53                       2             9.5238  
+56                       2             9.5238  
+50                       0             0.0000  
+52                       0             0.0000  
+55                       0             0.0000  
+57                       0             0.0000  
+58                       0             0.0000  
+59                       0             0.0000  
+
+CELL 3 | OUTPUT 19
+--------------------------------------------------------------------------------
+<Figure size 1600x600 with 2 Axes>
+
+CELL 3 | OUTPUT 20
+--------------------------------------------------------------------------------
+<Figure size 1600x700 with 2 Axes>
+
+CELL 3 | OUTPUT 21
+--------------------------------------------------------------------------------
+<Figure size 1200x600 with 2 Axes>
+
+CELL 3 | OUTPUT 22
+--------------------------------------------------------------------------------
+<Figure size 1800x600 with 3 Axes>
+
+CELL 3 | OUTPUT 23
+--------------------------------------------------------------------------------
+<Figure size 1000x700 with 1 Axes>
+
+CELL 3 | OUTPUT 24
+--------------------------------------------------------------------------------
+<Figure size 1800x1100 with 4 Axes>
+
+CELL 3 | OUTPUT 25
+--------------------------------------------------------------------------------
+
+================================================================================
+STEP 21 COMPLETE
+================================================================================
+Original observations preserved: 319
+Primary comparison observations: 318
+All-core comparison observations: 314
+Unique core specifications: 6
+Comparison-specific model evaluations: 9
+Random Forest fits: 45
+Trees trained: 22500
+Spatial validation folds: 5
+OOF predictions: 2838
+Hyperparameter optimization: Not started
+Master dataset modified: No
+
+BEST PRIMARY BASELINE RF:
+
+
+CELL 3 | OUTPUT 26
+--------------------------------------------------------------------------------
+     Comparison_Group        Model  Observations  Predictors  Pooled_OOF_R2  \
+0  Primary_Comparison  S2_Combined           318          10         0.2406   
+
+   Pooled_OOF_RMSE  Pooled_OOF_MAE  Pooled_OOF_Bias  Mean_Train_R2  \
+0           14.445         12.0171          -1.2295         0.9287   
+
+   Mean_Fold_R2  Mean_Fold_RMSE  Worst_Fold_RMSE  Std_Fold_RMSE  
+0       -2.1487         13.0062          20.3127         4.3213  
+
+CELL 3 | OUTPUT 27
+--------------------------------------------------------------------------------
+
+BEST ALL-CORE BASELINE RF:
+
+
+CELL 3 | OUTPUT 28
+--------------------------------------------------------------------------------
+      Comparison_Group                      Model  Observations  Predictors  \
+0  All_Core_Comparison  S3_Expanded_Environmental           314          14   
+
+   Pooled_OOF_R2  Pooled_OOF_RMSE  Pooled_OOF_MAE  Pooled_OOF_Bias  \
+0         0.2788           14.062         11.3988          -1.3331   
+
+   Mean_Train_R2  Mean_Fold_R2  Mean_Fold_RMSE  Worst_Fold_RMSE  Std_Fold_RMSE  
+0         0.9402       -1.9034         12.6161          19.6813         4.3485  
+
+CELL 3 | OUTPUT 29
+--------------------------------------------------------------------------------
+CSV files exported: 14
+JSON manifests exported: 1
+Visualizations exported: 6
+Total files exported: 21
+Output directory: /Users/e-money/Documents/MSBA 503 PROJ/Random_Forest_Outputs
+
+
+CELL 4 | OUTPUT 1
+--------------------------------------------------------------------------------
+NESTED SPATIAL OPTIMIZATION
+================================================================================
+Candidate combinations: 48
+Outer folds: 5
+Inner folds: 4
+Comparison-specific models: 9
+Total planned model fits: 8685
+
+================================================================================
+COMPARISON GROUP: Primary_Comparison
+================================================================================
+
+Optimizing: S0_Socioeconomic
+  Fold 0 | Depth: 3 | Leaf: 3 | Features: 1.0 | Inner RMSE: 16.1820 | Outer RMSE: 11.1924
+  Fold 1 | Depth: 3 | Leaf: 3 | Features: 1.0 | Inner RMSE: 11.1383 | Outer RMSE: 18.9587
+  Fold 2 | Depth: 3 | Leaf: 3 | Features: 1.0 | Inner RMSE: 15.8097 | Outer RMSE: 13.4914
+  Fold 3 | Depth: 3 | Leaf: 10 | Features: 1.0 | Inner RMSE: 15.6813 | Outer RMSE: 12.1154
+  Fold 4 | Depth: 3 | Leaf: 15 | Features: 1.0 | Inner RMSE: 15.8790 | Outer RMSE: 12.2992
+
+Optimizing: S1_Environmental
+  Fold 0 | Depth: 8 | Leaf: 10 | Features: 0.5 | Inner RMSE: 17.7744 | Outer RMSE: 10.6422
+  Fold 1 | Depth: None | Leaf: 5 | Features: 0.75 | Inner RMSE: 10.4568 | Outer RMSE: 25.2472
+  Fold 2 | Depth: 3 | Leaf: 15 | Features: 0.5 | Inner RMSE: 17.7941 | Outer RMSE: 13.7743
+  Fold 3 | Depth: 5 | Leaf: 15 | Features: 1.0 | Inner RMSE: 14.3267 | Outer RMSE: 18.1803
+  Fold 4 | Depth: 8 | Leaf: 15 | Features: 0.5 | Inner RMSE: 18.7171 | Outer RMSE: 7.0414
+
+Optimizing: S2_Combined
+  Fold 0 | Depth: 5 | Leaf: 3 | Features: 0.5 | Inner RMSE: 15.4709 | Outer RMSE: 12.7077
+  Fold 1 | Depth: 8 | Leaf: 3 | Features: 0.5 | Inner RMSE: 9.8737 | Outer RMSE: 20.1691
+  Fold 2 | Depth: None | Leaf: 3 | Features: 1.0 | Inner RMSE: 15.1521 | Outer RMSE: 11.5565
+  Fold 3 | Depth: 5 | Leaf: 15 | Features: 1.0 | Inner RMSE: 13.8258 | Outer RMSE: 12.0933
+  Fold 4 | Depth: 5 | Leaf: 3 | Features: 0.5 | Inner RMSE: 16.2490 | Outer RMSE: 7.2112
+
+================================================================================
+COMPARISON GROUP: All_Core_Comparison
+================================================================================
+
+Optimizing: S0_Socioeconomic
+  Fold 0 | Depth: 3 | Leaf: 3 | Features: 1.0 | Inner RMSE: 16.1431 | Outer RMSE: 11.1514
+  Fold 1 | Depth: 3 | Leaf: 3 | Features: 1.0 | Inner RMSE: 11.1695 | Outer RMSE: 18.7139
+  Fold 2 | Depth: 3 | Leaf: 3 | Features: 1.0 | Inner RMSE: 15.9990 | Outer RMSE: 13.1874
+  Fold 3 | Depth: 3 | Leaf: 10 | Features: 1.0 | Inner RMSE: 15.2261 | Outer RMSE: 12.5849
+  Fold 4 | Depth: 3 | Leaf: 15 | Features: 1.0 | Inner RMSE: 15.8580 | Outer RMSE: 12.3942
+
+Optimizing: S1_Environmental
+  Fold 0 | Depth: 5 | Leaf: 5 | Features: 0.5 | Inner RMSE: 17.9224 | Outer RMSE: 10.6678
+  Fold 1 | Depth: None | Leaf: 5 | Features: 0.75 | Inner RMSE: 10.5154 | Outer RMSE: 25.1374
+  Fold 2 | Depth: 5 | Leaf: 15 | Features: 0.5 | Inner RMSE: 18.1678 | Outer RMSE: 14.3474
+  Fold 3 | Depth: 5 | Leaf: 15 | Features: 1.0 | Inner RMSE: 15.1173 | Outer RMSE: 18.2880
+  Fold 4 | Depth: 5 | Leaf: 15 | Features: 0.5 | Inner RMSE: 19.0361 | Outer RMSE: 7.1184
+
+Optimizing: S2_Combined
+  Fold 0 | Depth: 5 | Leaf: 5 | Features: 0.5 | Inner RMSE: 15.4931 | Outer RMSE: 12.7200
+  Fold 1 | Depth: 8 | Leaf: 3 | Features: 0.5 | Inner RMSE: 9.9283 | Outer RMSE: 19.7974
+  Fold 2 | Depth: None | Leaf: 3 | Features: 1.0 | Inner RMSE: 15.0676 | Outer RMSE: 12.5603
+  Fold 3 | Depth: 5 | Leaf: 15 | Features: 1.0 | Inner RMSE: 14.1003 | Outer RMSE: 12.0921
+  Fold 4 | Depth: 5 | Leaf: 3 | Features: 0.5 | Inner RMSE: 16.5897 | Outer RMSE: 7.1251
+
+Optimizing: S3_Expanded_Environmental
+  Fold 0 | Depth: 8 | Leaf: 3 | Features: 0.5 | Inner RMSE: 14.9022 | Outer RMSE: 11.7590
+  Fold 1 | Depth: 8 | Leaf: 3 | Features: 0.5 | Inner RMSE: 10.0811 | Outer RMSE: 19.1901
+  Fold 2 | Depth: None | Leaf: 3 | Features: 0.75 | Inner RMSE: 14.5079 | Outer RMSE: 11.6783
+  Fold 3 | Depth: 5 | Leaf: 15 | Features: 1.0 | Inner RMSE: 14.0218 | Outer RMSE: 11.8515
+  Fold 4 | Depth: 5 | Leaf: 5 | Features: 0.5 | Inner RMSE: 15.9613 | Outer RMSE: 6.5525
+
+Optimizing: S4_Behavioral_Healthcare
+  Fold 0 | Depth: 5 | Leaf: 5 | Features: 0.5 | Inner RMSE: 15.4738 | Outer RMSE: 11.3912
+  Fold 1 | Depth: None | Leaf: 3 | Features: 0.5 | Inner RMSE: 9.6572 | Outer RMSE: 20.1485
+  Fold 2 | Depth: 8 | Leaf: 3 | Features: 1.0 | Inner RMSE: 14.3081 | Outer RMSE: 12.8439
+  Fold 3 | Depth: 5 | Leaf: 15 | Features: 1.0 | Inner RMSE: 14.0416 | Outer RMSE: 11.8720
+  Fold 4 | Depth: None | Leaf: 3 | Features: 0.5 | Inner RMSE: 16.2925 | Outer RMSE: 7.1828
+
+Optimizing: S5_Asthma_Prevalence
+  Fold 0 | Depth: None | Leaf: 5 | Features: 0.5 | Inner RMSE: 15.4000 | Outer RMSE: 11.3754
+  Fold 1 | Depth: 8 | Leaf: 3 | Features: 0.5 | Inner RMSE: 9.7980 | Outer RMSE: 19.4394
+  Fold 2 | Depth: None | Leaf: 3 | Features: 1.0 | Inner RMSE: 14.1161 | Outer RMSE: 12.7007
+  Fold 3 | Depth: 5 | Leaf: 15 | Features: 1.0 | Inner RMSE: 14.1504 | Outer RMSE: 11.8739
+  Fold 4 | Depth: 8 | Leaf: 5 | Features: 0.75 | Inner RMSE: 16.3538 | Outer RMSE: 7.5665
+
+OPTIMIZATION COMPLETE
+================================================================================
+Candidate evaluations: 2160
+Final outer model fits: 45
+Elapsed minutes: 9.85
+
+TUNED PRIMARY SPECIFICATIONS
+
+
+CELL 4 | OUTPUT 2
+--------------------------------------------------------------------------------
+     Comparison_Group             Model  Observations  Predictors  \
+8  Primary_Comparison       S2_Combined           318          10   
+6  Primary_Comparison  S0_Socioeconomic           318           5   
+7  Primary_Comparison  S1_Environmental           318           5   
+
+   Pooled_OOF_R2  Pooled_OOF_RMSE  Pooled_OOF_MAE  Pooled_OOF_Bias  \
+8         0.2555          14.3030         11.7632          -1.3256   
+6         0.1976          14.8487         12.5653          -0.8515   
+7        -0.1538          17.8053         14.2796          -1.0319   
+
+   Mean_Train_R2  Mean_Fold_R2  Mean_Fold_RMSE  Worst_Fold_RMSE  
+8         0.9246       -1.9029         12.7476          20.1691  
+6         0.6494       -2.3835         13.6114          18.9587  
+7         0.8087       -2.2914         14.9771          25.2472  
+
+CELL 4 | OUTPUT 3
+--------------------------------------------------------------------------------
+
+TUNED ALL-CORE SPECIFICATIONS
+
+
+CELL 4 | OUTPUT 4
+--------------------------------------------------------------------------------
+      Comparison_Group                      Model  Observations  Predictors  \
+3  All_Core_Comparison  S3_Expanded_Environmental           314          14   
+5  All_Core_Comparison       S5_Asthma_Prevalence           314          13   
+2  All_Core_Comparison                S2_Combined           314          10   
+4  All_Core_Comparison   S4_Behavioral_Healthcare           314          12   
+0  All_Core_Comparison           S0_Socioeconomic           314           5   
+1  All_Core_Comparison           S1_Environmental           314           5   
+
+   Pooled_OOF_R2  Pooled_OOF_RMSE  Pooled_OOF_MAE  Pooled_OOF_Bias  \
+3         0.3139          13.7163         11.2051          -1.0990   
+5         0.2712          14.1358         11.6601          -0.7818   
+2         0.2528          14.3138         11.8141          -0.9952   
+4         0.2410          14.4265         11.8999          -1.0140   
+0         0.2064          14.7511         12.5241          -0.7506   
+1        -0.1603          17.8363         14.3785          -0.7017   
+
+   Mean_Train_R2  Mean_Fold_R2  Mean_Fold_RMSE  Worst_Fold_RMSE  
+3         0.9375       -1.6202         12.2063          19.1901  
+5         0.9324       -1.7417         12.5912          19.4394  
+2         0.9262       -1.9829         12.8590          19.7974  
+4         0.9343       -1.7532         12.6877          20.1485  
+0         0.6617       -2.3892         13.6064          18.7139  
+1         0.8254       -2.3836         15.1118          25.1374  
+
+CELL 4 | OUTPUT 5
+--------------------------------------------------------------------------------
+
+BASELINE VS TUNED RANDOM FOREST
+================================================================================
+
+
+CELL 4 | OUTPUT 6
+--------------------------------------------------------------------------------
+      Comparison_Group                      Model  Pooled_OOF_R2_Baseline  \
+0  All_Core_Comparison           S0_Socioeconomic                  0.1844   
+1  All_Core_Comparison           S1_Environmental                 -0.1637   
+2  All_Core_Comparison                S2_Combined                  0.2362   
+3  All_Core_Comparison  S3_Expanded_Environmental                  0.2788   
+4  All_Core_Comparison   S4_Behavioral_Healthcare                  0.2393   
+5  All_Core_Comparison       S5_Asthma_Prevalence                  0.2484   
+6   Primary_Comparison           S0_Socioeconomic                  0.1680   
+7   Primary_Comparison           S1_Environmental                 -0.1391   
+8   Primary_Comparison                S2_Combined                  0.2406   
+
+   Pooled_OOF_R2_Tuned  Pooled_OOF_RMSE_Baseline  Pooled_OOF_RMSE_Tuned  \
+0               0.2064                   14.9545                14.7511   
+1              -0.1603                   17.8624                17.8363   
+2               0.2528                   14.4721                14.3138   
+3               0.3139                   14.0620                13.7163   
+4               0.2410                   14.4421                14.4265   
+5               0.2712                   14.3558                14.1358   
+6               0.1976                   15.1200                14.8487   
+7              -0.1538                   17.6918                17.8053   
+8               0.2555                   14.4450                14.3030   
+
+   RMSE_Reduction_Pct  Train_R2_Change  
+0              1.3601          -0.0984  
+1              0.1464          -0.0893  
+2              1.0937          -0.0067  
+3              2.4584          -0.0027  
+4              0.1081          -0.0010  
+5              1.5325          -0.0044  
+6              1.7945          -0.1003  
+7             -0.6415          -0.1062  
+8              0.9825          -0.0041  
+
+CELL 4 | OUTPUT 7
+--------------------------------------------------------------------------------
+
+OLS VS BASELINE RF VS TUNED RF
+================================================================================
+
+
+CELL 4 | OUTPUT 8
+--------------------------------------------------------------------------------
+              Model  Pooled_OOF_R2_OLS  Pooled_OOF_R2_RF  \
+0  S0_Socioeconomic             0.3229            0.1680   
+1  S1_Environmental            -4.9663           -0.1391   
+2       S2_Combined            -2.6833            0.2406   
+
+   Pooled_OOF_R2_Tuned_RF  Pooled_OOF_RMSE_OLS  Pooled_OOF_RMSE_RF  \
+0                  0.1976              13.6399             15.1200   
+1                 -0.1538              40.4889             17.6918   
+2                  0.2555              31.8130             14.4450   
+
+   Pooled_OOF_RMSE_Tuned_RF  Tuned_RF_RMSE_Reduction_vs_OLS_Pct  
+0                   14.8487                             -8.8621  
+1                   17.8053                             56.0244  
+2                   14.3030                             55.0402  
+
+CELL 4 | OUTPUT 9
+--------------------------------------------------------------------------------
+
+DISTRICT 8 — TUNED PERFORMANCE
+
+
+CELL 4 | OUTPUT 10
+--------------------------------------------------------------------------------
+      Comparison_Group                      Model  Observations  Actual_Mean  \
+0  All_Core_Comparison           S0_Socioeconomic            31      48.7003   
+1  All_Core_Comparison           S1_Environmental            31      48.7003   
+2  All_Core_Comparison                S2_Combined            31      48.7003   
+3  All_Core_Comparison  S3_Expanded_Environmental            31      48.7003   
+4  All_Core_Comparison   S4_Behavioral_Healthcare            31      48.7003   
+5  All_Core_Comparison       S5_Asthma_Prevalence            31      48.7003   
+6   Primary_Comparison           S0_Socioeconomic            32      49.1800   
+7   Primary_Comparison           S1_Environmental            32      49.1800   
+8   Primary_Comparison                S2_Combined            32      49.1800   
+
+   Predicted_Mean      R2     RMSE      MAE    Bias  
+0         48.0467 -1.1845  13.7157  12.2533 -0.6536  
+1         43.1748 -4.7832  22.3167  17.8765 -5.5255  
+2         48.1210 -2.7369  17.9391  15.7273 -0.5793  
+3         47.8432 -2.3127  16.8902  14.6680 -0.8571  
+4         46.9705 -2.6152  17.6447  15.0867 -1.7298  
+5         47.4728 -2.3484  16.9811  14.6051 -1.2275  
+6         47.0803 -1.5717  15.2607  13.1652 -2.0997  
+7         42.6430 -4.8901  23.0956  18.5591 -6.5370  
+8         47.3770 -3.0061  19.0470  16.5831 -1.8030  
+
+CELL 4 | OUTPUT 11
+--------------------------------------------------------------------------------
+
+SELECTED HYPERPARAMETERS BY OUTER FOLD
+
+
+CELL 4 | OUTPUT 12
+--------------------------------------------------------------------------------
+       Comparison_Group                      Model  Outer_Fold  Candidate_ID  \
+0    Primary_Comparison           S0_Socioeconomic           0             8   
+1    Primary_Comparison           S0_Socioeconomic           1             8   
+2    Primary_Comparison           S0_Socioeconomic           2             8   
+3    Primary_Comparison           S0_Socioeconomic           3            10   
+4    Primary_Comparison           S0_Socioeconomic           4            11   
+5    Primary_Comparison           S1_Environmental           0            26   
+6    Primary_Comparison           S1_Environmental           1            41   
+7    Primary_Comparison           S1_Environmental           2             3   
+8    Primary_Comparison           S1_Environmental           3            23   
+9    Primary_Comparison           S1_Environmental           4            27   
+10   Primary_Comparison                S2_Combined           0            12   
+11   Primary_Comparison                S2_Combined           1            24   
+12   Primary_Comparison                S2_Combined           2            44   
+13   Primary_Comparison                S2_Combined           3            23   
+14   Primary_Comparison                S2_Combined           4            12   
+15  All_Core_Comparison           S0_Socioeconomic           0             8   
+16  All_Core_Comparison           S0_Socioeconomic           1             8   
+17  All_Core_Comparison           S0_Socioeconomic           2             8   
+18  All_Core_Comparison           S0_Socioeconomic           3            10   
+19  All_Core_Comparison           S0_Socioeconomic           4            11   
+20  All_Core_Comparison           S1_Environmental           0            13   
+21  All_Core_Comparison           S1_Environmental           1            41   
+22  All_Core_Comparison           S1_Environmental           2            15   
+23  All_Core_Comparison           S1_Environmental           3            23   
+24  All_Core_Comparison           S1_Environmental           4            15   
+25  All_Core_Comparison                S2_Combined           0            13   
+26  All_Core_Comparison                S2_Combined           1            24   
+27  All_Core_Comparison                S2_Combined           2            44   
+28  All_Core_Comparison                S2_Combined           3            23   
+29  All_Core_Comparison                S2_Combined           4            12   
+30  All_Core_Comparison  S3_Expanded_Environmental           0            24   
+31  All_Core_Comparison  S3_Expanded_Environmental           1            24   
+32  All_Core_Comparison  S3_Expanded_Environmental           2            40   
+33  All_Core_Comparison  S3_Expanded_Environmental           3            23   
+34  All_Core_Comparison  S3_Expanded_Environmental           4            13   
+35  All_Core_Comparison   S4_Behavioral_Healthcare           0            13   
+36  All_Core_Comparison   S4_Behavioral_Healthcare           1            36   
+37  All_Core_Comparison   S4_Behavioral_Healthcare           2            32   
+38  All_Core_Comparison   S4_Behavioral_Healthcare           3            23   
+39  All_Core_Comparison   S4_Behavioral_Healthcare           4            36   
+40  All_Core_Comparison       S5_Asthma_Prevalence           0            37   
+41  All_Core_Comparison       S5_Asthma_Prevalence           1            24   
+42  All_Core_Comparison       S5_Asthma_Prevalence           2            44   
+43  All_Core_Comparison       S5_Asthma_Prevalence           3            23   
+44  All_Core_Comparison       S5_Asthma_Prevalence           4            29   
+
+    Max_Depth  Min_Samples_Leaf  Max_Features  Best_Inner_RMSE  Best_Inner_R2  
+0         3.0                 3          1.00          16.1820         0.0761  
+1         3.0                 3          1.00          11.1383         0.0547  
+2         3.0                 3          1.00          15.8097         0.1151  
+3         3.0                10          1.00          15.6813         0.2049  
+4         3.0                15          1.00          15.8790         0.0472  
+5         8.0                10          0.50          17.7744        -0.1146  
+6         NaN                 5          0.75          10.4568         0.1669  
+7         3.0                15          0.50          17.7941        -0.1210  
+8         5.0                15          1.00          14.3267         0.3364  
+9         8.0                15          0.50          18.7171        -0.3238  
+10        5.0                 3          0.50          15.4709         0.1555  
+11        8.0                 3          0.50           9.8737         0.2572  
+12        NaN                 3          1.00          15.1521         0.1872  
+13        5.0                15          1.00          13.8258         0.3819  
+14        5.0                 3          0.50          16.2490         0.0023  
+15        3.0                 3          1.00          16.1431         0.0787  
+16        3.0                 3          1.00          11.1695         0.0563  
+17        3.0                 3          1.00          15.9990         0.0920  
+18        3.0                10          1.00          15.2261         0.2443  
+19        3.0                15          1.00          15.8580         0.0468  
+20        5.0                 5          0.50          17.9224        -0.1355  
+21        NaN                 5          0.75          10.5154         0.1636  
+22        5.0                15          0.50          18.1678        -0.1708  
+23        5.0                15          1.00          15.1173         0.2551  
+24        5.0                15          0.50          19.0361        -0.3735  
+25        5.0                 5          0.50          15.4931         0.1514  
+26        8.0                 3          0.50           9.9283         0.2544  
+27        NaN                 3          1.00          15.0676         0.1947  
+28        5.0                15          1.00          14.1003         0.3519  
+29        5.0                 3          0.50          16.5897        -0.0432  
+30        8.0                 3          0.50          14.9022         0.2149  
+31        8.0                 3          0.50          10.0811         0.2312  
+32        NaN                 3          0.75          14.5079         0.2534  
+33        5.0                15          1.00          14.0218         0.3591  
+34        5.0                 5          0.50          15.9613         0.0343  
+35        5.0                 5          0.50          15.4738         0.1536  
+36        NaN                 3          0.50           9.6572         0.2945  
+37        8.0                 3          1.00          14.3081         0.2738  
+38        5.0                15          1.00          14.0416         0.3573  
+39        NaN                 3          0.50          16.2925        -0.0062  
+40        NaN                 5          0.50          15.4000         0.1616  
+41        8.0                 3          0.50           9.7980         0.2738  
+42        NaN                 3          1.00          14.1161         0.2932  
+43        5.0                15          1.00          14.1504         0.3473  
+44        8.0                 5          0.75          16.3538        -0.0137  
+
+CELL 4 | OUTPUT 13
+--------------------------------------------------------------------------------
+
+HYPERPARAMETER SELECTION FREQUENCY
+
+
+CELL 4 | OUTPUT 14
+--------------------------------------------------------------------------------
+       Comparison_Group                      Model Max_Depth_Label  \
+0   All_Core_Comparison           S0_Socioeconomic             3.0   
+1   All_Core_Comparison           S0_Socioeconomic             3.0   
+2   All_Core_Comparison           S0_Socioeconomic             3.0   
+4   All_Core_Comparison           S1_Environmental             5.0   
+3   All_Core_Comparison           S1_Environmental             5.0   
+5   All_Core_Comparison           S1_Environmental             5.0   
+6   All_Core_Comparison           S1_Environmental            None   
+7   All_Core_Comparison                S2_Combined             5.0   
+8   All_Core_Comparison                S2_Combined             5.0   
+9   All_Core_Comparison                S2_Combined             5.0   
+10  All_Core_Comparison                S2_Combined             8.0   
+11  All_Core_Comparison                S2_Combined            None   
+14  All_Core_Comparison  S3_Expanded_Environmental             8.0   
+12  All_Core_Comparison  S3_Expanded_Environmental             5.0   
+13  All_Core_Comparison  S3_Expanded_Environmental             5.0   
+15  All_Core_Comparison  S3_Expanded_Environmental            None   
+19  All_Core_Comparison   S4_Behavioral_Healthcare            None   
+16  All_Core_Comparison   S4_Behavioral_Healthcare             5.0   
+17  All_Core_Comparison   S4_Behavioral_Healthcare             5.0   
+18  All_Core_Comparison   S4_Behavioral_Healthcare             8.0   
+20  All_Core_Comparison       S5_Asthma_Prevalence             5.0   
+21  All_Core_Comparison       S5_Asthma_Prevalence             8.0   
+22  All_Core_Comparison       S5_Asthma_Prevalence             8.0   
+23  All_Core_Comparison       S5_Asthma_Prevalence            None   
+24  All_Core_Comparison       S5_Asthma_Prevalence            None   
+25   Primary_Comparison           S0_Socioeconomic             3.0   
+26   Primary_Comparison           S0_Socioeconomic             3.0   
+27   Primary_Comparison           S0_Socioeconomic             3.0   
+28   Primary_Comparison           S1_Environmental             3.0   
+29   Primary_Comparison           S1_Environmental             5.0   
+30   Primary_Comparison           S1_Environmental             8.0   
+31   Primary_Comparison           S1_Environmental             8.0   
+32   Primary_Comparison           S1_Environmental            None   
+33   Primary_Comparison                S2_Combined             5.0   
+34   Primary_Comparison                S2_Combined             5.0   
+35   Primary_Comparison                S2_Combined             8.0   
+36   Primary_Comparison                S2_Combined            None   
+
+    Min_Samples_Leaf  Max_Features  Selection_Count  
+0                  3          1.00                3  
+1                 10          1.00                1  
+2                 15          1.00                1  
+4                 15          0.50                2  
+3                  5          0.50                1  
+5                 15          1.00                1  
+6                  5          0.75                1  
+7                  3          0.50                1  
+8                  5          0.50                1  
+9                 15          1.00                1  
+10                 3          0.50                1  
+11                 3          1.00                1  
+14                 3          0.50                2  
+12                 5          0.50                1  
+13                15          1.00                1  
+15                 3          0.75                1  
+19                 3          0.50                2  
+16                 5          0.50                1  
+17                15          1.00                1  
+18                 3          1.00                1  
+20                15          1.00                1  
+21                 3          0.50                1  
+22                 5          0.75                1  
+23                 3          1.00                1  
+24                 5          0.50                1  
+25                 3          1.00                3  
+26                10          1.00                1  
+27                15          1.00                1  
+28                15          0.50                1  
+29                15          1.00                1  
+30                10          0.50                1  
+31                15          0.50                1  
+32                 5          0.75                1  
+33                 3          0.50                2  
+34                15          1.00                1  
+35                 3          0.50                1  
+36                 3          1.00                1  
+
+CELL 4 | OUTPUT 15
+--------------------------------------------------------------------------------
+
+TUNED ENVIRONMENTAL INCREMENTAL VALUE
+
+
+CELL 4 | OUTPUT 16
+--------------------------------------------------------------------------------
+      Comparison_Group  Socioeconomic_R2  Combined_R2  R2_Change  \
+0   Primary_Comparison            0.1976       0.2555     0.0579   
+1  All_Core_Comparison            0.2064       0.2528     0.0463   
+
+   Socioeconomic_RMSE  Combined_RMSE  RMSE_Reduction_Pct  
+0             14.8487        14.3030              3.6748  
+1             14.7511        14.3138              2.9642  
+
+CELL 4 | OUTPUT 17
+--------------------------------------------------------------------------------
+<Figure size 1600x600 with 2 Axes>
+
+CELL 4 | OUTPUT 18
+--------------------------------------------------------------------------------
+<Figure size 1200x700 with 1 Axes>
+
+CELL 4 | OUTPUT 19
+--------------------------------------------------------------------------------
+<Figure size 1200x600 with 2 Axes>
+
+CELL 4 | OUTPUT 20
+--------------------------------------------------------------------------------
+
+================================================================================
+STEP 22 COMPLETE
+================================================================================
+Original observations preserved: 319
+Hyperparameter candidates: 48
+Candidate evaluations: 2160
+Inner model fits: 8640
+Final outer model fits: 45
+Total model fits: 8685
+OOF predictions: 2838
+Elapsed minutes: 9.85
+Master dataset modified: No
+Outer test used for hyperparameter selection: No
+
+BEST TUNED PRIMARY RF:
+
+
+CELL 4 | OUTPUT 21
+--------------------------------------------------------------------------------
+     Comparison_Group        Model  Observations  Predictors  Pooled_OOF_R2  \
+8  Primary_Comparison  S2_Combined           318          10         0.2555   
+
+   Pooled_OOF_RMSE  Pooled_OOF_MAE  Pooled_OOF_Bias  Mean_Train_R2  \
+8           14.303         11.7632          -1.3256         0.9246   
+
+   Mean_Fold_R2  Mean_Fold_RMSE  Worst_Fold_RMSE  
+8       -1.9029         12.7476          20.1691  
+
+CELL 4 | OUTPUT 22
+--------------------------------------------------------------------------------
+
+BEST TUNED ALL-CORE RF:
+
+
+CELL 4 | OUTPUT 23
+--------------------------------------------------------------------------------
+      Comparison_Group                      Model  Observations  Predictors  \
+3  All_Core_Comparison  S3_Expanded_Environmental           314          14   
+
+   Pooled_OOF_R2  Pooled_OOF_RMSE  Pooled_OOF_MAE  Pooled_OOF_Bias  \
+3         0.3139          13.7163         11.2051           -1.099   
+
+   Mean_Train_R2  Mean_Fold_R2  Mean_Fold_RMSE  Worst_Fold_RMSE  
+3         0.9375       -1.6202         12.2063          19.1901  
+
+CELL 4 | OUTPUT 24
+--------------------------------------------------------------------------------
+CSV files exported: 13
+Visualizations exported: 3
+JSON manifests exported: 1
+Serialized model archives exported: 1
+Total files exported: 18
+Output directory: /Users/e-money/Documents/MSBA 503 PROJ/Random_Forest_Outputs
+
+
+CELL 5 | OUTPUT 1
+--------------------------------------------------------------------------------
+Collecting shap
+  Downloading shap-0.54.1-cp312-abi3-macosx_11_0_arm64.whl.metadata (23 kB)
+Requirement already satisfied: numpy>=2 in /opt/anaconda3/lib/python3.14/site-packages (from shap) (2.5.4)
+Requirement already satisfied: scipy in /opt/anaconda3/lib/python3.14/site-packages (from shap) (1.18.0)
+Requirement already satisfied: scikit-learn in /opt/anaconda3/lib/python3.14/site-packages (from shap) (1.9.0)
+Requirement already satisfied: pandas in /opt/anaconda3/lib/python3.14/site-packages (from shap) (2.3.3)
+Requirement already satisfied: tqdm>=4.27.0 in /opt/anaconda3/lib/python3.14/site-packages (from shap) (4.68.2)
+Requirement already satisfied: packaging>20.9 in /opt/anaconda3/lib/python3.14/site-packages (from shap) (26.0)
+Collecting slicer==0.0.8 (from shap)
+  Downloading slicer-0.0.8-py3-none-any.whl.metadata (4.0 kB)
+Requirement already satisfied: cloudpickle in /opt/anaconda3/lib/python3.14/site-packages (from shap) (3.1.2)
+Requirement already satisfied: python-dateutil>=2.8.2 in /opt/anaconda3/lib/python3.14/site-packages (from pandas->shap) (2.9.0.post0)
+Requirement already satisfied: pytz>=2020.1 in /opt/anaconda3/lib/python3.14/site-packages (from pandas->shap) (2026.2)
+Requirement already satisfied: tzdata>=2022.7 in /opt/anaconda3/lib/python3.14/site-packages (from pandas->shap) (2026.2)
+Requirement already satisfied: six>=1.5 in /opt/anaconda3/lib/python3.14/site-packages (from python-dateutil>=2.8.2->pandas->shap) (1.17.0)
+Requirement already satisfied: joblib>=1.4.0 in /opt/anaconda3/lib/python3.14/site-packages (from scikit-learn->shap) (1.5.3)
+Requirement already satisfied: narwhals>=2.0.1 in /opt/anaconda3/lib/python3.14/site-packages (from scikit-learn->shap) (2.23.0)
+Requirement already satisfied: threadpoolctl>=3.5.0 in /opt/anaconda3/lib/python3.14/site-packages (from scikit-learn->shap) (3.7.0)
+Downloading shap-0.54.1-cp312-abi3-macosx_11_0_arm64.whl (544 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 544.4/544.4 kB 21.2 MB/s  0:00:00
+[?25hDownloading slicer-0.0.8-py3-none-any.whl (15 kB)
+Installing collected packages: slicer, shap
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2/2 [shap]
+Successfully installed shap-0.54.1 slicer-0.0.8
+MODEL INTERPRETATION INITIALIZATION
+================================================================================
+Observations: 314
+Specifications: 3
+Spatial folds: 5
+Permutation repetitions: 30
+SHAP version: 0.54.1
+New models trained: 0
+
+================================================================================
+INTERPRETING: S0_Socioeconomic
+================================================================================
+Fold 0 | Held-out tracts: 21 | RMSE: 11.1514 | SHAP reconstruction: PASSED
+Fold 1 | Held-out tracts: 96 | RMSE: 18.7139 | SHAP reconstruction: PASSED
+Fold 2 | Held-out tracts: 78 | RMSE: 13.1874 | SHAP reconstruction: PASSED
+Fold 3 | Held-out tracts: 52 | RMSE: 12.5849 | SHAP reconstruction: PASSED
+Fold 4 | Held-out tracts: 67 | RMSE: 12.3942 | SHAP reconstruction: PASSED
+
+================================================================================
+INTERPRETING: S2_Combined
+================================================================================
+Fold 0 | Held-out tracts: 21 | RMSE: 12.7200 | SHAP reconstruction: PASSED
+Fold 1 | Held-out tracts: 96 | RMSE: 19.7974 | SHAP reconstruction: PASSED
+Fold 2 | Held-out tracts: 78 | RMSE: 12.5603 | SHAP reconstruction: PASSED
+Fold 3 | Held-out tracts: 52 | RMSE: 12.0921 | SHAP reconstruction: PASSED
+Fold 4 | Held-out tracts: 67 | RMSE: 7.1251 | SHAP reconstruction: PASSED
+
+================================================================================
+INTERPRETING: S3_Expanded_Environmental
+================================================================================
+Fold 0 | Held-out tracts: 21 | RMSE: 11.7590 | SHAP reconstruction: PASSED
+Fold 1 | Held-out tracts: 96 | RMSE: 19.1901 | SHAP reconstruction: PASSED
+Fold 2 | Held-out tracts: 78 | RMSE: 11.6783 | SHAP reconstruction: PASSED
+Fold 3 | Held-out tracts: 52 | RMSE: 11.8515 | SHAP reconstruction: PASSED
+Fold 4 | Held-out tracts: 67 | RMSE: 6.5525 | SHAP reconstruction: PASSED
+
+CITYWIDE SHAP — EXPANDED ENVIRONMENTAL MODEL
+================================================================================
+
+
+CELL 5 | OUTPUT 2
+--------------------------------------------------------------------------------
+                        Model   Variable               Feature_Label  \
+24  S3_Expanded_Environmental         pm                       PM2.5   
+17  S3_Expanded_Environmental        edu  Low educational attainment   
+15  S3_Expanded_Environmental    RSEIhaz     Toxic chemical exposure   
+23  S3_Expanded_Environmental      ozone                       Ozone   
+20  S3_Expanded_Environmental        iwb       Impaired water bodies   
+21  S3_Expanded_Environmental       lead               Lead exposure   
+18  S3_Expanded_Environmental  gwthreats         Groundwater threats   
+16  S3_Expanded_Environmental     diesel   Diesel particulate matter   
+26  S3_Expanded_Environmental       swis           Solid waste sites   
+22  S3_Expanded_Environmental       ling        Linguistic isolation   
+25  S3_Expanded_Environmental        pov                     Poverty   
+28  S3_Expanded_Environmental      unemp                Unemployment   
+27  S3_Expanded_Environmental    traffic            Traffic exposure   
+19  S3_Expanded_Environmental   housingB              Housing burden   
+
+         Category  Observations  Mean_Absolute_SHAP  Mean_Signed_SHAP  \
+24  Environmental           314              5.5276            0.7324   
+17  Socioeconomic           314              5.3363           -1.3248   
+15  Environmental           314              2.3057            0.5532   
+23  Environmental           314              1.2665           -0.2664   
+20  Environmental           314              0.7685           -0.3482   
+21  Environmental           314              0.7462           -0.1453   
+18  Environmental           314              0.4822           -0.0144   
+16  Environmental           314              0.3923            0.1313   
+26  Environmental           314              0.3901            0.0215   
+22  Socioeconomic           314              0.3877            0.1053   
+25  Socioeconomic           314              0.3332            0.0530   
+28  Socioeconomic           314              0.1304           -0.0050   
+27  Environmental           314              0.1253            0.0097   
+19  Socioeconomic           314              0.1188           -0.0011   
+
+    Median_Absolute_SHAP  Positive_SHAP_Pct  Importance_Share_Pct  \
+24                4.3062            54.1401               30.1877   
+17                5.4728            36.9427               29.1431   
+15                1.9115            56.6879               12.5919   
+23                1.2396            46.4968                6.9165   
+20                0.6452            34.7134                4.1971   
+21                0.7189            33.7580                4.0752   
+18                0.3530            55.7325                2.6332   
+16                0.2327            57.3248                2.1423   
+26                0.4132            56.3694                2.1306   
+22                0.2138            49.0446                2.1171   
+25                0.2208            32.1656                1.8200   
+28                0.1114            50.9554                0.7124   
+27                0.1024            43.9490                0.6842   
+19                0.0961            40.4459                0.6488   
+
+    Importance_Rank  
+24                1  
+17                2  
+15                3  
+23                4  
+20                5  
+21                6  
+18                7  
+16                8  
+26                9  
+22               10  
+25               11  
+28               12  
+27               13  
+19               14  
+
+CELL 5 | OUTPUT 3
+--------------------------------------------------------------------------------
+
+DISTRICT 8 SHAP — EXPANDED ENVIRONMENTAL MODEL
+================================================================================
+
+
+CELL 5 | OUTPUT 4
+--------------------------------------------------------------------------------
+                        Model   Variable               Feature_Label  \
+17  S3_Expanded_Environmental        edu  Low educational attainment   
+24  S3_Expanded_Environmental         pm                       PM2.5   
+15  S3_Expanded_Environmental    RSEIhaz     Toxic chemical exposure   
+20  S3_Expanded_Environmental        iwb       Impaired water bodies   
+23  S3_Expanded_Environmental      ozone                       Ozone   
+21  S3_Expanded_Environmental       lead               Lead exposure   
+22  S3_Expanded_Environmental       ling        Linguistic isolation   
+16  S3_Expanded_Environmental     diesel   Diesel particulate matter   
+25  S3_Expanded_Environmental        pov                     Poverty   
+26  S3_Expanded_Environmental       swis           Solid waste sites   
+18  S3_Expanded_Environmental  gwthreats         Groundwater threats   
+27  S3_Expanded_Environmental    traffic            Traffic exposure   
+28  S3_Expanded_Environmental      unemp                Unemployment   
+19  S3_Expanded_Environmental   housingB              Housing burden   
+
+         Category  Observations  Mean_Absolute_SHAP  Mean_Signed_SHAP  \
+17  Socioeconomic            31              7.7353            7.4023   
+24  Environmental            31              7.0048            7.0048   
+15  Environmental            31              3.6207            3.6207   
+20  Environmental            31              1.4692            0.0726   
+23  Environmental            31              1.0742           -0.8277   
+21  Environmental            31              0.8373           -0.0627   
+22  Socioeconomic            31              0.7456            0.6464   
+16  Environmental            31              0.5434           -0.3840   
+25  Socioeconomic            31              0.4339            0.3051   
+26  Environmental            31              0.3681            0.2735   
+18  Environmental            31              0.3668            0.2402   
+27  Environmental            31              0.2055           -0.0726   
+28  Socioeconomic            31              0.1429            0.1132   
+19  Socioeconomic            31              0.1156            0.0580   
+
+    Positive_SHAP_Pct  Importance_Share_Pct  Importance_Rank  
+17            93.5484               31.3635                1  
+24           100.0000               28.4014                2  
+15           100.0000               14.6805                3  
+20            51.6129                5.9572                4  
+23            19.3548                4.3555                5  
+21            32.2581                3.3949                6  
+22            87.0968                3.0232                7  
+16            25.8065                2.2033                8  
+25            61.2903                1.7591                9  
+26            74.1935                1.4925               10  
+18            74.1935                1.4874               11  
+27            25.8065                0.8332               12  
+28            83.8710                0.5796               13  
+19            74.1935                0.4687               14  
+
+CELL 5 | OUTPUT 5
+--------------------------------------------------------------------------------
+
+DISTRICT 8 VS OTHER DISTRICTS
+================================================================================
+
+
+CELL 5 | OUTPUT 6
+--------------------------------------------------------------------------------
+                        Model   Variable               Feature_Label  \
+15  S3_Expanded_Environmental        edu  Low educational attainment   
+16  S3_Expanded_Environmental         pm                       PM2.5   
+17  S3_Expanded_Environmental    RSEIhaz     Toxic chemical exposure   
+18  S3_Expanded_Environmental        iwb       Impaired water bodies   
+21  S3_Expanded_Environmental       ling        Linguistic isolation   
+22  S3_Expanded_Environmental     diesel   Diesel particulate matter   
+23  S3_Expanded_Environmental        pov                     Poverty   
+20  S3_Expanded_Environmental       lead               Lead exposure   
+26  S3_Expanded_Environmental    traffic            Traffic exposure   
+27  S3_Expanded_Environmental      unemp                Unemployment   
+28  S3_Expanded_Environmental   housingB              Housing burden   
+24  S3_Expanded_Environmental       swis           Solid waste sites   
+25  S3_Expanded_Environmental  gwthreats         Groundwater threats   
+19  S3_Expanded_Environmental      ozone                       Ozone   
+
+         Category  Observations  Mean_Absolute_SHAP  Mean_Signed_SHAP  \
+15  Socioeconomic            31              7.7353            7.4023   
+16  Environmental            31              7.0048            7.0048   
+17  Environmental            31              3.6207            3.6207   
+18  Environmental            31              1.4692            0.0726   
+21  Socioeconomic            31              0.7456            0.6464   
+22  Environmental            31              0.5434           -0.3840   
+23  Socioeconomic            31              0.4339            0.3051   
+20  Environmental            31              0.8373           -0.0627   
+26  Environmental            31              0.2055           -0.0726   
+27  Socioeconomic            31              0.1429            0.1132   
+28  Socioeconomic            31              0.1156            0.0580   
+24  Environmental            31              0.3681            0.2735   
+25  Environmental            31              0.3668            0.2402   
+19  Environmental            31              1.0742           -0.8277   
+
+    Positive_SHAP_Pct  Importance_Share_Pct  Importance_Rank  \
+15            93.5484               31.3635                1   
+16           100.0000               28.4014                2   
+17           100.0000               14.6805                3   
+18            51.6129                5.9572                4   
+21            87.0968                3.0232                7   
+22            25.8065                2.2033                8   
+23            61.2903                1.7591                9   
+20            32.2581                3.3949                6   
+26            25.8065                0.8332               12   
+27            83.8710                0.5796               13   
+28            74.1935                0.4687               14   
+24            74.1935                1.4925               10   
+25            74.1935                1.4874               11   
+19            19.3548                4.3555                5   
+
+    Other_Mean_Absolute_SHAP  Other_Mean_Signed_SHAP  \
+15                    5.0735                 -2.2807   
+16                    5.3658                  0.0454   
+17                    2.1616                  0.2171   
+18                    0.6918                 -0.3943   
+21                    0.3484                  0.0460   
+22                    0.3757                  0.1878   
+23                    0.3222                  0.0254   
+20                    0.7362                 -0.1543   
+26                    0.1165                  0.0187   
+27                    0.1291                 -0.0180   
+28                    0.1191                 -0.0076   
+24                    0.3925                 -0.0061   
+25                    0.4948                 -0.0423   
+19                    1.2875                 -0.2049   
+
+    Absolute_SHAP_Difference  Signed_SHAP_Difference  
+15                    2.6618                  9.6831  
+16                    1.6390                  6.9594  
+17                    1.4591                  3.4036  
+18                    0.7775                  0.4669  
+21                    0.3972                  0.6004  
+22                    0.1677                 -0.5718  
+23                    0.1116                  0.2796  
+20                    0.1011                  0.0916  
+26                    0.0890                 -0.0912  
+27                    0.0139                  0.1312  
+28                   -0.0036                  0.0656  
+24                   -0.0244                  0.2796  
+25                   -0.1280                  0.2825  
+19                   -0.2133                 -0.6228  
+
+CELL 5 | OUTPUT 7
+--------------------------------------------------------------------------------
+
+FEATURE CATEGORY CONTRIBUTIONS
+================================================================================
+
+
+CELL 5 | OUTPUT 8
+--------------------------------------------------------------------------------
+                       Model       Category  Total_Mean_Absolute_SHAP  \
+0           S0_Socioeconomic  Socioeconomic                   12.9986   
+1                S2_Combined  Environmental                   10.6739   
+2                S2_Combined  Socioeconomic                    7.1728   
+3  S3_Expanded_Environmental  Environmental                   12.0042   
+4  S3_Expanded_Environmental  Socioeconomic                    6.3064   
+5           S0_Socioeconomic  Socioeconomic                   20.2761   
+6                S2_Combined  Environmental                   12.4912   
+7                S2_Combined  Socioeconomic                   10.5653   
+8  S3_Expanded_Environmental  Environmental                   15.4901   
+9  S3_Expanded_Environmental  Socioeconomic                    9.1733   
+
+   Importance_Share_Pct   Geography  
+0              100.0000    Citywide  
+1               59.8088    Citywide  
+2               40.1912    Citywide  
+3               65.5587    Citywide  
+4               34.4413    Citywide  
+5              100.0000  District 8  
+6               54.1766  District 8  
+7               45.8234  District 8  
+8               62.8060  District 8  
+9               37.1940  District 8  
+
+CELL 5 | OUTPUT 9
+--------------------------------------------------------------------------------
+
+HELD-OUT PERMUTATION IMPORTANCE
+================================================================================
+
+
+CELL 5 | OUTPUT 10
+--------------------------------------------------------------------------------
+                        Model   Variable               Feature_Label  \
+17  S3_Expanded_Environmental        edu  Low educational attainment   
+15  S3_Expanded_Environmental    RSEIhaz     Toxic chemical exposure   
+23  S3_Expanded_Environmental      ozone                       Ozone   
+24  S3_Expanded_Environmental         pm                       PM2.5   
+22  S3_Expanded_Environmental       ling        Linguistic isolation   
+21  S3_Expanded_Environmental       lead               Lead exposure   
+25  S3_Expanded_Environmental        pov                     Poverty   
+18  S3_Expanded_Environmental  gwthreats         Groundwater threats   
+19  S3_Expanded_Environmental   housingB              Housing burden   
+26  S3_Expanded_Environmental       swis           Solid waste sites   
+20  S3_Expanded_Environmental        iwb       Impaired water bodies   
+27  S3_Expanded_Environmental    traffic            Traffic exposure   
+16  S3_Expanded_Environmental     diesel   Diesel particulate matter   
+28  S3_Expanded_Environmental      unemp                Unemployment   
+
+         Category  Weighted_Mean_RMSE_Increase  Mean_Fold_RMSE_Increase  \
+17  Socioeconomic                       0.8967                   0.7174   
+15  Environmental                       0.2814                   0.2257   
+23  Environmental                       0.1570                   0.1336   
+24  Environmental                       0.1448                   0.1167   
+22  Socioeconomic                       0.0790                   0.0372   
+21  Environmental                       0.0764                   0.0510   
+25  Socioeconomic                       0.0371                   0.0220   
+18  Environmental                       0.0234                   0.0212   
+19  Socioeconomic                       0.0058                  -0.0011   
+26  Environmental                       0.0002                  -0.0052   
+20  Environmental                      -0.0042                  -0.0068   
+27  Environmental                      -0.0072                  -0.0233   
+16  Environmental                      -0.0077                  -0.0507   
+28  Socioeconomic                      -0.0116                  -0.0109   
+
+    Std_Across_Folds  Positive_Folds  Negative_Folds  
+17            0.6105               4               1  
+15            0.5318               1               4  
+23            0.0935               5               0  
+24            0.1329               3               2  
+22            0.1366               3               2  
+21            0.1280               3               2  
+25            0.0580               2               3  
+18            0.0699               2               3  
+19            0.0231               3               2  
+26            0.0420               2               3  
+20            0.0469               3               2  
+27            0.0522               2               3  
+16            0.1248               3               2  
+28            0.0100               1               4  
+
+CELL 5 | OUTPUT 11
+--------------------------------------------------------------------------------
+
+GROUPED PERMUTATION IMPORTANCE
+================================================================================
+
+
+CELL 5 | OUTPUT 12
+--------------------------------------------------------------------------------
+                       Model                Category  \
+0           S0_Socioeconomic           Socioeconomic   
+1                S2_Combined           Environmental   
+2                S2_Combined  PM2.5 + Toxic Exposure   
+3                S2_Combined           Socioeconomic   
+4  S3_Expanded_Environmental           Environmental   
+5  S3_Expanded_Environmental  PM2.5 + Toxic Exposure   
+6  S3_Expanded_Environmental           Socioeconomic   
+
+   Weighted_Mean_RMSE_Increase  Std_Across_Folds  Positive_Folds  
+0                       2.7898            1.1385               5  
+1                       0.9061            0.8001               4  
+2                       0.6587            0.8363               5  
+3                       1.4185            0.5688               5  
+4                       0.8360            0.7929               4  
+5                       0.5908            0.5479               5  
+6                       1.2434            0.6447               5  
+
+CELL 5 | OUTPUT 13
+--------------------------------------------------------------------------------
+
+FEATURE IMPORTANCE STABILITY
+================================================================================
+
+
+CELL 5 | OUTPUT 14
+--------------------------------------------------------------------------------
+                        Model   Variable               Feature_Label  \
+17  S3_Expanded_Environmental        edu  Low educational attainment   
+24  S3_Expanded_Environmental         pm                       PM2.5   
+15  S3_Expanded_Environmental    RSEIhaz     Toxic chemical exposure   
+23  S3_Expanded_Environmental      ozone                       Ozone   
+20  S3_Expanded_Environmental        iwb       Impaired water bodies   
+21  S3_Expanded_Environmental       lead               Lead exposure   
+16  S3_Expanded_Environmental     diesel   Diesel particulate matter   
+18  S3_Expanded_Environmental  gwthreats         Groundwater threats   
+22  S3_Expanded_Environmental       ling        Linguistic isolation   
+26  S3_Expanded_Environmental       swis           Solid waste sites   
+25  S3_Expanded_Environmental        pov                     Poverty   
+27  S3_Expanded_Environmental    traffic            Traffic exposure   
+28  S3_Expanded_Environmental      unemp                Unemployment   
+19  S3_Expanded_Environmental   housingB              Housing burden   
+
+    Mean_Fold_Rank  Std_Fold_Rank  Best_Rank  Worst_Rank  Top_3_Folds  
+17             1.6         0.5477        1.0         2.0            5  
+24             1.6         0.8944        1.0         3.0            5  
+15             3.8         1.9235        2.0         7.0            3  
+23             5.0         2.0000        3.0         8.0            1  
+20             5.6         2.5100        4.0        10.0            0  
+21             5.8         0.8367        5.0         7.0            0  
+16             7.6         4.2190        3.0        14.0            1  
+18             8.8         1.9235        6.0        11.0            0  
+22             9.0         2.7386        6.0        13.0            0  
+26             9.0         1.5811        7.0        11.0            0  
+25             9.2         1.3038        8.0        11.0            0  
+27            12.4         0.5477       12.0        13.0            0  
+28            12.6         1.1402       11.0        14.0            0  
+19            13.0         1.4142       11.0        14.0            0  
+
+CELL 5 | OUTPUT 15
+--------------------------------------------------------------------------------
+
+SHAP AND PERMUTATION AGREEMENT
+================================================================================
+
+
+CELL 5 | OUTPUT 16
+--------------------------------------------------------------------------------
+                 Feature_Label  Importance_Rank  Permutation_Rank  \
+15                       PM2.5                1               4.0   
+16  Low educational attainment                2               1.0   
+17     Toxic chemical exposure                3               2.0   
+18                       Ozone                4               3.0   
+19       Impaired water bodies                5              11.0   
+20               Lead exposure                6               6.0   
+21         Groundwater threats                7               8.0   
+22   Diesel particulate matter                8              13.0   
+23           Solid waste sites                9              10.0   
+24        Linguistic isolation               10               5.0   
+25                     Poverty               11               7.0   
+26                Unemployment               12              14.0   
+27            Traffic exposure               13              12.0   
+28              Housing burden               14               9.0   
+
+    Mean_Absolute_SHAP  Weighted_Mean_RMSE_Increase  Positive_Folds  \
+15              5.5276                       0.1448               3   
+16              5.3363                       0.8967               4   
+17              2.3057                       0.2814               1   
+18              1.2665                       0.1570               5   
+19              0.7685                      -0.0042               3   
+20              0.7462                       0.0764               3   
+21              0.4822                       0.0234               2   
+22              0.3923                      -0.0077               3   
+23              0.3901                       0.0002               2   
+24              0.3877                       0.0790               3   
+25              0.3332                       0.0371               2   
+26              0.1304                      -0.0116               1   
+27              0.1253                      -0.0072               2   
+28              0.1188                       0.0058               3   
+
+    Rank_Difference  
+15              3.0  
+16              1.0  
+17              1.0  
+18              1.0  
+19              6.0  
+20              0.0  
+21              1.0  
+22              5.0  
+23              1.0  
+24              5.0  
+25              4.0  
+26              2.0  
+27              1.0  
+28              5.0  
+
+CELL 5 | OUTPUT 17
+--------------------------------------------------------------------------------
+
+DISTRICT 8 TRACT EXPLANATIONS
+================================================================================
+
+
+CELL 5 | OUTPUT 18
+--------------------------------------------------------------------------------
+                         Model  Fold        tract zipcode  District  Actual  \
+725  S3_Expanded_Environmental     1  06073005000   92113         8   64.05   
+713  S3_Expanded_Environmental     1  06073003902   92113         8   64.05   
+710  S3_Expanded_Environmental     1  06073003602   92113         8   64.05   
+709  S3_Expanded_Environmental     1  06073003601   92113         8   64.05   
+711  S3_Expanded_Environmental     1  06073003603   92113         8   63.48   
+712  S3_Expanded_Environmental     1  06073003901   92113         8   62.58   
+724  S3_Expanded_Environmental     1  06073004900   92113         8   62.44   
+728  S3_Expanded_Environmental     1  06073005103   92101         8   54.57   
+635  S3_Expanded_Environmental     0  06073010012   92173         8   53.23   
+636  S3_Expanded_Environmental     0  06073010013   92173         8   53.23   
+
+     Predicted  Base_Value  Total_SHAP  Reconstructed_Prediction  Residual  \
+725    35.9367     24.7852     11.1516                   35.9367   28.1133   
+713    37.2659     24.7852     12.4807                   37.2659   26.7841   
+710    38.4959     24.7852     13.7108                   38.4959   25.5541   
+709    38.7236     24.7852     13.9385                   38.7236   25.3264   
+711    37.9561     24.7852     13.1709                   37.9561   25.5239   
+712    36.1099     24.7852     11.3247                   36.1099   26.4701   
+724    36.3414     24.7852     11.5562                   36.3414   26.0986   
+728    31.3480     24.7852      6.5629                   31.3480   23.2220   
+635    58.7501     31.6763     27.0738                   58.7501   -5.5201   
+636    58.4070     31.6763     26.7307                   58.4070   -5.1770   
+
+     Absolute_Error  
+725         28.1133  
+713         26.7841  
+710         25.5541  
+709         25.3264  
+711         25.5239  
+712         26.4701  
+724         26.0986  
+728         23.2220  
+635          5.5201  
+636          5.1770  
+
+CELL 5 | OUTPUT 19
+--------------------------------------------------------------------------------
+<Figure size 1100x800 with 1 Axes>
+
+CELL 5 | OUTPUT 20
+--------------------------------------------------------------------------------
+<Figure size 1200x900 with 1 Axes>
+
+CELL 5 | OUTPUT 21
+--------------------------------------------------------------------------------
+<Figure size 1100x800 with 2 Axes>
+
+CELL 5 | OUTPUT 22
+--------------------------------------------------------------------------------
+<Figure size 1100x800 with 2 Axes>
+
+CELL 5 | OUTPUT 23
+--------------------------------------------------------------------------------
+<Figure size 1100x800 with 1 Axes>
+
+CELL 5 | OUTPUT 24
+--------------------------------------------------------------------------------
+<Figure size 1000x400 with 1 Axes>
+
+CELL 5 | OUTPUT 25
+--------------------------------------------------------------------------------
+<Figure size 1000x900 with 2 Axes>
+
+CELL 5 | OUTPUT 26
+--------------------------------------------------------------------------------
+<Figure size 1400x1100 with 4 Axes>
+
+CELL 5 | OUTPUT 27
+--------------------------------------------------------------------------------
+<Figure size 800x850 with 3 Axes>
+
+CELL 5 | OUTPUT 28
+--------------------------------------------------------------------------------
+
+================================================================================
+STEP 23 COMPLETE
+================================================================================
+Original observations preserved: 319
+Matched interpretation observations: 314
+District 8 observations interpreted: 31
+Specifications interpreted: 3
+Existing fold models reused: 15
+New models trained: 0
+Held-out tract explanations: 942
+Individual SHAP values: 9106
+Permutation evaluations: 4350
+Grouped permutation evaluations: 1050
+SHAP reconstruction: PASSED
+Master dataset modified: No
+Elapsed seconds: 74.16
+CSV files exported: 16
+Visualizations exported: 9
+JSON manifests exported: 1
+Total files exported: 26
+Output directory: /Users/e-money/Documents/MSBA 503 PROJ/Random_Forest_Outputs/Model_Interpretation
+
+
+CELL 6 | OUTPUT 1
+--------------------------------------------------------------------------------
+SENSITIVITY ANALYSIS INITIALIZATION
+================================================================================
+Matched observations: 318
+District 8 observations: 32
+Spatial folds: 5
+Specifications: 5
+New hyperparameter searches: 0
+Planned new model fits: 15
+S0_Socioeconomic: 5 predictors
+S2_Combined: 10 predictors
+SA_PM_Without_RSEI: 9 predictors
+SB_RSEI_Without_PM: 9 predictors
+SC_Neither_Pollutant: 8 predictors
+
+================================================================================
+EVALUATING: S0_Socioeconomic
+================================================================================
+Fold 0 | Train R2: 0.6648 | Test R2: -4.2314 | Test RMSE: 11.1924
+Fold 1 | Train R2: 0.5726 | Test R2: -1.0361 | Test RMSE: 18.9587
+Fold 2 | Train R2: 0.6976 | Test R2: -2.1771 | Test RMSE: 13.4914
+Fold 3 | Train R2: 0.6961 | Test R2: -0.3946 | Test RMSE: 12.1154
+Fold 4 | Train R2: 0.6160 | Test R2: -4.0781 | Test RMSE: 12.2992
+
+================================================================================
+EVALUATING: S2_Combined
+================================================================================
+Fold 0 | Train R2: 0.9331 | Test R2: -5.7438 | Test RMSE: 12.7077
+Fold 1 | Train R2: 0.9294 | Test R2: -1.3044 | Test RMSE: 20.1691
+Fold 2 | Train R2: 0.9606 | Test R2: -1.3311 | Test RMSE: 11.5565
+Fold 3 | Train R2: 0.8877 | Test R2: -0.3896 | Test RMSE: 12.0933
+Fold 4 | Train R2: 0.9122 | Test R2: -0.7457 | Test RMSE: 7.2112
+
+================================================================================
+EVALUATING: SA_PM_Without_RSEI
+================================================================================
+Fold 0 | Train R2: 0.9007 | Test R2: -3.9466 | Test RMSE: 10.8835
+Fold 1 | Train R2: 0.8969 | Test R2: -0.9502 | Test RMSE: 18.5544
+Fold 2 | Train R2: 0.9458 | Test R2: -0.3016 | Test RMSE: 8.6353
+Fold 3 | Train R2: 0.8825 | Test R2: -0.4314 | Test RMSE: 12.2741
+Fold 4 | Train R2: 0.8872 | Test R2: -2.0057 | Test RMSE: 9.4624
+
+================================================================================
+EVALUATING: SB_RSEI_Without_PM
+================================================================================
+Fold 0 | Train R2: 0.8830 | Test R2: -5.0769 | Test RMSE: 12.0630
+Fold 1 | Train R2: 0.9107 | Test R2: -1.0267 | Test RMSE: 18.9151
+Fold 2 | Train R2: 0.9553 | Test R2: -1.6567 | Test RMSE: 12.3372
+Fold 3 | Train R2: 0.8413 | Test R2: -0.9816 | Test RMSE: 14.4417
+Fold 4 | Train R2: 0.8576 | Test R2: -1.8338 | Test RMSE: 9.1878
+
+================================================================================
+EVALUATING: SC_Neither_Pollutant
+================================================================================
+Fold 0 | Train R2: 0.7883 | Test R2: -3.7243 | Test RMSE: 10.6362
+Fold 1 | Train R2: 0.8146 | Test R2: -1.1193 | Test RMSE: 19.3420
+Fold 2 | Train R2: 0.9220 | Test R2: -3.2455 | Test RMSE: 15.5959
+Fold 3 | Train R2: 0.7512 | Test R2: -1.1438 | Test RMSE: 15.0210
+Fold 4 | Train R2: 0.7985 | Test R2: -8.2342 | Test RMSE: 16.5855
+
+POOLED SPATIAL SENSITIVITY RESULTS
+================================================================================
+
+
+CELL 6 | OUTPUT 2
+--------------------------------------------------------------------------------
+                  Model  Observations  Predictors  Pooled_OOF_R2  \
+2    SA_PM_Without_RSEI           318           9         0.3571   
+1           S2_Combined           318          10         0.2555   
+3    SB_RSEI_Without_PM           318           9         0.2342   
+0      S0_Socioeconomic           318           5         0.1976   
+4  SC_Neither_Pollutant           318           8        -0.0143   
+
+   Pooled_OOF_RMSE  Pooled_OOF_MAE  Pooled_OOF_Bias  Mean_Train_R2  \
+2          13.2911         10.7983          -1.9903         0.9026   
+1          14.3030         11.7632          -1.3256         0.9246   
+3          14.5053         12.3542          -1.9654         0.8896   
+0          14.8487         12.5653          -0.8515         0.6494   
+4          16.6942         14.8530          -0.0332         0.8149   
+
+   Mean_Fold_R2  Mean_Fold_RMSE  Worst_Fold_RMSE  
+2       -1.5271         11.9619          18.5544  
+1       -1.9029         12.7476          20.1691  
+3       -2.1152         13.3889          18.9151  
+0       -2.3835         13.6114          18.9587  
+4       -3.4934         15.4361          19.3420  
+
+CELL 6 | OUTPUT 3
+--------------------------------------------------------------------------------
+
+POLLUTANT ABLATION — CITYWIDE
+================================================================================
+
+
+CELL 6 | OUTPUT 4
+--------------------------------------------------------------------------------
+                      Comparison Geography  Observations      Included_Model  \
+0          Remove toxic exposure  Citywide           318         S2_Combined   
+2                   Remove PM2.5  Citywide           318         S2_Combined   
+4         Remove both pollutants  Citywide           318         S2_Combined   
+6           Add PM2.5 to neither  Citywide           318  SA_PM_Without_RSEI   
+8  Add toxic exposure to neither  Citywide           318  SB_RSEI_Without_PM   
+
+         Excluded_Model  RMSE_With_Exposure  RMSE_Without_Exposure  \
+0    SA_PM_Without_RSEI             14.3030                13.2911   
+2    SB_RSEI_Without_PM             14.3030                14.5053   
+4  SC_Neither_Pollutant             14.3030                16.6942   
+6  SC_Neither_Pollutant             13.2911                16.6942   
+8  SC_Neither_Pollutant             14.5053                16.6942   
+
+   RMSE_Increase_When_Excluded  RMSE_Increase_Pct  \
+0                      -1.0119            -7.0748   
+2                       0.2023             1.4143   
+4                       2.3911            16.7176   
+6                       3.4030            25.6038   
+8                       2.1888            15.0899   
+
+   Tracts_With_Lower_Error_When_Included_Pct  
+0                                    40.5660  
+2                                    57.5472  
+4                                    64.4654  
+6                                    69.1824  
+8                                    65.7233  
+
+CELL 6 | OUTPUT 5
+--------------------------------------------------------------------------------
+
+POLLUTANT ABLATION — DISTRICT 8
+================================================================================
+
+
+CELL 6 | OUTPUT 6
+--------------------------------------------------------------------------------
+                      Comparison   Geography  Observations  \
+1          Remove toxic exposure  District 8            32   
+3                   Remove PM2.5  District 8            32   
+5         Remove both pollutants  District 8            32   
+7           Add PM2.5 to neither  District 8            32   
+9  Add toxic exposure to neither  District 8            32   
+
+       Included_Model        Excluded_Model  RMSE_With_Exposure  \
+1         S2_Combined    SA_PM_Without_RSEI             19.0470   
+3         S2_Combined    SB_RSEI_Without_PM             19.0470   
+5         S2_Combined  SC_Neither_Pollutant             19.0470   
+7  SA_PM_Without_RSEI  SC_Neither_Pollutant             16.8583   
+9  SB_RSEI_Without_PM  SC_Neither_Pollutant             16.9761   
+
+   RMSE_Without_Exposure  RMSE_Increase_When_Excluded  RMSE_Increase_Pct  \
+1                16.8583                      -2.1887           -11.4913   
+3                16.9761                      -2.0709           -10.8724   
+5                15.9779                      -3.0691           -16.1135   
+7                15.9779                      -0.8804            -5.2223   
+9                15.9779                      -0.9983            -5.8804   
+
+   Tracts_With_Lower_Error_When_Included_Pct  
+1                                      3.125  
+3                                     28.125  
+5                                     18.750  
+7                                     37.500  
+9                                     25.000  
+
+CELL 6 | OUTPUT 7
+--------------------------------------------------------------------------------
+
+ABLATION STABILITY ACROSS FOLDS
+
+
+CELL 6 | OUTPUT 8
+--------------------------------------------------------------------------------
+                      Comparison  Positive_Folds  Negative_Folds  \
+0           Add PM2.5 to neither               4               1   
+1  Add toxic exposure to neither               4               1   
+2                   Remove PM2.5               3               2   
+3         Remove both pollutants               3               2   
+4          Remove toxic exposure               2               3   
+
+   Mean_RMSE_Increase  Std_Across_Folds  
+0              3.4742            3.4302  
+1              2.0472            3.4258  
+2              0.6414            1.5782  
+3              2.6886            4.5166  
+4             -0.7856            2.0300  
+
+CELL 6 | OUTPUT 9
+--------------------------------------------------------------------------------
+
+DISTRICT 8 SENSITIVITY PERFORMANCE
+================================================================================
+
+
+CELL 6 | OUTPUT 10
+--------------------------------------------------------------------------------
+                   Model  District  Observations  Actual_Mean  Predicted_Mean  \
+7       S0_Socioeconomic         8            32        49.18         47.0803   
+43  SC_Neither_Pollutant         8            32        49.18         44.6864   
+25    SA_PM_Without_RSEI         8            32        49.18         46.1047   
+34    SB_RSEI_Without_PM         8            32        49.18         48.0713   
+16           S2_Combined         8            32        49.18         47.3770   
+
+        R2     RMSE      MAE    Bias  
+7  -1.5717  15.2607  13.1652 -2.0997  
+43 -1.8190  15.9779  13.5416 -4.4936  
+25 -2.1383  16.8583  14.1347 -3.0753  
+34 -2.1823  16.9761  14.4862 -1.1087  
+16 -3.0061  19.0470  16.5831 -1.8030  
+
+CELL 6 | OUTPUT 11
+--------------------------------------------------------------------------------
+
+FEATURE IMPORTANCE REDISTRIBUTION
+================================================================================
+
+
+CELL 6 | OUTPUT 12
+--------------------------------------------------------------------------------
+Model     S0_Socioeconomic  S2_Combined  SA_PM_Without_RSEI  \
+Variable                                                      
+RSEIhaz                NaN      15.0477                 NaN   
+diesel                 NaN       2.6414              3.4789   
+edu                85.0645      27.6814             29.9009   
+housingB            3.1276       1.2067              1.9508   
+ling                2.6384       2.8606              3.9411   
+ozone                  NaN       4.4973              4.3927   
+pm                     NaN      41.3538             48.2078   
+pov                 6.9929       2.9175              5.1162   
+traffic                NaN       0.9916              1.4695   
+unemp               2.1766       0.8020              1.5421   
+
+Model     SB_RSEI_Without_PM  SC_Neither_Pollutant  
+Variable                                            
+RSEIhaz              31.8480                   NaN  
+diesel                3.6014                5.6159  
+edu                  42.4941               57.2412  
+housingB              1.8586                3.4556  
+ling                  5.0486                7.4827  
+ozone                 6.4167               10.5137  
+pm                       NaN                   NaN  
+pov                   5.8942               10.2668  
+traffic               1.4783                2.5629  
+unemp                 1.3601                2.8612  
+
+CELL 6 | OUTPUT 13
+--------------------------------------------------------------------------------
+
+FINAL RANDOM FOREST MODEL REGISTER
+================================================================================
+
+
+CELL 6 | OUTPUT 14
+--------------------------------------------------------------------------------
+       Comparison_Group                      Model  Observations  Predictors  \
+3   All_Core_Comparison  S3_Expanded_Environmental           314          14   
+5   All_Core_Comparison       S5_Asthma_Prevalence           314          13   
+2   All_Core_Comparison                S2_Combined           314          10   
+4   All_Core_Comparison   S4_Behavioral_Healthcare           314          12   
+0   All_Core_Comparison           S0_Socioeconomic           314           5   
+1   All_Core_Comparison           S1_Environmental           314           5   
+9    Primary_Comparison         SA_PM_Without_RSEI           318           9   
+8    Primary_Comparison                S2_Combined           318          10   
+10   Primary_Comparison         SB_RSEI_Without_PM           318           9   
+6    Primary_Comparison           S0_Socioeconomic           318           5   
+11   Primary_Comparison       SC_Neither_Pollutant           318           8   
+7    Primary_Comparison           S1_Environmental           318           5   
+
+    Pooled_OOF_R2  Pooled_OOF_RMSE  Pooled_OOF_MAE  \
+3          0.3139          13.7163         11.2051   
+5          0.2712          14.1358         11.6601   
+2          0.2528          14.3138         11.8141   
+4          0.2410          14.4265         11.8999   
+0          0.2064          14.7511         12.5241   
+1         -0.1603          17.8363         14.3785   
+9          0.3571          13.2911         10.7983   
+8          0.2555          14.3030         11.7632   
+10         0.2342          14.5053         12.3542   
+6          0.1976          14.8487         12.5653   
+11        -0.0143          16.6942         14.8530   
+7         -0.1538          17.8053         14.2796   
+
+                         Analysis_Type  
+3          Nested spatial optimization  
+5          Nested spatial optimization  
+2          Nested spatial optimization  
+4          Nested spatial optimization  
+0          Nested spatial optimization  
+1          Nested spatial optimization  
+9   Fixed-parameter pollutant ablation  
+8          Nested spatial optimization  
+10  Fixed-parameter pollutant ablation  
+6          Nested spatial optimization  
+11  Fixed-parameter pollutant ablation  
+7          Nested spatial optimization  
+
+CELL 6 | OUTPUT 15
+--------------------------------------------------------------------------------
+<Figure size 1200x600 with 1 Axes>
+
+CELL 6 | OUTPUT 16
+--------------------------------------------------------------------------------
+<Figure size 1100x600 with 1 Axes>
+
+CELL 6 | OUTPUT 17
+--------------------------------------------------------------------------------
+<Figure size 1100x600 with 2 Axes>
+
+CELL 6 | OUTPUT 18
+--------------------------------------------------------------------------------
+<Figure size 1300x600 with 1 Axes>
+
+CELL 6 | OUTPUT 19
+--------------------------------------------------------------------------------
+
+FINAL SENSITIVITY VALIDATION: PASSED
+
+================================================================================
+STEP 24 COMPLETE
+RANDOM FOREST WORKSTREAM COMPLETE
+================================================================================
+Original eligible observations: 319
+Matched sensitivity observations: 318
+Sensitivity specifications: 5
+Existing models reused: 10
+New sensitivity models trained: 15
+New hyperparameter searches: 0
+Sensitivity OOF predictions: 1590
+Tract leakage: 0
+ZIP leakage: 0
+Master dataset modified: No
+Sensitivity CSV exports: 12
+Sensitivity visualizations: 4
+Elapsed seconds: 7.65
+
+BEST TUNED ALL-CORE RANDOM FOREST
+
+
+CELL 6 | OUTPUT 20
+--------------------------------------------------------------------------------
+      Comparison_Group                      Model  Observations  Predictors  \
+3  All_Core_Comparison  S3_Expanded_Environmental           314          14   
+
+   Pooled_OOF_R2  Pooled_OOF_RMSE  Pooled_OOF_MAE  Pooled_OOF_Bias  \
+3         0.3139          13.7163         11.2051           -1.099   
+
+   Mean_Train_R2  Mean_Fold_R2  Mean_Fold_RMSE  Worst_Fold_RMSE  
+3         0.9375       -1.6202         12.2063          19.1901  
+
+CELL 6 | OUTPUT 21
+--------------------------------------------------------------------------------
+
+BEST SENSITIVITY SPECIFICATION
+
+
+CELL 6 | OUTPUT 22
+--------------------------------------------------------------------------------
+                Model  Observations  Predictors  Pooled_OOF_R2  \
+2  SA_PM_Without_RSEI           318           9         0.3571   
+
+   Pooled_OOF_RMSE  Pooled_OOF_MAE  Pooled_OOF_Bias  Mean_Train_R2  \
+2          13.2911         10.7983          -1.9903         0.9026   
+
+   Mean_Fold_R2  Mean_Fold_RMSE  Worst_Fold_RMSE  
+2       -1.5271         11.9619          18.5544  
+
+CELL 6 | OUTPUT 23
+--------------------------------------------------------------------------------
+
+FINAL ARCHIVE
+Files archived: 98
+Archive size MB: 35.6
+Archive integrity: PASSED
+SHA256 verification: PASSED
+Archive location: /Users/e-money/Documents/MSBA 503 PROJ/MSBA503_Random_Forest_Final_Handoff.zip
+
+NEXT WORKSTREAM: SPATIAL ECONOMETRICS

@@ -1,0 +1,109 @@
+{
+    "project": "MSBA 503 Environmental Justice Analysis",
+    "phase": "Random Forest Workstream Complete",
+    "target": "asthma",
+    "unit_of_analysis": "Census tract",
+    "master_observations": 322,
+    "model_eligible_observations": 319,
+    "primary_comparison_observations": 318,
+    "all_core_comparison_observations": 314,
+    "focus_district": 8,
+    "spatial_folds": 5,
+    "core_specifications": 6,
+    "baseline_outer_models": 45,
+    "optimized_outer_models": 45,
+    "sensitivity_new_models": 15,
+    "interpretation_models": 15,
+    "sensitivity_specifications": {
+        "S0_Socioeconomic": [
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "S2_Combined": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "SA_PM_Without_RSEI": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "SB_RSEI_Without_PM": [
+            "ozone",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "SC_Neither_Pollutant": [
+            "ozone",
+            "diesel",
+            "traffic",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ]
+    },
+    "best_tuned_primary_rf": {
+        "model": "S2_Combined",
+        "rmse": 14.30304205329947,
+        "r2": 0.25545480357223305
+    },
+    "best_tuned_all_core_rf": {
+        "model": "S3_Expanded_Environmental",
+        "rmse": 13.716311532944925,
+        "r2": 0.3138508958892283
+    },
+    "best_sensitivity_specification": {
+        "model": "SA_PM_Without_RSEI",
+        "rmse": 13.291132436995797,
+        "r2": 0.3570781201066102
+    },
+    "completed_stages": [
+        "Spatial OLS benchmark",
+        "Random Forest baseline",
+        "Nested spatial hyperparameter optimization",
+        "Held-out SHAP interpretation",
+        "Individual permutation importance",
+        "Grouped permutation importance",
+        "Pollutant sensitivity analysis"
+    ],
+    "additional_hyperparameter_searches_required": false,
+    "master_dataset_modified": false,
+    "methodological_limitations": [
+        "The asthma outcome is spatially modeled.",
+        "Spatial blocking reduces but does not eliminate geographic dependence.",
+        "ZIP codes are geographic grouping proxies, not exact outcome-source boundaries.",
+        "Feature selection was informed by full-sample EDA.",
+        "Sensitivity models inherit S2 fold-specific hyperparameters rather than being independently tuned.",
+        "Sensitivity analysis evaluates predictive dependence, not independent causal effects.",
+        "Impurity importance may redistribute across correlated predictors.",
+        "SHAP values explain predictions, not disease causation.",
+        "Weak within-region predictive performance limits tract-level forecasting.",
+        "Model rankings across specifications are exploratory."
+    ],
+    "next_workstream": "Spatial econometrics"
+}

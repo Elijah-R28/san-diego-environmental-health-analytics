@@ -1,0 +1,17 @@
+Limitation_ID,Category,Description
+L01,Observational design,No causal identification of environmental effects.
+L02,Outcome source methodology,Asthma rates are geographically modeled and smoothed.
+L03,Spatial non-independence,Neighboring observations are not independent.
+L04,Geographic assignment,Tracts assigned by area overlap rather than population overlap.
+L05,Multicollinearity,PM2.5 and RSEIhaz share substantial information.
+L06,Spatial generalization,Out-of-fold performance varies across geographic regions.
+L07,Heteroskedasticity,Spatial ML standard errors are not heteroskedasticity-robust.
+L08,Near-boundary estimates,Several spatial parameters approach the unit boundary.
+L09,Ecological inference,Tract-level relationships cannot establish individual risk.
+L10,Peer clustering,Broad socioeconomic clusters retain covariate imbalances.
+L11,Temporal alignment,Indicators originate from different measurement periods.
+L12,Population weighting,District summaries use unweighted tract averages.
+L13,Reproducibility,Original data engineering notebook is unavailable.
+L14,Evidence availability,Partner output directories are unavailable; saved notebook results require contextual verification.
+L15,Spatial impacts,"SAR impacts are model-implied point estimates, not causal spillover estimates."
+L16,Model comparison,In-sample econometric fit and out-of-fold ML performance measure different objectives.

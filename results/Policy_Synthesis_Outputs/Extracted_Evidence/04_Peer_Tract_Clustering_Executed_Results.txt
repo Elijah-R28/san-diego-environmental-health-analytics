@@ -1,0 +1,74 @@
+NOTEBOOK: 04_Peer_Tract_Clustering.ipynb
+WORKSTREAM: Peer Tract Clustering
+================================================================================
+
+CELL 2 | OUTPUT 1
+--------------------------------------------------------------------------------
+           all_missing  district_8_missing
+pov                  3                   0
+edu                  2                   0
+unemp                1                   0
+housingB             4                   0
+ling                 3                   0
+pop_und10            1                   0
+pop_ov64             1                   0
+Complete features: 318 of 322 tracts and 32 District 8 tracts.
+
+
+CELL 4 | OUTPUT 1
+--------------------------------------------------------------------------------
+ k  inertia  silhouette  smallest_cluster
+ 2 1545.623       0.423                57
+ 3 1343.896       0.197                51
+ 4 1203.192       0.210                12
+ 5 1101.165       0.192                11
+ 6 1013.982       0.180                 4
+ 7  924.286       0.191                 5
+ 8  859.238       0.195                 1
+Selected k = 2
+
+
+CELL 5 | OUTPUT 1
+--------------------------------------------------------------------------------
+         all_tracts  district_8_tracts  other_tracts    pov    edu  unemp  housingB   ling  pop_und10  pop_ov64
+cluster                                                                                                        
+1               261                 11           250  18.41   5.81   5.14     15.73   4.62       9.23     15.93
+2                57                 21            36  46.55  26.93   9.18     31.25  15.87      12.61      9.94
+
+
+CELL 7 | OUTPUT 1
+--------------------------------------------------------------------------------
+          district_8_mean  peer_mean  gap_d8_minus_peer  d8_covered  d8_with_value  unique_peer_tracts
+variable                                                                                              
+asthma             49.180     42.163              7.017          32             32                 286
+pm                 11.105      9.062              2.043          32             32                 286
+diesel              0.371      0.113              0.258          32             32                 286
+traffic          1185.643   1018.110            167.533          32             32                 286
+ozone               0.041      0.042             -0.001          32             32                 286
+RSEIhaz          4747.655    882.847           3864.808          32             32                 286
+
+Remaining standardized feature differences
+variable
+pov         -0.04
+edu          0.58
+unemp        0.65
+housingB    -0.18
+ling         0.55
+pop_und10   -0.11
+pop_ov64     0.13
+
+Alternative k comparison
+          k  gap_d8_minus_peer  d8_covered
+variable                                  
+asthma    2              7.017          32
+pm        2              2.043          32
+diesel    2              0.258          32
+traffic   2            167.533          32
+ozone     2             -0.001          32
+RSEIhaz   2           3864.808          32
+asthma    4              5.108          32
+pm        4              1.981          32
+diesel    4              0.254          32
+traffic   4            163.575          32
+ozone     4             -0.001          32
+RSEIhaz   4           3802.959          32

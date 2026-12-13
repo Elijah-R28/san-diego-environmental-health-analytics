@@ -1,0 +1,10 @@
+Metric,Value
+Total tracts,319.0
+Unique asthma rates,204.0
+Repeated asthma rate groups,32.0
+Tracts sharing an asthma rate,147.0
+Unique populated ZIP codes,40.0
+ZIP codes containing multiple tracts,33.0
+Multi-tract ZIP codes with uniform asthma rates,0.0
+Uniform multi-tract ZIP percentage,0.0
+Tracts missing ZIP,0.0

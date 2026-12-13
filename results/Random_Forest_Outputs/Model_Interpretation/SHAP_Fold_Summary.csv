@@ -1,0 +1,146 @@
+Model,Fold,Variable,Feature_Label,Mean_Absolute_SHAP,Mean_Signed_SHAP,Fold_Rank
+S0_Socioeconomic,0,edu,Low educational attainment,18.722904467666666,18.42591254840566,1.0
+S0_Socioeconomic,0,housingB,Housing burden,0.23271774178192894,0.18357343982334318,4.0
+S0_Socioeconomic,0,ling,Linguistic isolation,0.2029422859284,-0.2029422859284,5.0
+S0_Socioeconomic,0,pov,Poverty,0.9298507012130689,0.019994773871021228,2.0
+S0_Socioeconomic,0,unemp,Unemployment,0.46940326629706514,0.26998136603242134,3.0
+S0_Socioeconomic,1,edu,Low educational attainment,10.366930485161335,8.202828737299491,1.0
+S0_Socioeconomic,1,housingB,Housing burden,0.5316570112907302,0.19823342547351652,5.0
+S0_Socioeconomic,1,ling,Linguistic isolation,0.6375316389402592,-0.19602927138098594,3.0
+S0_Socioeconomic,1,pov,Poverty,0.5637963885841945,0.4631310733759853,4.0
+S0_Socioeconomic,1,unemp,Unemployment,0.7188674297996728,0.15329414670021388,2.0
+S0_Socioeconomic,2,edu,Low educational attainment,9.472594601119294,-7.060685268367206,1.0
+S0_Socioeconomic,2,housingB,Housing burden,0.6807481714166282,0.045640386450160365,4.0
+S0_Socioeconomic,2,ling,Linguistic isolation,0.8301966632534867,0.4993811187713356,3.0
+S0_Socioeconomic,2,pov,Poverty,2.7655475702826773,0.3677308161930053,2.0
+S0_Socioeconomic,2,unemp,Unemployment,0.4230008405561988,0.1266101444975569,5.0
+S0_Socioeconomic,3,edu,Low educational attainment,8.657125269651827,-5.5524638851290495,1.0
+S0_Socioeconomic,3,housingB,Housing burden,0.48202926590857026,-0.024561074882432754,4.0
+S0_Socioeconomic,3,ling,Linguistic isolation,0.5486902415846769,0.23056221148982362,3.0
+S0_Socioeconomic,3,pov,Poverty,1.0673080755210547,-0.238747991249606,2.0
+S0_Socioeconomic,3,unemp,Unemployment,0.11813672995435137,0.0621835122320877,5.0
+S0_Socioeconomic,4,edu,Low educational attainment,10.015777972055576,-7.1255630410138995,1.0
+S0_Socioeconomic,4,housingB,Housing burden,0.3849319100451397,-0.20280796398901976,3.0
+S0_Socioeconomic,4,ling,Linguistic isolation,0.1257664778165539,-0.09779489132748743,5.0
+S0_Socioeconomic,4,pov,Poverty,0.4182338100864787,-0.4170848280178756,2.0
+S0_Socioeconomic,4,unemp,Unemployment,0.22580397854402598,-0.06503241667567466,4.0
+S2_Combined,0,RSEIhaz,Toxic chemical exposure,5.023465604832442,5.023465604832442,3.0
+S2_Combined,0,diesel,Diesel particulate matter,0.8636801096835773,-0.6276337251603759,5.0
+S2_Combined,0,edu,Low educational attainment,9.219456244101853,8.616402548803144,1.0
+S2_Combined,0,housingB,Housing burden,0.16010569549508252,0.05558432081261675,9.0
+S2_Combined,0,ling,Linguistic isolation,1.112188082839252,1.0086618059472374,4.0
+S2_Combined,0,ozone,Ozone,0.4076138415118379,-0.005980964109705606,7.0
+S2_Combined,0,pm,PM2.5,8.525078506364757,8.525078506364757,2.0
+S2_Combined,0,pov,Poverty,0.8619592803986065,0.25219554681951956,6.0
+S2_Combined,0,traffic,Traffic exposure,0.21693214449813056,-0.09033239170130035,8.0
+S2_Combined,0,unemp,Unemployment,0.14673819621474057,0.10693691531917877,10.0
+S2_Combined,1,RSEIhaz,Toxic chemical exposure,1.050763906841732,1.050763906841732,4.0
+S2_Combined,1,diesel,Diesel particulate matter,0.2099249116304898,0.07601179427442668,9.0
+S2_Combined,1,edu,Low educational attainment,3.806438472534239,2.831644734224208,1.0
+S2_Combined,1,housingB,Housing burden,0.31299165405844925,0.070952993201761,7.0
+S2_Combined,1,ling,Linguistic isolation,0.8931208907234772,0.31220141005730956,5.0
+S2_Combined,1,ozone,Ozone,2.26038719139549,-1.5716202777948276,3.0
+S2_Combined,1,pm,PM2.5,3.624924092377091,3.624924092377091,2.0
+S2_Combined,1,pov,Poverty,0.8550702484328432,0.5325256664906216,6.0
+S2_Combined,1,traffic,Traffic exposure,0.20341300256652003,0.03370997421802652,10.0
+S2_Combined,1,unemp,Unemployment,0.26963738215231964,0.026390405624528695,8.0
+S2_Combined,2,RSEIhaz,Toxic chemical exposure,5.481424512221341,1.2092478977868455,2.0
+S2_Combined,2,diesel,Diesel particulate matter,0.7716933106897799,0.4338868409202495,4.0
+S2_Combined,2,edu,Low educational attainment,7.060592808885229,-5.606393739513235,1.0
+S2_Combined,2,housingB,Housing burden,0.30295317068221383,-0.036494784918924696,7.0
+S2_Combined,2,ling,Linguistic isolation,0.17106867646162366,-0.0520647824049847,8.0
+S2_Combined,2,ozone,Ozone,1.2900332106030052,-1.249191093831555,3.0
+S2_Combined,2,pm,PM2.5,0.6689501998641012,-0.40848813849744314,5.0
+S2_Combined,2,pov,Poverty,0.5373895835366198,-0.036328372718261726,6.0
+S2_Combined,2,traffic,Traffic exposure,0.11305052490717642,0.02975739851006973,10.0
+S2_Combined,2,unemp,Unemployment,0.15040705683543126,-0.01428213176602605,9.0
+S2_Combined,3,RSEIhaz,Toxic chemical exposure,0.21776185398851552,-0.14685620188912038,4.0
+S2_Combined,3,diesel,Diesel particulate matter,0.8411124619072238,0.4423809935118554,3.0
+S2_Combined,3,edu,Low educational attainment,6.5008388293400055,-5.345190542546768,2.0
+S2_Combined,3,housingB,Housing burden,0.005708386203340178,-0.0030953887717276537,10.0
+S2_Combined,3,ling,Linguistic isolation,0.012085201799961753,0.002104315826353409,8.0
+S2_Combined,3,ozone,Ozone,0.14976451954963393,0.06688127508042643,5.0
+S2_Combined,3,pm,PM2.5,10.980363986800645,6.008369242324431,1.0
+S2_Combined,3,pov,Poverty,0.047379189460065266,-0.0045580147118926976,6.0
+S2_Combined,3,traffic,Traffic exposure,0.01095063861947322,-0.0011120925266095015,9.0
+S2_Combined,3,unemp,Unemployment,0.02338923817916048,0.013750637772638491,7.0
+S2_Combined,4,RSEIhaz,Toxic chemical exposure,3.971092749218487,-3.971092749218487,3.0
+S2_Combined,4,diesel,Diesel particulate matter,0.5503800711405693,0.3738871558400965,6.0
+S2_Combined,4,edu,Low educational attainment,5.2465549702155245,-3.670202872973403,2.0
+S2_Combined,4,housingB,Housing burden,0.09383589454132295,-0.06186390645918899,10.0
+S2_Combined,4,ling,Linguistic isolation,0.5794199359627175,0.040878272152470904,5.0
+S2_Combined,4,ozone,Ozone,2.7898131241649415,2.7898131241649415,4.0
+S2_Combined,4,pm,PM2.5,8.17043254119004,-8.17043254119004,1.0
+S2_Combined,4,pov,Poverty,0.4608684466435415,-0.42409491784888065,7.0
+S2_Combined,4,traffic,Traffic exposure,0.13815521398563405,0.022635033743091847,9.0
+S2_Combined,4,unemp,Unemployment,0.15035615155937207,-0.08946626200967334,8.0
+S3_Expanded_Environmental,0,RSEIhaz,Toxic chemical exposure,4.846541604550891,4.846541604550891,3.0
+S3_Expanded_Environmental,0,diesel,Diesel particulate matter,0.7822340976453946,-0.5607950957281671,5.0
+S3_Expanded_Environmental,0,edu,Low educational attainment,8.909219872591928,8.417682173211839,2.0
+S3_Expanded_Environmental,0,gwthreats,Groundwater threats,0.2840026893338375,0.09707528844799637,11.0
+S3_Expanded_Environmental,0,housingB,Housing burden,0.0798149213095685,0.03618904442028661,14.0
+S3_Expanded_Environmental,0,iwb,Impaired water bodies,1.991799697415477,0.04719624653193313,4.0
+S3_Expanded_Environmental,0,lead,Lead exposure,0.6649729574314173,-0.6491972223252438,6.0
+S3_Expanded_Environmental,0,ling,Linguistic isolation,0.5981692547434034,0.5584572517976906,7.0
+S3_Expanded_Environmental,0,ozone,Ozone,0.45140796811570233,-0.08753620749656493,8.0
+S3_Expanded_Environmental,0,pm,PM2.5,8.918639248201291,8.918639248201291,1.0
+S3_Expanded_Environmental,0,pov,Poverty,0.307021025747903,0.11691081103723208,9.0
+S3_Expanded_Environmental,0,swis,Solid waste sites,0.2951526496076666,0.15543815913349257,10.0
+S3_Expanded_Environmental,0,traffic,Traffic exposure,0.2189556229180994,-0.06506910495995759,12.0
+S3_Expanded_Environmental,0,unemp,Unemployment,0.09558053705529061,0.07015265277743779,13.0
+S3_Expanded_Environmental,1,RSEIhaz,Toxic chemical exposure,1.0098728810593307,1.0098728810593307,4.0
+S3_Expanded_Environmental,1,diesel,Diesel particulate matter,0.09420578951855109,-0.006346519829075081,14.0
+S3_Expanded_Environmental,1,edu,Low educational attainment,3.7103100872626524,2.73396258063614,1.0
+S3_Expanded_Environmental,1,gwthreats,Groundwater threats,0.49837539350833726,0.2108738685911832,9.0
+S3_Expanded_Environmental,1,housingB,Housing burden,0.18931774594974626,0.01661252135767461,12.0
+S3_Expanded_Environmental,1,iwb,Impaired water bodies,0.35467641845027403,0.07190552844472792,10.0
+S3_Expanded_Environmental,1,lead,Lead exposure,0.8485470007619998,0.7146753462880969,5.0
+S3_Expanded_Environmental,1,ling,Linguistic isolation,0.7820353750922564,0.21520005109706866,6.0
+S3_Expanded_Environmental,1,ozone,Ozone,1.9243465441159968,-1.3955471620177222,3.0
+S3_Expanded_Environmental,1,pm,PM2.5,3.527172006131259,3.527172006131259,2.0
+S3_Expanded_Environmental,1,pov,Poverty,0.5496137564054884,0.3051621643420021,8.0
+S3_Expanded_Environmental,1,swis,Solid waste sites,0.5594559237597295,0.3133619471836673,7.0
+S3_Expanded_Environmental,1,traffic,Traffic exposure,0.15077682061542158,0.021937377179616604,13.0
+S3_Expanded_Environmental,1,unemp,Unemployment,0.2375082512809552,0.004434805618217911,11.0
+S3_Expanded_Environmental,2,RSEIhaz,Toxic chemical exposure,4.690177322193592,1.7218404309211433,2.0
+S3_Expanded_Environmental,2,diesel,Diesel particulate matter,0.5586121525295868,0.27699845128554745,7.0
+S3_Expanded_Environmental,2,edu,Low educational attainment,6.194977944065354,-4.827008844529904,1.0
+S3_Expanded_Environmental,2,gwthreats,Groundwater threats,0.26256295442377126,-0.06225282395859791,10.0
+S3_Expanded_Environmental,2,housingB,Housing burden,0.18164717054624363,-0.019047642791722226,11.0
+S3_Expanded_Environmental,2,iwb,Impaired water bodies,0.8324873122666745,-0.6672309235303578,5.0
+S3_Expanded_Environmental,2,lead,Lead exposure,0.6338762311164626,-0.35060670397256144,6.0
+S3_Expanded_Environmental,2,ling,Linguistic isolation,0.14037736646900467,-0.014607620163719344,13.0
+S3_Expanded_Environmental,2,ozone,Ozone,0.961104597394957,-0.9468647630192046,4.0
+S3_Expanded_Environmental,2,pm,PM2.5,1.757100396187099,-1.281363240644387,3.0
+S3_Expanded_Environmental,2,pov,Poverty,0.4243011736592385,-0.06599576518658046,8.0
+S3_Expanded_Environmental,2,swis,Solid waste sites,0.30744160573675483,-0.0954030210358477,9.0
+S3_Expanded_Environmental,2,traffic,Traffic exposure,0.1472943484439093,0.03528150136171404,12.0
+S3_Expanded_Environmental,2,unemp,Unemployment,0.11866665848886872,-0.010114815606537046,14.0
+S3_Expanded_Environmental,3,RSEIhaz,Toxic chemical exposure,0.2745159314173703,-0.27301107389653867,7.0
+S3_Expanded_Environmental,3,diesel,Diesel particulate matter,0.6035370219566295,0.30847193336015255,3.0
+S3_Expanded_Environmental,3,edu,Low educational attainment,5.520906889900688,-4.506730511051654,2.0
+S3_Expanded_Environmental,3,gwthreats,Groundwater threats,0.07773169344124455,0.036276636802112676,8.0
+S3_Expanded_Environmental,3,housingB,Housing burden,0.0035541964204367027,0.00014665617947555787,14.0
+S3_Expanded_Environmental,3,iwb,Impaired water bodies,0.509666783993045,0.07511531949727555,4.0
+S3_Expanded_Environmental,3,lead,Lead exposure,0.48303480604668636,-0.1716874338268829,5.0
+S3_Expanded_Environmental,3,ling,Linguistic isolation,0.056502386497217574,-0.011525849710438185,9.0
+S3_Expanded_Environmental,3,ozone,Ozone,0.3592749997284885,0.31171117030551354,6.0
+S3_Expanded_Environmental,3,pm,PM2.5,10.998520450507094,5.861805508829633,1.0
+S3_Expanded_Environmental,3,pov,Poverty,0.02520833455700599,-0.005129068584872123,10.0
+S3_Expanded_Environmental,3,swis,Solid waste sites,0.019539919662787127,0.01574048253067562,11.0
+S3_Expanded_Environmental,3,traffic,Traffic exposure,0.008990606613294035,-0.0012900316843767945,13.0
+S3_Expanded_Environmental,3,unemp,Unemployment,0.012717717011125977,0.007069793222033647,12.0
+S3_Expanded_Environmental,4,RSEIhaz,Toxic chemical exposure,2.1662998270963634,-2.1662998270963634,3.0
+S3_Expanded_Environmental,4,diesel,Diesel particulate matter,0.3395131270564482,0.23844703480894971,9.0
+S3_Expanded_Environmental,4,edu,Low educational attainment,5.403290413545216,-3.6470190222177905,2.0
+S3_Expanded_Environmental,4,gwthreats,Groundwater threats,1.0905899982270788,-0.3557743961082662,6.0
+S3_Expanded_Environmental,4,housingB,Housing burden,0.046224005130624884,-0.0184057953954028,14.0
+S3_Expanded_Environmental,4,iwb,Impaired water bodies,1.1044976472657315,-1.0310187809336773,5.0
+S3_Expanded_Environmental,4,lead,Lead exposure,0.9600038557050664,-0.9600038557050664,7.0
+S3_Expanded_Environmental,4,ling,Linguistic isolation,0.3014593171467399,0.0359460741567996,10.0
+S3_Expanded_Environmental,4,ozone,Ozone,1.6388269053475846,1.6388269053475846,4.0
+S3_Expanded_Environmental,4,pm,PM2.5,7.474320376337789,-7.474320376337789,1.0
+S3_Expanded_Environmental,4,pov,Poverty,0.16453308384475762,-0.14447647527234056,11.0
+S3_Expanded_Environmental,4,swis,Solid waste sites,0.5611626599293504,-0.2983000860389988,8.0
+S3_Expanded_Environmental,4,traffic,Traffic exposure,0.12402830936355147,-0.005779275512922106,12.0
+S3_Expanded_Environmental,4,unemp,Unemployment,0.09306221724553568,-0.045509300140018034,13.0

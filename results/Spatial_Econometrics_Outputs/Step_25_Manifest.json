@@ -1,0 +1,92 @@
+{
+    "project": "MSBA 503 Environmental Justice",
+    "phase": "Spatial Weights and Diagnostics",
+    "target": "asthma",
+    "observations": 318,
+    "district_8_observations": 32,
+    "projected_crs": "EPSG:3310",
+    "primary_weights": "Queen",
+    "alternative_weights": [
+        "Rook",
+        "KNN_6"
+    ],
+    "knn_symmetrized": true,
+    "knn_k_before_symmetrization": 6,
+    "weights_standardization": "Row",
+    "permutations": 9999,
+    "model_specifications": {
+        "S0_Socioeconomic": [
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "S1_Environmental": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz"
+        ],
+        "S2_Combined": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "SA_PM_Without_RSEI": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "SB_RSEI_Without_PM": [
+            "ozone",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "SC_Neither_Pollutant": [
+            "ozone",
+            "diesel",
+            "traffic",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ]
+    },
+    "predictors_standardized": true,
+    "outcome_standardized": false,
+    "master_dataset_modified": false,
+    "limitations": [
+        "The asthma outcome is spatially modeled from underlying geographic source estimates.",
+        "Spatial autocorrelation may partly reflect the outcome construction methodology.",
+        "Classical LM diagnostics rely on assumptions that may be violated by heteroskedasticity.",
+        "Adjusted LM tests account for competing spatial alternatives, not heteroskedasticity.",
+        "Residual permutation results are descriptive because OLS residuals are estimated.",
+        "Disconnected geographic components are retained.",
+        "Islands are retained with zero spatial lag rather than artificially connected.",
+        "KNN weights may connect geographically separated communities.",
+        "Spatial econometric models are explanatory rather than validated forecasting models.",
+        "Spatial dependence does not establish causal geographic spillovers."
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "model_type": "RandomForestRegressor",
+    "phase": "Baseline",
+    "hyperparameters": {
+        "n_estimators": 500,
+        "max_depth": 6,
+        "min_samples_leaf": 5,
+        "min_samples_split": 10,
+        "max_features": 1.0,
+        "bootstrap": true,
+        "random_state": 42,
+        "n_jobs": -1
+    },
+    "validation_method": "ZIP-grouped geographic blocking",
+    "spatial_folds": 5,
+    "comparison_groups": {
+        "Primary_Comparison": [
+            "S0_Socioeconomic",
+            "S1_Environmental",
+            "S2_Combined"
+        ],
+        "All_Core_Comparison": [
+            "S0_Socioeconomic",
+            "S1_Environmental",
+            "S2_Combined",
+            "S3_Expanded_Environmental",
+            "S4_Behavioral_Healthcare",
+            "S5_Asthma_Prevalence"
+        ]
+    },
+    "primary_sample_size": 318,
+    "all_core_sample_size": 314,
+    "hyperparameter_optimization": false,
+    "target_used_for_fold_assignment": false,
+    "master_dataset_modified": false,
+    "limitations": [
+        "Baseline hyperparameters are analyst-selected.",
+        "Spatial blocking reduces but does not eliminate source-induced spatial dependence.",
+        "Feature specifications were informed by full-sample EDA.",
+        "Impurity-based importance is preliminary and may be biased by correlated predictors.",
+        "Random Forest predictions are bounded by training outcomes and cannot extrapolate beyond them.",
+        "Healthcare and asthma prevalence extensions require source methodology verification.",
+        "Predictive associations do not establish causality."
+    ]
+}

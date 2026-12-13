@@ -1,0 +1,9 @@
+Evidence_ID,Source,Metric,Previous_Value,Source_Value,Absolute_Difference,Status
+ML01,Random_Forest_Outputs/RF_Tuned_Primary_Performance.csv,Pooled_OOF_R2,0.2555,0.255454803572233,4.51964277670136e-05,Verified
+ML02,Random_Forest_Outputs/RF_Tuned_Core_Performance.csv,Pooled_OOF_R2,0.3139,0.3138508958892283,4.9104110771691634e-05,Verified
+ML03,Random_Forest_Outputs/Sensitivity_Analysis/RF_Sensitivity_Performance.csv,Pooled_OOF_R2,0.3571,0.3570781201066102,2.187989338975349e-05,Verified
+ML04,Random_Forest_Outputs/Sensitivity_Analysis/RF_Sensitivity_Performance.csv,Relative RMSE reduction,7.0748,7.074785996802979,1.4003197020606706e-05,Verified
+ML05,Random_Forest_Outputs/Model_Interpretation/SHAP_Global_Importance.csv,Mean_Absolute_SHAP,5.5276,5.527567822752937,3.2177247062392667e-05,Verified
+ML06,Random_Forest_Outputs/Model_Interpretation/SHAP_Global_Importance.csv,Mean_Absolute_SHAP,5.3363,5.336303443697796,3.4436977962570836e-06,Verified
+ML07,Random_Forest_Outputs/Model_Interpretation/Grouped_Permutation_Summary.csv,Weighted_Mean_RMSE_Increase,1.2434,1.2434228517210484,2.285172104832256e-05,Verified
+ML08,Random_Forest_Outputs/Model_Interpretation/Grouped_Permutation_Summary.csv,Weighted_Mean_RMSE_Increase,0.836,0.8359767411611773,2.3258838822703964e-05,Verified

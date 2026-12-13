@@ -1,0 +1,54 @@
+{
+    "phase": "Nested Spatial Hyperparameter Optimization",
+    "outer_folds": 5,
+    "inner_folds": 4,
+    "parameter_grid": {
+        "max_depth": [
+            3,
+            5,
+            8,
+            null
+        ],
+        "min_samples_leaf": [
+            3,
+            5,
+            10,
+            15
+        ],
+        "max_features": [
+            0.5,
+            0.75,
+            1.0
+        ]
+    },
+    "candidate_combinations": 48,
+    "search_trees": 200,
+    "final_trees": 500,
+    "selection_metric": "Pooled inner-validation RMSE",
+    "outer_test_used_for_hyperparameter_selection": false,
+    "comparison_groups": {
+        "Primary_Comparison": [
+            "S0_Socioeconomic",
+            "S1_Environmental",
+            "S2_Combined"
+        ],
+        "All_Core_Comparison": [
+            "S0_Socioeconomic",
+            "S1_Environmental",
+            "S2_Combined",
+            "S3_Expanded_Environmental",
+            "S4_Behavioral_Healthcare",
+            "S5_Asthma_Prevalence"
+        ]
+    },
+    "random_seed": 42,
+    "master_dataset_modified": false,
+    "limitations": [
+        "Only four geographic regions are available for inner validation.",
+        "Feature specifications were informed by full-sample exploratory analysis.",
+        "The 200-tree search and 500-tree refit may produce slightly different performance.",
+        "Spatial blocking reduces but does not eliminate geographic dependence.",
+        "Outer-fold performance must not be used for repeated unrestricted tuning.",
+        "Predictive associations do not establish causality."
+    ]
+}

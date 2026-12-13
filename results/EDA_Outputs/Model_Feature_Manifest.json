@@ -1,0 +1,273 @@
+{
+    "project": "MSBA 503 Environmental Justice Analysis",
+    "unit_of_analysis": "Census tract",
+    "geographic_identifier": "tract",
+    "target": "asthma",
+    "available_observations": 319,
+    "district_column": "council_district",
+    "focus_district": 8,
+    "feature_groups": {
+        "environmental_primary": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz"
+        ],
+        "socioeconomic": [
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "environmental_supplemental": [
+            "lead",
+            "gwthreats",
+            "iwb",
+            "swis"
+        ],
+        "behavioral_healthcare": [
+            "smoking_prevalence",
+            "routine_checkup"
+        ],
+        "asthma_prevalence": [
+            "adult_asthma_prevalence"
+        ],
+        "age_sensitivity": [
+            "pop_und10",
+            "pop_ov64"
+        ],
+        "demographic_sensitivity": [
+            "hisp",
+            "black",
+            "amind",
+            "asian",
+            "pacisl",
+            "othmult"
+        ]
+    },
+    "core_model_specifications": {
+        "S0_Socioeconomic": [
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "S1_Environmental": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz"
+        ],
+        "S2_Combined": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "S3_Expanded_Environmental": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB",
+            "lead",
+            "gwthreats",
+            "iwb",
+            "swis"
+        ],
+        "S4_Behavioral_Healthcare": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB",
+            "smoking_prevalence",
+            "routine_checkup"
+        ],
+        "S5_Asthma_Prevalence": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB",
+            "smoking_prevalence",
+            "routine_checkup",
+            "adult_asthma_prevalence"
+        ]
+    },
+    "sensitivity_specifications": {
+        "SA_PM_Without_RSEI": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "SB_RSEI_Without_PM": [
+            "ozone",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB"
+        ],
+        "SC_Age_Adjustment": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB",
+            "pop_und10",
+            "pop_ov64"
+        ],
+        "SD_Demographic_Adjustment": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB",
+            "hisp",
+            "black",
+            "amind",
+            "asian",
+            "pacisl",
+            "othmult"
+        ],
+        "SE_Lead_Extension": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB",
+            "lead"
+        ],
+        "SF_Insurance_Extension": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB",
+            "lack_health_insurance"
+        ],
+        "SG_Smoking_Only": [
+            "ozone",
+            "pm",
+            "diesel",
+            "traffic",
+            "RSEIhaz",
+            "edu",
+            "ling",
+            "pov",
+            "unemp",
+            "housingB",
+            "smoking_prevalence"
+        ]
+    },
+    "comparison_groups": {
+        "Primary_Comparison": [
+            "S0_Socioeconomic",
+            "S1_Environmental",
+            "S2_Combined"
+        ],
+        "Expanded_Environmental_Comparison": [
+            "S2_Combined",
+            "S3_Expanded_Environmental"
+        ],
+        "Healthcare_Comparison": [
+            "S2_Combined",
+            "S4_Behavioral_Healthcare",
+            "S5_Asthma_Prevalence"
+        ],
+        "Pollution_Sensitivity_Comparison": [
+            "S2_Combined",
+            "SA_PM_Without_RSEI",
+            "SB_RSEI_Without_PM"
+        ],
+        "All_Core_Comparison": [
+            "S0_Socioeconomic",
+            "S1_Environmental",
+            "S2_Combined",
+            "S3_Expanded_Environmental",
+            "S4_Behavioral_Healthcare",
+            "S5_Asthma_Prevalence"
+        ]
+    },
+    "excluded_leakage_variables": [
+        "asthmaP",
+        "CIscore",
+        "CIscoreP",
+        "PopChar",
+        "PopCharSco",
+        "PopCharP"
+    ],
+    "validation_requirements": {
+        "spatial_cross_validation": true,
+        "identical_folds_for_model_comparison": true,
+        "preprocessing_within_training_folds": true,
+        "random_forest_nested_tuning": true,
+        "ols_residual_spatial_diagnostics": true,
+        "spatial_econometrics_conditional_on_diagnostics": true
+    },
+    "methodological_constraints": [
+        "Feature specifications are provisional.",
+        "Full-sample EDA informed feature selection.",
+        "Data-driven feature selection must be reassessed within training folds for unbiased predictive evaluation.",
+        "Verify source measurement periods.",
+        "Investigate repeated asthma outcome values.",
+        "Verify CDC PLACES estimation methodology.",
+        "No causal interpretation of associations.",
+        "No permanent modification of master data."
+    ]
+}

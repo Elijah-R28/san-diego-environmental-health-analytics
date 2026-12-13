@@ -1,0 +1,37 @@
+Family,Weights,Model,Spatial_Parameter,Near_Unit_Boundary,Warning_Count,Warnings,Elapsed_Seconds
+SAR,Queen,S0_Socioeconomic,0.9300891991107841,False,0,,0.11463112499768613
+SEM,Queen,S0_Socioeconomic,0.9733546934694768,True,1,Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.,0.08434416700038128
+SAR,Queen,S1_Environmental,0.9682461956517101,True,0,,0.08818949999840697
+SEM,Queen,S1_Environmental,0.975643148755759,True,1,Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.,0.08450083299976541
+SAR,Queen,S2_Combined,0.930088145233633,False,0,,0.08529208300024038
+SEM,Queen,S2_Combined,0.9743198504550648,True,1,Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.,0.08417379100137623
+SAR,Queen,SA_PM_Without_RSEI,0.9306789523058577,False,0,,0.08536187500067172
+SEM,Queen,SA_PM_Without_RSEI,0.9752856759788463,True,1,Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.,0.08698654199906741
+SAR,Queen,SB_RSEI_Without_PM,0.9311048348046925,False,0,,0.08511495800121338
+SEM,Queen,SB_RSEI_Without_PM,0.9744662633616199,True,1,Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.,0.08445483299874468
+SAR,Queen,SC_Neither_Pollutant,0.9309472351875147,False,0,,0.08558116700078244
+SEM,Queen,SC_Neither_Pollutant,0.9755045066266785,True,1,Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.,0.0834472079986881
+SAR,Rook,S0_Socioeconomic,0.9359851097194988,False,0,,0.08622595799897681
+SEM,Rook,S0_Socioeconomic,0.9747307808674931,True,1,Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.,0.08271650000096997
+SAR,Rook,S1_Environmental,0.9695374466724318,True,0,,0.08468112499758718
+SEM,Rook,S1_Environmental,0.9757889142886516,True,1,Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.,0.08282883300125832
+SAR,Rook,S2_Combined,0.9357680701018369,False,0,,0.08480366699950537
+SEM,Rook,S2_Combined,0.9746541215734016,True,1,Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.,0.08247570899766288
+SAR,Rook,SA_PM_Without_RSEI,0.9364100988094649,False,0,,0.08424679199742968
+SEM,Rook,SA_PM_Without_RSEI,0.975385374286934,True,1,Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.,0.08245295800224994
+SAR,Rook,SB_RSEI_Without_PM,0.9373205894530848,False,0,,0.08375824999893666
+SEM,Rook,SB_RSEI_Without_PM,0.974813270658418,True,1,Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.,0.08278954200068256
+SAR,Rook,SC_Neither_Pollutant,0.9374950444668186,False,0,,0.08394912500079954
+SEM,Rook,SC_Neither_Pollutant,0.9756080145096421,True,1,Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.,0.08384395800021593
+SAR,KNN_6,S0_Socioeconomic,0.9178994169169146,False,0,,0.08828224999888334
+SEM,KNN_6,S0_Socioeconomic,0.9667974753454097,True,1,Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.,0.08695937499942374
+SAR,KNN_6,S1_Environmental,0.9607599760033135,True,0,,0.09072150000065449
+SEM,KNN_6,S1_Environmental,0.9666917836553898,True,1,Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.,0.08734287500192295
+SAR,KNN_6,S2_Combined,0.9179387186452896,False,0,,0.0889266249978391
+SEM,KNN_6,S2_Combined,0.9641598057028976,True,1,Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.,0.08581108300131746
+SAR,KNN_6,SA_PM_Without_RSEI,0.9182969822924109,False,0,,0.08743120800136239
+SEM,KNN_6,SA_PM_Without_RSEI,0.9668590981802099,True,1,Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.,0.08649499999955879
+SAR,KNN_6,SB_RSEI_Without_PM,0.9185737171924077,False,0,,0.08736529199813958
+SEM,KNN_6,SB_RSEI_Without_PM,0.9643660713992068,True,1,Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.,0.0859433750010794
+SAR,KNN_6,SC_Neither_Pollutant,0.918498652189939,False,0,,0.08818258400060586
+SEM,KNN_6,SC_Neither_Pollutant,0.9676278663625114,True,1,Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.,0.08608174999972107

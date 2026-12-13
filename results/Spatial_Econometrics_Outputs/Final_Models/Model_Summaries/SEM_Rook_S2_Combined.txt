@@ -1,0 +1,32 @@
+REGRESSION RESULTS
+------------------
+
+SUMMARY OF OUTPUT: ML SPATIAL ERROR (METHOD = ord)
+------------------------------------------------------------------------------------
+Data set            :     unknown
+Weights matrix      :        Rook
+Dependent Variable  :      asthma                Number of Observations:         318
+Mean dependent var  :     32.4621                Number of Variables   :          11
+S.D. dependent var  :     16.6022                Degrees of Freedom    :         307
+Pseudo R-squared    :      0.1821
+Log likelihood      :   -860.0708
+Sigma-square ML     :      8.8823                Akaike info criterion :    1742.142
+S.E of regression   :      2.9803                Schwarz criterion     :    1783.524
+
+------------------------------------------------------------------------------------
+            Variable     Coefficient       Std.Error     z-Statistic     Probability
+------------------------------------------------------------------------------------
+            CONSTANT        31.36345         6.61862         4.73867         0.00000
+               ozone         1.13385         1.43100         0.79235         0.42816
+                  pm         0.19637         0.95165         0.20635         0.83652
+              diesel        -0.06258         0.33753        -0.18540         0.85292
+             traffic         0.01245         0.22731         0.05478         0.95631
+             RSEIhaz         0.58317         1.04846         0.55622         0.57806
+                 edu         0.34740         0.38690         0.89792         0.36923
+                ling         0.23202         0.25992         0.89263         0.37205
+                 pov         0.78053         0.30700         2.54247         0.01101
+               unemp        -0.23023         0.17424        -1.32132         0.18640
+            housingB        -0.01909         0.23438        -0.08143         0.93510
+              lambda         0.97465         0.00870       112.08161         0.00000
+------------------------------------------------------------------------------------
+================================ END OF REPORT =====================================

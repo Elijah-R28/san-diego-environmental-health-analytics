@@ -1,0 +1,28 @@
+REGRESSION RESULTS
+------------------
+
+SUMMARY OF OUTPUT: MAXIMUM LIKELIHOOD SPATIAL LAG (METHOD = ORD)
+------------------------------------------------------------------------------------
+Data set            :     unknown
+Weights matrix      :       Queen
+Dependent Variable  :      asthma                Number of Observations:         318
+Mean dependent var  :     32.4621                Number of Variables   :           7
+S.D. dependent var  :     16.6022                Degrees of Freedom    :         311
+Pseudo R-squared    :      0.9622
+Spatial Pseudo R-squared:  0.7793
+Log likelihood      :   -868.0688
+Sigma-square ML     :     10.5275                Akaike info criterion :    1750.138
+S.E of regression   :      3.2446                Schwarz criterion     :    1776.472
+
+------------------------------------------------------------------------------------
+            Variable     Coefficient       Std.Error     z-Statistic     Probability
+------------------------------------------------------------------------------------
+            CONSTANT         2.23176         0.50047         4.45936         0.00001
+                 edu         1.12860         0.34279         3.29241         0.00099
+                ling        -0.00216         0.27101        -0.00797         0.99364
+                 pov         0.68026         0.33189         2.04966         0.04040
+               unemp        -0.16646         0.20378        -0.81685         0.41402
+            housingB        -0.19667         0.27017        -0.72794         0.46665
+            W_asthma         0.93009         0.01447        64.25893         0.00000
+------------------------------------------------------------------------------------
+================================ END OF REPORT =====================================

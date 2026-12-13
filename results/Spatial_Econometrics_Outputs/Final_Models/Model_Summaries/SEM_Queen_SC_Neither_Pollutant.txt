@@ -1,0 +1,30 @@
+REGRESSION RESULTS
+------------------
+
+SUMMARY OF OUTPUT: ML SPATIAL ERROR (METHOD = ord)
+------------------------------------------------------------------------------------
+Data set            :     unknown
+Weights matrix      :       Queen
+Dependent Variable  :      asthma                Number of Observations:         318
+Mean dependent var  :     32.4621                Number of Variables   :           9
+S.D. dependent var  :     16.6022                Degrees of Freedom    :         309
+Pseudo R-squared    :      0.0011
+Log likelihood      :   -880.1368
+Sigma-square ML     :     10.6088                Akaike info criterion :    1778.274
+S.E of regression   :      3.2571                Schwarz criterion     :    1812.132
+
+------------------------------------------------------------------------------------
+            Variable     Coefficient       Std.Error     z-Statistic     Probability
+------------------------------------------------------------------------------------
+            CONSTANT        30.47194         7.47807         4.07484         0.00005
+               ozone         2.42018         1.44381         1.67624         0.09369
+              diesel        -0.00141         0.31284        -0.00451         0.99640
+             traffic        -0.14153         0.23603        -0.59965         0.54874
+                 edu         0.53778         0.42411         1.26804         0.20478
+                ling         0.35513         0.28707         1.23705         0.21607
+                 pov         0.63098         0.33948         1.85869         0.06307
+               unemp        -0.23105         0.19114        -1.20883         0.22673
+            housingB        -0.10660         0.25760        -0.41381         0.67901
+              lambda         0.97550         0.00874       111.60865         0.00000
+------------------------------------------------------------------------------------
+================================ END OF REPORT =====================================

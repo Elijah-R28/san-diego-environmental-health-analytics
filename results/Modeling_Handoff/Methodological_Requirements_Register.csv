@@ -1,0 +1,11 @@
+Requirement,Status,Priority,Action
+Asthma source geographic resolution,OPEN,Critical,"Verify whether outcome rates originate at tract, ZIP, or another geographic level."
+CalEnviroScreen measurement periods,OPEN,High,"Verify indicator definitions, units and measurement periods against source documentation."
+CDC PLACES measurement periods,OPEN,High,Verify underlying survey years before using behavioral and health extensions.
+CDC PLACES estimation methodology,OPEN,High,Document shared demographic estimation inputs and potential predictor dependence.
+Spatial cross-validation,PENDING,Critical,Create shared geographic folds for OLS and Random Forest; prevent shared source outcome units from crossing folds where applicable.
+Spatial weights,PENDING,High,Construct Queen contiguity weights; audit islands and test KNN sensitivity.
+Feature selection bias,DOCUMENTED,High,Treat full-sample feature screening as exploratory. Perform data-driven selection inside training folds and disclose prior exposure to the full dataset.
+Missing data,DOCUMENTED,Medium,Use matched complete-case samples for primary comparisons. Test fold-specific imputation only if necessary.
+District assignment,DOCUMENTED,High,"District assignment uses geographic area overlap, not population-weighted allocation."
+Causal interpretation,DOCUMENTED,Critical,"Interpret findings as ecological associations and predictive relationships, not causal effects."

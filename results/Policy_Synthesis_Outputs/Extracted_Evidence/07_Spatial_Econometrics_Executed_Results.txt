@@ -1,0 +1,1205 @@
+NOTEBOOK: 07_Spatial_Econometrics.ipynb
+WORKSTREAM: Spatial Econometrics
+================================================================================
+
+CELL 1 | OUTPUT 1
+--------------------------------------------------------------------------------
+SPATIAL ECONOMETRICS INITIALIZATION
+================================================================================
+GeoPandas: 1.2.0
+LibPySAL: 4.15.1
+ESDA: 2.10.0
+Spreg: 1.9.2
+
+DATA LOADING
+================================================================================
+Model-eligible observations: 319
+Master geographic observations: 322
+Target: asthma
+Original CRS: EPSG:4326
+
+MATCHED ECONOMETRIC SAMPLE
+================================================================================
+Observations: 318
+District 8 observations: 32
+S0_Socioeconomic: 5 predictors
+S1_Environmental: 5 predictors
+S2_Combined: 10 predictors
+SA_PM_Without_RSEI: 9 predictors
+SB_RSEI_Without_PM: 9 predictors
+SC_Neither_Pollutant: 8 predictors
+
+GEOGRAPHIC ALIGNMENT
+================================================================================
+Aligned observations: 318
+Invalid geometries before repair: 0
+Invalid geometries after repair: 0
+Projected CRS: EPSG:3310
+
+INDEPENDENT QUEEN VALIDATION
+================================================================================
+
+
+CELL 1 | OUTPUT 2
+--------------------------------------------------------------------------------
+/opt/anaconda3/lib/python3.14/site-packages/libpysal/weights/contiguity.py:354: UserWarning: The weights matrix is not fully connected: 
+ There are 2 disconnected components.
+  W.__init__(self, neighbors, ids=ids, **kw)
+/opt/anaconda3/lib/python3.14/site-packages/libpysal/weights/contiguity.py:62: UserWarning: The weights matrix is not fully connected: 
+ There are 2 disconnected components.
+  W.__init__(self, neighbors, ids=ids, **kw)
+/opt/anaconda3/lib/python3.14/site-packages/libpysal/weights/distance.py:164: UserWarning: The weights matrix is not fully connected: 
+ There are 2 disconnected components.
+  W.__init__(self, neighbors, id_order=ids, **kwargs)
+/opt/anaconda3/lib/python3.14/site-packages/libpysal/weights/weights.py:1263: UserWarning: The weights matrix is not fully connected: 
+ There are 2 disconnected components.
+  out_w = W(neighbors, weights, id_order=self.id_order)
+
+
+CELL 1 | OUTPUT 3
+--------------------------------------------------------------------------------
+   LibPySAL_Queen_Edges  Exact_Vertex_Edges  Shared_Edges  LibPySAL_Only  \
+0                   956                 956           956              0   
+
+   Exact_Vertex_Only  Jaccard_Agreement  
+0                  0                1.0  
+
+CELL 1 | OUTPUT 4
+--------------------------------------------------------------------------------
+
+SPATIAL WEIGHTS AUDIT
+================================================================================
+
+
+CELL 1 | OUTPUT 5
+--------------------------------------------------------------------------------
+  Weights  Observations  Directed_Links  Mean_Neighbors  Min_Neighbors  \
+0   Queen           318            1912          6.0126              1   
+1    Rook           318            1540          4.8428              1   
+2   KNN_6           318            2324          7.3082              6   
+
+   Max_Neighbors  Islands  Connected_Components  Largest_Component  \
+0             15        0                     2                297   
+1             15        0                     2                297   
+2             12        0                     2                297   
+
+   Binary_Asymmetric_Links  Mean_Link_Distance_KM  Max_Link_Distance_KM  \
+0                        0                 1.8058               11.2406   
+1                        0                 1.7294                9.5104   
+2                        0                 1.7733                9.1003   
+
+   Row_Standardization_Passed  
+0                        True  
+1                        True  
+2                        True  
+
+CELL 1 | OUTPUT 6
+--------------------------------------------------------------------------------
+Queen islands: []
+Rook islands: []
+KNN_6 islands: []
+
+
+CELL 1 | OUTPUT 7
+--------------------------------------------------------------------------------
+<Figure size 2000x900 with 3 Axes>
+
+CELL 1 | OUTPUT 8
+--------------------------------------------------------------------------------
+
+GLOBAL MORAN'S I
+================================================================================
+
+
+CELL 1 | OUTPUT 9
+--------------------------------------------------------------------------------
+Weights    KNN_6   Queen    Rook
+Variable                        
+RSEIhaz   0.9438  0.9661  0.9704
+asthma    0.9393  0.9426  0.9506
+diesel    0.5790  0.5770  0.6585
+edu       0.6772  0.7182  0.7295
+pm        0.9416  0.9466  0.9520
+pov       0.4923  0.5152  0.5237
+traffic   0.2900  0.3707  0.3964
+
+CELL 1 | OUTPUT 10
+--------------------------------------------------------------------------------
+
+ASTHMA SPATIAL AUTOCORRELATION
+
+
+CELL 1 | OUTPUT 11
+--------------------------------------------------------------------------------
+   Weights Variable  Observations   Moran_I  Expected_I   Z_Normal  P_Normal  \
+0    Queen   asthma           318  0.942646   -0.003155  28.517665       0.0   
+7     Rook   asthma           318  0.950561   -0.003155  25.878576       0.0   
+14   KNN_6   asthma           318  0.939300   -0.003155  32.256622       0.0   
+
+    P_Permutation_Two_Sided  
+0                    0.0001  
+7                    0.0001  
+14                   0.0001  
+
+CELL 1 | OUTPUT 12
+--------------------------------------------------------------------------------
+
+OLS BENCHMARK REPRODUCTION
+================================================================================
+
+
+CELL 1 | OUTPUT 13
+--------------------------------------------------------------------------------
+                  Model  Observations  Predictors      R2  Adjusted_R2  \
+0      S0_Socioeconomic           318           5  0.5519       0.5447   
+1      S1_Environmental           318           5  0.3191       0.3082   
+2           S2_Combined           318          10  0.6055       0.5926   
+3    SA_PM_Without_RSEI           318           9  0.5946       0.5828   
+4    SB_RSEI_Without_PM           318           9  0.5723       0.5598   
+5  SC_Neither_Pollutant           318           8  0.5642       0.5529   
+
+      RMSE      MAE  Log_Likelihood        AIC        BIC  
+0  11.0961   8.9419      -1216.5187  2445.0375  2467.6098  
+1  13.6779  10.7854      -1283.0416  2578.0832  2600.6555  
+2  10.4115   8.0822      -1196.2688  2414.5377  2455.9202  
+3  10.5537   8.2174      -1200.5810  2421.1620  2458.7825  
+4  10.8412   8.5645      -1209.1293  2438.2586  2475.8791  
+5  10.9428   8.7040      -1212.0950  2442.1900  2476.0484  
+
+CELL 1 | OUTPUT 14
+--------------------------------------------------------------------------------
+
+COMBINED MODEL COEFFICIENTS
+
+
+CELL 1 | OUTPUT 15
+--------------------------------------------------------------------------------
+          Model   Variable  Coefficient    HC3_SE   P_Value   CI_Lower  \
+12  S2_Combined  Intercept    32.462075  0.607625  0.000000  31.271153   
+13  S2_Combined      ozone    -0.726247  0.598781  0.225177  -1.899835   
+14  S2_Combined         pm     6.974078  1.672006  0.000030   3.697007   
+15  S2_Combined     diesel     0.569056  0.589913  0.334723  -0.587152   
+16  S2_Combined    traffic    -0.768519  0.628086  0.221107  -1.999544   
+17  S2_Combined    RSEIhaz    -3.986444  1.740325  0.021985  -7.397418   
+18  S2_Combined        edu    10.483914  1.224808  0.000000   8.083334   
+19  S2_Combined       ling    -3.604468  0.942777  0.000132  -5.452277   
+20  S2_Combined        pov     3.308779  1.231986  0.007237   0.894131   
+21  S2_Combined      unemp    -0.094788  0.818856  0.907846  -1.699716   
+22  S2_Combined   housingB     0.049099  1.058450  0.963001  -2.025425   
+
+     CI_Upper  
+12  33.652998  
+13   0.447342  
+14  10.251150  
+15   1.725263  
+16   0.462506  
+17  -0.575470  
+18  12.884494  
+19  -1.756658  
+20   5.723427  
+21   1.510141  
+22   2.123623  
+
+CELL 1 | OUTPUT 16
+--------------------------------------------------------------------------------
+
+HETEROSKEDASTICITY DIAGNOSTICS
+
+
+CELL 1 | OUTPUT 17
+--------------------------------------------------------------------------------
+                  Model  Koenker_BP_Statistic  Koenker_BP_P_Value  \
+0      S0_Socioeconomic              7.133918            0.210870   
+1      S1_Environmental             26.795003            0.000063   
+2           S2_Combined             24.607637            0.006141   
+3    SA_PM_Without_RSEI             26.786763            0.001517   
+4    SB_RSEI_Without_PM             18.161832            0.033342   
+5  SC_Neither_Pollutant             16.756264            0.032750   
+
+   F_Statistic  F_P_Value  
+0     1.431988   0.212376  
+1     5.741688   0.000044  
+2     2.574895   0.005261  
+3     3.147874   0.001197  
+4     2.072912   0.031666  
+5     2.148462   0.031298  
+
+CELL 1 | OUTPUT 18
+--------------------------------------------------------------------------------
+
+PARTNER OLS RECONCILIATION
+================================================================================
+
+
+CELL 1 | OUTPUT 19
+--------------------------------------------------------------------------------
+              Model  Partner_R2  Reproduced_R2  R2_Difference  Partner_RMSE  \
+0  S0_Socioeconomic      0.5519       0.551901       0.000001       11.0961   
+1  S1_Environmental      0.3191       0.319113       0.000013       13.6779   
+2       S2_Combined      0.6055       0.605486      -0.000014       10.4115   
+
+   Reproduced_RMSE  RMSE_Difference  Reconciled  
+0        11.096082        -0.000018        True  
+1        13.677928         0.000028        True  
+2        10.411523         0.000023        True  
+
+CELL 1 | OUTPUT 20
+--------------------------------------------------------------------------------
+
+================================================================================
+SPATIAL DIAGNOSTICS: Queen
+================================================================================
+S0_Socioeconomic | Residual Moran I: 0.6295 | Adjusted LM Error p: 8.460e-04 | Adjusted LM Lag p: 1.577e-28
+S1_Environmental | Residual Moran I: 0.8762 | Adjusted LM Error p: 1.518e-01 | Adjusted LM Lag p: 5.988e-07
+S2_Combined | Residual Moran I: 0.6266 | Adjusted LM Error p: 7.190e-02 | Adjusted LM Lag p: 2.674e-31
+SA_PM_Without_RSEI | Residual Moran I: 0.6609 | Adjusted LM Error p: 1.914e-02 | Adjusted LM Lag p: 4.430e-28
+SB_RSEI_Without_PM | Residual Moran I: 0.6629 | Adjusted LM Error p: 2.454e-02 | Adjusted LM Lag p: 4.677e-29
+SC_Neither_Pollutant | Residual Moran I: 0.6465 | Adjusted LM Error p: 8.857e-03 | Adjusted LM Lag p: 2.537e-29
+
+================================================================================
+SPATIAL DIAGNOSTICS: Rook
+================================================================================
+S0_Socioeconomic | Residual Moran I: 0.6466 | Adjusted LM Error p: 6.245e-02 | Adjusted LM Lag p: 1.790e-26
+S1_Environmental | Residual Moran I: 0.8921 | Adjusted LM Error p: 8.030e-01 | Adjusted LM Lag p: 2.162e-06
+S2_Combined | Residual Moran I: 0.6476 | Adjusted LM Error p: 5.501e-01 | Adjusted LM Lag p: 1.933e-28
+SA_PM_Without_RSEI | Residual Moran I: 0.6788 | Adjusted LM Error p: 2.621e-01 | Adjusted LM Lag p: 1.809e-25
+SB_RSEI_Without_PM | Residual Moran I: 0.6792 | Adjusted LM Error p: 2.785e-01 | Adjusted LM Lag p: 3.764e-26
+SC_Neither_Pollutant | Residual Moran I: 0.6631 | Adjusted LM Error p: 1.745e-01 | Adjusted LM Lag p: 1.441e-26
+
+================================================================================
+SPATIAL DIAGNOSTICS: KNN_6
+================================================================================
+S0_Socioeconomic | Residual Moran I: 0.5998 | Adjusted LM Error p: 2.917e-09 | Adjusted LM Lag p: 3.915e-31
+S1_Environmental | Residual Moran I: 0.8705 | Adjusted LM Error p: 1.062e-02 | Adjusted LM Lag p: 8.310e-08
+S2_Combined | Residual Moran I: 0.5979 | Adjusted LM Error p: 2.749e-05 | Adjusted LM Lag p: 1.760e-34
+SA_PM_Without_RSEI | Residual Moran I: 0.6379 | Adjusted LM Error p: 3.529e-07 | Adjusted LM Lag p: 2.679e-30
+SB_RSEI_Without_PM | Residual Moran I: 0.6417 | Adjusted LM Error p: 8.904e-07 | Adjusted LM Lag p: 1.414e-31
+SC_Neither_Pollutant | Residual Moran I: 0.6230 | Adjusted LM Error p: 1.491e-07 | Adjusted LM Lag p: 6.896e-32
+
+RESIDUAL SPATIAL AUTOCORRELATION
+================================================================================
+
+
+CELL 1 | OUTPUT 21
+--------------------------------------------------------------------------------
+Weights                KNN_6   Queen    Rook
+Model                                       
+S0_Socioeconomic      0.5998  0.6295  0.6466
+S1_Environmental      0.8705  0.8762  0.8921
+S2_Combined           0.5979  0.6266  0.6476
+SA_PM_Without_RSEI    0.6379  0.6609  0.6788
+SB_RSEI_Without_PM    0.6417  0.6629  0.6792
+SC_Neither_Pollutant  0.6230  0.6465  0.6631
+
+CELL 1 | OUTPUT 22
+--------------------------------------------------------------------------------
+
+COMBINED MODEL — LM DIAGNOSTICS
+
+
+CELL 1 | OUTPUT 23
+--------------------------------------------------------------------------------
+   Weights        Model               Test   Statistic        P_Value  \
+10   Queen  S2_Combined           LM_Error  350.242886   3.751870e-78   
+11   Queen  S2_Combined             LM_Lag  482.422468  6.347794e-107   
+12   Queen  S2_Combined  Adjusted_LM_Error    3.239046   7.190251e-02   
+13   Queen  S2_Combined    Adjusted_LM_Lag  135.418627   2.674051e-31   
+14   Queen  S2_Combined           LM_SARMA  485.661514  3.466908e-106   
+40    Rook  S2_Combined           LM_Error  304.025009   4.373977e-68   
+41    Rook  S2_Combined             LM_Lag  426.020067   1.194344e-94   
+42    Rook  S2_Combined  Adjusted_LM_Error    0.357165   5.500847e-01   
+43    Rook  S2_Combined    Adjusted_LM_Lag  122.352223   1.932888e-28   
+44    Rook  S2_Combined           LM_SARMA  426.377233   2.590361e-93   
+70   KNN_6  S2_Combined           LM_Error  409.135747   5.652657e-91   
+71   KNN_6  S2_Combined             LM_Lag  541.521155  8.800540e-120   
+72   KNN_6  S2_Combined  Adjusted_LM_Error   17.584189   2.748642e-05   
+73   KNN_6  S2_Combined    Adjusted_LM_Lag  149.969597   1.760375e-34   
+74   KNN_6  S2_Combined           LM_SARMA  559.105344  3.906764e-122   
+
+    Significant_05  
+10            True  
+11            True  
+12           False  
+13            True  
+14            True  
+40            True  
+41            True  
+42           False  
+43            True  
+44            True  
+70            True  
+71            True  
+72            True  
+73            True  
+74            True  
+
+CELL 1 | OUTPUT 24
+--------------------------------------------------------------------------------
+
+SPATIAL MODEL GUIDANCE
+================================================================================
+
+
+CELL 1 | OUTPUT 25
+--------------------------------------------------------------------------------
+   Weights                 Model  Adjusted_LM_Error_P  Adjusted_LM_Lag_P  \
+0    KNN_6      S0_Socioeconomic         2.916639e-09       3.915426e-31   
+1    KNN_6      S1_Environmental         1.062135e-02       8.310208e-08   
+2    KNN_6           S2_Combined         2.748642e-05       1.760375e-34   
+3    KNN_6    SA_PM_Without_RSEI         3.528807e-07       2.679234e-30   
+4    KNN_6    SB_RSEI_Without_PM         8.903668e-07       1.414061e-31   
+5    KNN_6  SC_Neither_Pollutant         1.491206e-07       6.896369e-32   
+6    Queen      S0_Socioeconomic         8.460305e-04       1.576963e-28   
+7    Queen      S1_Environmental         1.517823e-01       5.988038e-07   
+8    Queen           S2_Combined         7.190251e-02       2.674051e-31   
+9    Queen    SA_PM_Without_RSEI         1.914214e-02       4.430117e-28   
+10   Queen    SB_RSEI_Without_PM         2.454413e-02       4.677015e-29   
+11   Queen  SC_Neither_Pollutant         8.856740e-03       2.537096e-29   
+12    Rook      S0_Socioeconomic         6.244758e-02       1.789862e-26   
+13    Rook      S1_Environmental         8.029820e-01       2.161541e-06   
+14    Rook           S2_Combined         5.500847e-01       1.932888e-28   
+15    Rook    SA_PM_Without_RSEI         2.621254e-01       1.809156e-25   
+16    Rook    SB_RSEI_Without_PM         2.785055e-01       3.764091e-26   
+17    Rook  SC_Neither_Pollutant         1.745390e-01       1.440573e-26   
+
+                    Diagnostic_Guidance  
+0   Both supported; compare SAR and SEM  
+1   Both supported; compare SAR and SEM  
+2   Both supported; compare SAR and SEM  
+3   Both supported; compare SAR and SEM  
+4   Both supported; compare SAR and SEM  
+5   Both supported; compare SAR and SEM  
+6   Both supported; compare SAR and SEM  
+7                           SAR favored  
+8                           SAR favored  
+9   Both supported; compare SAR and SEM  
+10  Both supported; compare SAR and SEM  
+11  Both supported; compare SAR and SEM  
+12                          SAR favored  
+13                          SAR favored  
+14                          SAR favored  
+15                          SAR favored  
+16                          SAR favored  
+17                          SAR favored  
+
+CELL 1 | OUTPUT 26
+--------------------------------------------------------------------------------
+<Figure size 1700x1100 with 6 Axes>
+
+CELL 1 | OUTPUT 27
+--------------------------------------------------------------------------------
+<Figure size 1000x1200 with 2 Axes>
+
+CELL 1 | OUTPUT 28
+--------------------------------------------------------------------------------
+<Figure size 900x600 with 2 Axes>
+
+CELL 1 | OUTPUT 29
+--------------------------------------------------------------------------------
+
+================================================================================
+STEP 25 COMPLETE
+================================================================================
+Original eligible observations: 319
+Matched econometric observations: 318
+District 8 observations: 32
+Spatial weight specifications: 3
+OLS specifications: 6
+Spatial OLS diagnostic models: 18
+Global Moran tests: 21
+Residual Moran tests: 18
+LM diagnostic tests: 90
+Partner OLS reconciliation: PASSED
+Spatial weights integrity: PASSED
+Master dataset modified: No
+CSV files exported: 16
+Visualizations exported: 4
+GeoJSON files exported: 1
+JSON files exported: 2
+Total files exported: 23
+Elapsed seconds: 6.85
+Output directory: /Users/e-money/Documents/MSBA 503 PROJ/Spatial_Econometrics_Outputs
+
+PRIMARY MODEL GUIDANCE
+
+
+CELL 1 | OUTPUT 30
+--------------------------------------------------------------------------------
+  Weights        Model  Adjusted_LM_Error_P  Adjusted_LM_Lag_P  \
+8   Queen  S2_Combined             0.071903       2.674051e-31   
+
+  Diagnostic_Guidance  
+8         SAR favored  
+
+CELL 1 | OUTPUT 31
+--------------------------------------------------------------------------------
+
+NEXT: STEP 26 — SAR AND SEM ESTIMATION
+
+
+CELL 2 | OUTPUT 1
+--------------------------------------------------------------------------------
+Collecting numpy<2.5,>=2.0
+  Downloading numpy-2.4.6-cp314-cp314-macosx_14_0_arm64.whl.metadata (6.6 kB)
+Downloading numpy-2.4.6-cp314-cp314-macosx_14_0_arm64.whl (5.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.2/5.2 MB 48.7 MB/s  0:00:00
+[?25hInstalling collected packages: numpy
+  Attempting uninstall: numpy
+    Found existing installation: numpy 2.5.4
+    Uninstalling numpy-2.5.4:
+      Successfully uninstalled numpy-2.5.4
+Successfully installed numpy-2.4.6
+Note: you may need to restart the kernel to use updated packages.
+
+
+CELL 3 | OUTPUT 1
+--------------------------------------------------------------------------------
+NumPy: 2.4.6
+Numba: 0.65.1
+LibPySAL: 4.15.1
+ESDA: 2.10.0
+Spreg: 1.9.2
+
+PACKAGE COMPATIBILITY: PASSED
+
+
+CELL 4 | OUTPUT 1
+--------------------------------------------------------------------------------
+REGISTERING OLS BENCHMARKS
+================================================================================
+OLS benchmarks registered: 6
+
+================================================================================
+Queen | S0_Socioeconomic
+================================================================================
+ML_Lag
+SAR | Spatial parameter: 0.9301 | Fitted RMSE: 7.8370 | Innovation Moran I: -0.0178
+ML_Error
+SEM | Spatial parameter: 0.9734 | Fitted RMSE: 15.9038 | Innovation Moran I: -0.0114
+
+================================================================================
+Queen | S1_Environmental
+================================================================================
+ML_Lag
+SAR | Spatial parameter: 0.9682 | Fitted RMSE: 14.3439 | Innovation Moran I: 0.0056
+ML_Error
+SEM | Spatial parameter: 0.9756 | Fitted RMSE: 17.1363 | Innovation Moran I: -0.0068
+
+================================================================================
+Queen | S2_Combined
+================================================================================
+ML_Lag
+SAR | Spatial parameter: 0.9301 | Fitted RMSE: 7.4115 | Innovation Moran I: -0.0297
+ML_Error
+SEM | Spatial parameter: 0.9743 | Fitted RMSE: 16.4907 | Innovation Moran I: -0.0179
+
+================================================================================
+Queen | SA_PM_Without_RSEI
+================================================================================
+ML_Lag
+SAR | Spatial parameter: 0.9307 | Fitted RMSE: 7.5678 | Innovation Moran I: -0.0292
+ML_Error
+SEM | Spatial parameter: 0.9753 | Fitted RMSE: 16.8483 | Innovation Moran I: -0.0160
+
+================================================================================
+Queen | SB_RSEI_Without_PM
+================================================================================
+ML_Lag
+SAR | Spatial parameter: 0.9311 | Fitted RMSE: 7.4803 | Innovation Moran I: -0.0301
+ML_Error
+SEM | Spatial parameter: 0.9745 | Fitted RMSE: 16.5478 | Innovation Moran I: -0.0172
+
+================================================================================
+Queen | SC_Neither_Pollutant
+================================================================================
+ML_Lag
+SAR | Spatial parameter: 0.9309 | Fitted RMSE: 7.5358 | Innovation Moran I: -0.0296
+ML_Error
+SEM | Spatial parameter: 0.9755 | Fitted RMSE: 16.9406 | Innovation Moran I: -0.0150
+
+================================================================================
+Rook | S0_Socioeconomic
+================================================================================
+ML_Lag
+SAR | Spatial parameter: 0.9360 | Fitted RMSE: 7.8652 | Innovation Moran I: 0.0231
+ML_Error
+SEM | Spatial parameter: 0.9747 | Fitted RMSE: 15.9317 | Innovation Moran I: 0.0222
+
+================================================================================
+Rook | S1_Environmental
+================================================================================
+ML_Lag
+SAR | Spatial parameter: 0.9695 | Fitted RMSE: 14.0265 | Innovation Moran I: 0.0334
+ML_Error
+SEM | Spatial parameter: 0.9758 | Fitted RMSE: 16.6099 | Innovation Moran I: 0.0247
+
+================================================================================
+Rook | S2_Combined
+================================================================================
+ML_Lag
+SAR | Spatial parameter: 0.9358 | Fitted RMSE: 7.6041 | Innovation Moran I: 0.0135
+ML_Error
+SEM | Spatial parameter: 0.9747 | Fitted RMSE: 16.0239 | Innovation Moran I: 0.0183
+
+================================================================================
+Rook | SA_PM_Without_RSEI
+================================================================================
+ML_Lag
+SAR | Spatial parameter: 0.9364 | Fitted RMSE: 7.7865 | Innovation Moran I: 0.0140
+ML_Error
+SEM | Spatial parameter: 0.9754 | Fitted RMSE: 16.3132 | Innovation Moran I: 0.0191
+
+================================================================================
+Rook | SB_RSEI_Without_PM
+================================================================================
+ML_Lag
+SAR | Spatial parameter: 0.9373 | Fitted RMSE: 7.7334 | Innovation Moran I: 0.0128
+ML_Error
+SEM | Spatial parameter: 0.9748 | Fitted RMSE: 16.0794 | Innovation Moran I: 0.0189
+
+================================================================================
+Rook | SC_Neither_Pollutant
+================================================================================
+ML_Lag
+SAR | Spatial parameter: 0.9375 | Fitted RMSE: 7.6756 | Innovation Moran I: 0.0123
+ML_Error
+SEM | Spatial parameter: 0.9756 | Fitted RMSE: 16.3983 | Innovation Moran I: 0.0199
+
+================================================================================
+KNN_6 | S0_Socioeconomic
+================================================================================
+ML_Lag
+SAR | Spatial parameter: 0.9179 | Fitted RMSE: 7.9522 | Innovation Moran I: -0.0005
+ML_Error
+SEM | Spatial parameter: 0.9668 | Fitted RMSE: 15.6119 | Innovation Moran I: -0.0000
+
+================================================================================
+KNN_6 | S1_Environmental
+================================================================================
+ML_Lag
+SAR | Spatial parameter: 0.9608 | Fitted RMSE: 14.1959 | Innovation Moran I: 0.0265
+ML_Error
+SEM | Spatial parameter: 0.9667 | Fitted RMSE: 15.6054 | Innovation Moran I: 0.0062
+
+================================================================================
+KNN_6 | S2_Combined
+================================================================================
+ML_Lag
+SAR | Spatial parameter: 0.9179 | Fitted RMSE: 7.5848 | Innovation Moran I: -0.0087
+ML_Error
+SEM | Spatial parameter: 0.9642 | Fitted RMSE: 14.8511 | Innovation Moran I: -0.0108
+
+================================================================================
+KNN_6 | SA_PM_Without_RSEI
+================================================================================
+ML_Lag
+SAR | Spatial parameter: 0.9183 | Fitted RMSE: 7.6611 | Innovation Moran I: -0.0083
+ML_Error
+SEM | Spatial parameter: 0.9669 | Fitted RMSE: 15.6014 | Innovation Moran I: -0.0021
+
+================================================================================
+KNN_6 | SB_RSEI_Without_PM
+================================================================================
+ML_Lag
+SAR | Spatial parameter: 0.9186 | Fitted RMSE: 7.6221 | Innovation Moran I: -0.0089
+ML_Error
+SEM | Spatial parameter: 0.9644 | Fitted RMSE: 14.9297 | Innovation Moran I: -0.0107
+
+================================================================================
+KNN_6 | SC_Neither_Pollutant
+================================================================================
+ML_Lag
+SAR | Spatial parameter: 0.9185 | Fitted RMSE: 7.6432 | Innovation Moran I: -0.0086
+ML_Error
+SEM | Spatial parameter: 0.9676 | Fitted RMSE: 15.9104 | Innovation Moran I: -0.0004
+
+FINAL MODEL FIT REGISTER
+================================================================================
+
+
+CELL 4 | OUTPUT 2
+--------------------------------------------------------------------------------
+   Family Weights                 Model  Observations  Predictors  \
+18    SAR    Rook      S0_Socioeconomic           318           5   
+28    SAR    Rook  SC_Neither_Pollutant           318           8   
+24    SAR    Rook    SA_PM_Without_RSEI           318           9   
+26    SAR    Rook    SB_RSEI_Without_PM           318           9   
+22    SAR    Rook           S2_Combined           318          10   
+19    SEM    Rook      S0_Socioeconomic           318           5   
+29    SEM    Rook  SC_Neither_Pollutant           318           8   
+27    SEM    Rook    SB_RSEI_Without_PM           318           9   
+25    SEM    Rook    SA_PM_Without_RSEI           318           9   
+23    SEM    Rook           S2_Combined           318          10   
+20    SAR    Rook      S1_Environmental           318           5   
+21    SEM    Rook      S1_Environmental           318           5   
+6     SAR   Queen      S0_Socioeconomic           318           5   
+16    SAR   Queen  SC_Neither_Pollutant           318           8   
+14    SAR   Queen    SB_RSEI_Without_PM           318           9   
+12    SAR   Queen    SA_PM_Without_RSEI           318           9   
+10    SAR   Queen           S2_Combined           318          10   
+30    SAR   KNN_6      S0_Socioeconomic           318           5   
+40    SAR   KNN_6  SC_Neither_Pollutant           318           8   
+36    SAR   KNN_6    SA_PM_Without_RSEI           318           9   
+38    SAR   KNN_6    SB_RSEI_Without_PM           318           9   
+7     SEM   Queen      S0_Socioeconomic           318           5   
+34    SAR   KNN_6           S2_Combined           318          10   
+17    SEM   Queen  SC_Neither_Pollutant           318           8   
+15    SEM   Queen    SB_RSEI_Without_PM           318           9   
+13    SEM   Queen    SA_PM_Without_RSEI           318           9   
+11    SEM   Queen           S2_Combined           318          10   
+8     SAR   Queen      S1_Environmental           318           5   
+9     SEM   Queen      S1_Environmental           318           5   
+31    SEM   KNN_6      S0_Socioeconomic           318           5   
+39    SEM   KNN_6    SB_RSEI_Without_PM           318           9   
+41    SEM   KNN_6  SC_Neither_Pollutant           318           8   
+35    SEM   KNN_6           S2_Combined           318          10   
+37    SEM   KNN_6    SA_PM_Without_RSEI           318           9   
+33    SEM   KNN_6      S1_Environmental           318           5   
+32    SAR   KNN_6      S1_Environmental           318           5   
+2     OLS    None           S2_Combined           318          10   
+3     OLS    None    SA_PM_Without_RSEI           318           9   
+4     OLS    None    SB_RSEI_Without_PM           318           9   
+5     OLS    None  SC_Neither_Pollutant           318           8   
+0     OLS    None      S0_Socioeconomic           318           5   
+1     OLS    None      S1_Environmental           318           5   
+
+    Spatial_Parameter  Log_Likelihood  Parameter_Count        AIC        BIC  \
+18             0.9360       -849.2336                8  1714.4672  1744.5636   
+28             0.9375       -848.2946               11  1718.5892  1759.9717   
+24             0.9364       -848.2389               12  1720.4778  1765.6224   
+26             0.9373       -848.2890               12  1720.5780  1765.7226   
+22             0.9358       -848.1871               13  1722.3741  1771.2808   
+19             0.9747       -860.7209                8  1737.4419  1767.5383   
+29             0.9756       -860.2538               11  1742.5076  1783.8902   
+27             0.9748       -860.0919               12  1744.1838  1789.3284   
+25             0.9754       -860.2215               12  1744.4429  1789.5875   
+23             0.9747       -860.0708               13  1746.1415  1795.0482   
+20             0.9695       -866.4297                8  1748.8593  1778.9557   
+21             0.9758       -867.6819                8  1751.3638  1781.4602   
+6              0.9301       -868.0688                8  1752.1376  1782.2340   
+16             0.9309       -866.5462               11  1755.0923  1796.4749   
+14             0.9311       -866.5427               12  1757.0854  1802.2300   
+12             0.9307       -866.5435               12  1757.0870  1802.2316   
+10             0.9301       -866.5081               13  1759.0163  1807.9229   
+30             0.9179       -878.4103                8  1772.8207  1802.9171   
+40             0.9185       -877.2129               11  1776.4258  1817.8084   
+36             0.9183       -877.2116               12  1778.4232  1823.5678   
+38             0.9186       -877.2122               12  1778.4244  1823.5690   
+7              0.9734       -881.6168                8  1779.2336  1809.3300   
+34             0.9179       -877.2004               13  1780.4008  1829.3075   
+17             0.9755       -880.1368               11  1782.2736  1823.6562   
+15             0.9745       -879.9537               12  1783.9074  1829.0520   
+13             0.9753       -880.0949               12  1784.1897  1829.3343   
+11             0.9743       -879.9261               13  1785.8523  1834.7589   
+8              0.9682       -886.2639                8  1788.5278  1818.6242   
+9              0.9756       -886.4923                8  1788.9846  1819.0810   
+31             0.9668       -892.8739                8  1801.7477  1831.8442   
+39             0.9644       -890.7389               12  1805.4778  1850.6224   
+41             0.9676       -892.5661               11  1807.1322  1848.5148   
+35             0.9642       -890.6729               13  1807.3458  1856.2524   
+37             0.9669       -892.2485               12  1808.4970  1853.6416   
+33             0.9667       -900.1240                8  1816.2481  1846.3445   
+32             0.9608       -901.0397                8  1818.0794  1848.1758   
+2                 NaN      -1196.2688               12  2416.5377  2461.6823   
+3                 NaN      -1200.5810               11  2423.1620  2464.5445   
+4                 NaN      -1209.1293               11  2440.2586  2481.6411   
+5                 NaN      -1212.0950               10  2444.1900  2481.8105   
+0                 NaN      -1216.5187                7  2447.0375  2473.3718   
+1                 NaN      -1283.0416                7  2580.0832  2606.4175   
+
+    Fitted_R2  Fitted_RMSE  Fitted_MAE  Fitted_Bias  Structural_RMSE  
+18     0.7749       7.8652      6.1040      -0.4547           2.9783  
+28     0.7856       7.6756      6.1572      -0.6602           2.9664  
+24     0.7793       7.7865      6.2468      -0.6526           2.9681  
+26     0.7823       7.7334      6.2179      -0.6623           2.9667  
+22     0.7896       7.6041      6.0496      -0.6299           2.9690  
+19     0.0762      15.9317     13.2443      -1.1065          15.9317  
+29     0.0213      16.3983     13.7312      -1.0550          16.3983  
+27     0.0590      16.0794     13.3654      -1.1140          16.0794  
+25     0.0315      16.3132     13.6328      -1.0385          16.3132  
+23     0.0655      16.0239     13.2959      -1.0986          16.0239  
+20     0.2840      14.0265     11.0813      -0.6434           3.0572  
+21    -0.0041      16.6099     13.7755      -0.8134          16.6099  
+6      0.7765       7.8370      6.1543      -0.2715           3.2446  
+16     0.7933       7.5358      6.1115      -0.5854           3.2275  
+14     0.7964       7.4803      6.0647      -0.5817           3.2272  
+12     0.7916       7.5678      6.1302      -0.5850           3.2280  
+10     0.8001       7.4115      5.9639      -0.5617           3.2287  
+30     0.7699       7.9522      6.0840      -0.4061           3.4160  
+40     0.7874       7.6432      5.9894      -0.3315           3.4021  
+36     0.7864       7.6611      5.9977      -0.3300           3.4025  
+38     0.7886       7.6221      5.9728      -0.3311           3.4020  
+7      0.0795      15.9038     13.1699      -1.5361          15.9038  
+34     0.7906       7.5848      5.9130      -0.3209           3.4030  
+17    -0.0445      16.9406     14.1697      -1.9901          16.9406  
+15     0.0034      16.5478     13.7376      -2.0446          16.5478  
+13    -0.0331      16.8483     14.0643      -1.9607          16.8483  
+11     0.0103      16.4907     13.6641      -2.0188          16.4907  
+8      0.2512      14.3439     11.1616      -1.5356           3.3436  
+9     -0.0687      17.1363     14.1338      -2.0745          17.1363  
+31     0.1130      15.6119     12.9687      -1.1501          15.6119  
+39     0.1888      14.9297     12.0698      -1.1268          14.9297  
+41     0.0787      15.9104     13.2791      -1.1571          15.9104  
+35     0.1973      14.8511     11.9660      -1.0697          14.8511  
+37     0.1141      15.6014     12.9223      -1.0205          15.6014  
+33     0.1137      15.6054     12.4092      -1.4525          15.6054  
+32     0.2666      14.1959     10.9431      -1.2223           3.5674  
+2      0.6055      10.4115      8.0822      -0.0000          10.4115  
+3      0.5946      10.5537      8.2174      -0.0000          10.5537  
+4      0.5723      10.8412      8.5645      -0.0000          10.8412  
+5      0.5642      10.9428      8.7040      -0.0000          10.9428  
+0      0.5519      11.0961      8.9419      -0.0000          11.0961  
+1      0.3191      13.6779     10.7854      -0.0000          13.6779  
+
+CELL 4 | OUTPUT 3
+--------------------------------------------------------------------------------
+
+PRIMARY MODEL COMPARISON — QUEEN
+================================================================================
+
+
+CELL 4 | OUTPUT 4
+--------------------------------------------------------------------------------
+  Family Weights        Model  Observations  Predictors  Spatial_Parameter  \
+1    SAR   Queen  S2_Combined           318          10             0.9301   
+2    SEM   Queen  S2_Combined           318          10             0.9743   
+0    OLS    None  S2_Combined           318          10                NaN   
+
+   Log_Likelihood  Parameter_Count        AIC        BIC  Fitted_R2  \
+1       -866.5081               13  1759.0163  1807.9229     0.8001   
+2       -879.9261               13  1785.8523  1834.7589     0.0103   
+0      -1196.2688               12  2416.5377  2461.6823     0.6055   
+
+   Fitted_RMSE  Fitted_MAE  Fitted_Bias  Structural_RMSE  Moran_I  \
+1       7.4115      5.9639      -0.5617           3.2287  -0.0297   
+2      16.4907     13.6641      -2.0188          16.4907  -0.0179   
+0      10.4115      8.0822      -0.0000          10.4115   0.6266   
+
+   Descriptive_Permutation_P  Delta_AIC  Absolute_Moran_Reduction_Pct  
+1                     0.4190     0.0000                       95.2535  
+2                     0.6575    26.8360                       97.1505  
+0                     0.0001   657.5214                        0.0000  
+
+CELL 4 | OUTPUT 5
+--------------------------------------------------------------------------------
+
+PRIMARY COEFFICIENT COMPARISON
+================================================================================
+
+
+CELL 4 | OUTPUT 6
+--------------------------------------------------------------------------------
+Family         OLS     SAR      SEM
+Variable                           
+Intercept  32.4621  2.2318  30.4433
+RSEIhaz    -3.9864 -0.1125   0.6724
+diesel      0.5691 -0.0217   0.0011
+edu        10.4839  1.1712   0.5627
+housingB    0.0491 -0.1576  -0.0937
+lambda         NaN     NaN   0.9743
+ling       -3.6045 -0.0207   0.3306
+ozone      -0.7262  0.1454   2.2996
+pm          6.9741  0.1137   0.2221
+pov         3.3088  0.7033   0.6283
+rho            NaN  0.9301      NaN
+traffic    -0.7685 -0.3022  -0.1768
+unemp      -0.0948 -0.0958  -0.2346
+
+CELL 4 | OUTPUT 7
+--------------------------------------------------------------------------------
+
+POLLUTANT STABILITY — QUEEN
+
+
+CELL 4 | OUTPUT 8
+--------------------------------------------------------------------------------
+    Family Weights               Model Variable  Coefficient        SE  \
+14     OLS    None         S2_Combined       pm     6.974078  1.672006   
+17     OLS    None         S2_Combined  RSEIhaz    -3.986444  1.740325   
+25     OLS    None  SA_PM_Without_RSEI       pm     3.631293  0.876678   
+37     OLS    None  SB_RSEI_Without_PM  RSEIhaz     1.868852  0.747300   
+82     SAR   Queen         S2_Combined       pm     0.113662  0.425240   
+85     SAR   Queen         S2_Combined  RSEIhaz    -0.112461  0.418136   
+94     SEM   Queen         S2_Combined       pm     0.222088  0.943669   
+97     SEM   Queen         S2_Combined  RSEIhaz     0.672385  1.136698   
+106    SAR   Queen  SA_PM_Without_RSEI       pm     0.017064  0.239993   
+117    SEM   Queen  SA_PM_Without_RSEI       pm     0.272921  0.938651   
+130    SAR   Queen  SB_RSEI_Without_PM  RSEIhaz    -0.019095  0.235065   
+141    SEM   Queen  SB_RSEI_Without_PM  RSEIhaz     0.697573  1.130253   
+
+      P_Value  CI_Lower   CI_Upper       Inference Direction  Significant_05  
+14   0.000030  3.697007  10.251150             HC3  Positive            True  
+17   0.021985 -7.397418  -0.575470             HC3  Negative            True  
+25   0.000034  1.913036   5.349550             HC3  Positive            True  
+37   0.012391  0.404172   3.333533             HC3  Positive            True  
+82   0.789247 -0.719810   0.947133  ML model-based  Positive           False  
+85   0.787962 -0.932008   0.707086  ML model-based  Negative           False  
+94   0.813941 -1.627503   2.071678  ML model-based  Positive           False  
+97   0.554169 -1.555542   2.900313  ML model-based  Positive           False  
+106  0.943315 -0.453322   0.487451  ML model-based  Positive           False  
+117  0.771236 -1.566834   2.112676  ML model-based  Positive           False  
+130  0.935258 -0.479823   0.441634  ML model-based  Negative           False  
+141  0.537114 -1.517724   2.912869  ML model-based  Positive           False  
+
+CELL 4 | OUTPUT 9
+--------------------------------------------------------------------------------
+
+SAR DIRECT, INDIRECT AND TOTAL IMPACTS
+================================================================================
+
+
+CELL 4 | OUTPUT 10
+--------------------------------------------------------------------------------
+   Weights        Model              Geography  Variable  Coefficient     Rho  \
+20   Queen  S2_Combined               Citywide     ozone       0.1454  0.9301   
+21   Queen  S2_Combined  District 8 recipients     ozone       0.1454  0.9301   
+22   Queen  S2_Combined               Citywide        pm       0.1137  0.9301   
+23   Queen  S2_Combined  District 8 recipients        pm       0.1137  0.9301   
+24   Queen  S2_Combined               Citywide    diesel      -0.0217  0.9301   
+25   Queen  S2_Combined  District 8 recipients    diesel      -0.0217  0.9301   
+26   Queen  S2_Combined               Citywide   traffic      -0.3022  0.9301   
+27   Queen  S2_Combined  District 8 recipients   traffic      -0.3022  0.9301   
+28   Queen  S2_Combined               Citywide   RSEIhaz      -0.1125  0.9301   
+29   Queen  S2_Combined  District 8 recipients   RSEIhaz      -0.1125  0.9301   
+30   Queen  S2_Combined               Citywide       edu       1.1712  0.9301   
+31   Queen  S2_Combined  District 8 recipients       edu       1.1712  0.9301   
+32   Queen  S2_Combined               Citywide      ling      -0.0207  0.9301   
+33   Queen  S2_Combined  District 8 recipients      ling      -0.0207  0.9301   
+34   Queen  S2_Combined               Citywide       pov       0.7033  0.9301   
+35   Queen  S2_Combined  District 8 recipients       pov       0.7033  0.9301   
+36   Queen  S2_Combined               Citywide     unemp      -0.0958  0.9301   
+37   Queen  S2_Combined  District 8 recipients     unemp      -0.0958  0.9301   
+38   Queen  S2_Combined               Citywide  housingB      -0.1576  0.9301   
+39   Queen  S2_Combined  District 8 recipients  housingB      -0.1576  0.9301   
+
+    Direct_Impact  Indirect_Impact  Total_Impact  
+20         0.2245           1.8559        2.0805  
+21         0.2526           1.8279        2.0805  
+22         0.1755           1.4503        1.6258  
+23         0.1974           1.4284        1.6258  
+24        -0.0335          -0.2765       -0.3100  
+25        -0.0376          -0.2723       -0.3100  
+26        -0.4665          -3.8556       -4.3221  
+27        -0.5247          -3.7973       -4.3221  
+28        -0.1736          -1.4350       -1.6086  
+29        -0.1953          -1.4133       -1.6086  
+30         1.8081          14.9451       16.7532  
+31         2.0340          14.7191       16.7532  
+32        -0.0319          -0.2636       -0.2955  
+33        -0.0359          -0.2596       -0.2955  
+34         1.0858           8.9746       10.0603  
+35         1.2214           8.8389       10.0603  
+36        -0.1479          -1.2228       -1.3708  
+37        -0.1664          -1.2043       -1.3708  
+38        -0.2433          -2.0112       -2.2546  
+39        -0.2737          -1.9808       -2.2546  
+
+CELL 4 | OUTPUT 11
+--------------------------------------------------------------------------------
+
+PM2.5 SPATIAL IMPACT SENSITIVITY
+
+
+CELL 4 | OUTPUT 12
+--------------------------------------------------------------------------------
+    Weights               Model              Geography Variable  Coefficient  \
+22    Queen         S2_Combined               Citywide       pm       0.1137   
+23    Queen         S2_Combined  District 8 recipients       pm       0.1137   
+42    Queen  SA_PM_Without_RSEI               Citywide       pm       0.0171   
+43    Queen  SA_PM_Without_RSEI  District 8 recipients       pm       0.0171   
+114    Rook         S2_Combined               Citywide       pm       0.1792   
+115    Rook         S2_Combined  District 8 recipients       pm       0.1792   
+134    Rook  SA_PM_Without_RSEI               Citywide       pm       0.0718   
+135    Rook  SA_PM_Without_RSEI  District 8 recipients       pm       0.0718   
+206   KNN_6         S2_Combined               Citywide       pm       0.0701   
+207   KNN_6         S2_Combined  District 8 recipients       pm       0.0701   
+226   KNN_6  SA_PM_Without_RSEI               Citywide       pm       0.0128   
+227   KNN_6  SA_PM_Without_RSEI  District 8 recipients       pm       0.0128   
+
+        Rho  Direct_Impact  Indirect_Impact  Total_Impact  
+22   0.9301         0.1755           1.4503        1.6258  
+23   0.9301         0.1974           1.4284        1.6258  
+42   0.9307         0.0264           0.2198        0.2462  
+43   0.9307         0.0297           0.2164        0.2462  
+114  0.9358         0.2957           2.4937        2.7894  
+115  0.9358         0.3377           2.4516        2.7894  
+134  0.9364         0.1188           1.0107        1.1296  
+135  0.9364         0.1359           0.9937        1.1296  
+206  0.9179         0.1037           0.7502        0.8539  
+207  0.9179         0.1088           0.7451        0.8539  
+226  0.9183         0.0189           0.1372        0.1561  
+227  0.9183         0.0198           0.1363        0.1561  
+
+CELL 4 | OUTPUT 13
+--------------------------------------------------------------------------------
+
+SPATIAL WEIGHTS ROBUSTNESS
+================================================================================
+
+
+CELL 4 | OUTPUT 14
+--------------------------------------------------------------------------------
+  Family Weights  Spatial_Parameter        AIC        BIC  Fitted_R2  \
+0    SAR   Queen             0.9301  1759.0163  1807.9229     0.8001   
+1    SEM   Queen             0.9743  1785.8523  1834.7589     0.0103   
+2    SAR    Rook             0.9358  1722.3741  1771.2808     0.7896   
+3    SEM    Rook             0.9747  1746.1415  1795.0482     0.0655   
+4    SAR   KNN_6             0.9179  1780.4008  1829.3075     0.7906   
+5    SEM   KNN_6             0.9642  1807.3458  1856.2524     0.1973   
+
+   Fitted_RMSE  Moran_I  Descriptive_Permutation_P  
+0       7.4115  -0.0297                     0.4190  
+1      16.4907  -0.0179                     0.6575  
+2       7.6041   0.0135                     0.6527  
+3      16.0239   0.0183                     0.5581  
+4       7.5848  -0.0087                     0.8534  
+5      14.8511  -0.0108                     0.7947  
+
+CELL 4 | OUTPUT 15
+--------------------------------------------------------------------------------
+
+DISTRICT 8 PRIMARY MODEL FIT
+================================================================================
+
+
+CELL 4 | OUTPUT 16
+--------------------------------------------------------------------------------
+    Family Weights        Model  District  Observations  Actual_Mean  \
+25     OLS    None  S2_Combined         8            32        49.18   
+97     SAR   Queen  S2_Combined         8            32        49.18   
+106    SEM   Queen  S2_Combined         8            32        49.18   
+
+     Fitted_Mean      R2     RMSE      MAE     Bias  
+25       50.3671 -0.6266  12.1368  10.1910   1.1871  
+97       53.2257  0.1554   8.7457   7.6690   4.0457  
+106      32.3861 -3.3512  19.8505  16.7939 -16.7939  
+
+CELL 4 | OUTPUT 17
+--------------------------------------------------------------------------------
+NOTE: These are in-sample fitted results, not spatial cross-validation predictions.
+
+
+CELL 4 | OUTPUT 18
+--------------------------------------------------------------------------------
+<Figure size 1600x500 with 3 Axes>
+
+CELL 4 | OUTPUT 19
+--------------------------------------------------------------------------------
+<Figure size 1100x800 with 1 Axes>
+
+CELL 4 | OUTPUT 20
+--------------------------------------------------------------------------------
+<Figure size 1200x800 with 1 Axes>
+
+CELL 4 | OUTPUT 21
+--------------------------------------------------------------------------------
+<Figure size 1900x900 with 6 Axes>
+
+CELL 4 | OUTPUT 22
+--------------------------------------------------------------------------------
+<Figure size 900x500 with 2 Axes>
+
+CELL 4 | OUTPUT 23
+--------------------------------------------------------------------------------
+
+FINAL NUMERICAL VALIDATION: PASSED
+
+ESTIMATION WARNINGS AND BOUNDARY AUDIT
+
+
+CELL 4 | OUTPUT 24
+--------------------------------------------------------------------------------
+   Family Weights                 Model  Spatial_Parameter  \
+1     SEM   Queen      S0_Socioeconomic           0.973355   
+2     SAR   Queen      S1_Environmental           0.968246   
+3     SEM   Queen      S1_Environmental           0.975643   
+5     SEM   Queen           S2_Combined           0.974320   
+7     SEM   Queen    SA_PM_Without_RSEI           0.975286   
+9     SEM   Queen    SB_RSEI_Without_PM           0.974466   
+11    SEM   Queen  SC_Neither_Pollutant           0.975505   
+13    SEM    Rook      S0_Socioeconomic           0.974731   
+14    SAR    Rook      S1_Environmental           0.969537   
+15    SEM    Rook      S1_Environmental           0.975789   
+17    SEM    Rook           S2_Combined           0.974654   
+19    SEM    Rook    SA_PM_Without_RSEI           0.975385   
+21    SEM    Rook    SB_RSEI_Without_PM           0.974813   
+23    SEM    Rook  SC_Neither_Pollutant           0.975608   
+25    SEM   KNN_6      S0_Socioeconomic           0.966797   
+26    SAR   KNN_6      S1_Environmental           0.960760   
+27    SEM   KNN_6      S1_Environmental           0.966692   
+29    SEM   KNN_6           S2_Combined           0.964160   
+31    SEM   KNN_6    SA_PM_Without_RSEI           0.966859   
+33    SEM   KNN_6    SB_RSEI_Without_PM           0.964366   
+35    SEM   KNN_6  SC_Neither_Pollutant           0.967628   
+
+    Near_Unit_Boundary  Warning_Count  \
+1                 True              1   
+2                 True              0   
+3                 True              1   
+5                 True              1   
+7                 True              1   
+9                 True              1   
+11                True              1   
+13                True              1   
+14                True              0   
+15                True              1   
+17                True              1   
+19                True              1   
+21                True              1   
+23                True              1   
+25                True              1   
+26                True              0   
+27                True              1   
+29                True              1   
+31                True              1   
+33                True              1   
+35                True              1   
+
+                                             Warnings  Elapsed_Seconds  
+1   Method 'bounded' does not support relative tol...         0.084344  
+2                                                             0.088189  
+3   Method 'bounded' does not support relative tol...         0.084501  
+5   Method 'bounded' does not support relative tol...         0.084174  
+7   Method 'bounded' does not support relative tol...         0.086987  
+9   Method 'bounded' does not support relative tol...         0.084455  
+11  Method 'bounded' does not support relative tol...         0.083447  
+13  Method 'bounded' does not support relative tol...         0.082717  
+14                                                            0.084681  
+15  Method 'bounded' does not support relative tol...         0.082829  
+17  Method 'bounded' does not support relative tol...         0.082476  
+19  Method 'bounded' does not support relative tol...         0.082453  
+21  Method 'bounded' does not support relative tol...         0.082790  
+23  Method 'bounded' does not support relative tol...         0.083844  
+25  Method 'bounded' does not support relative tol...         0.086959  
+26                                                            0.090722  
+27  Method 'bounded' does not support relative tol...         0.087343  
+29  Method 'bounded' does not support relative tol...         0.085811  
+31  Method 'bounded' does not support relative tol...         0.086495  
+33  Method 'bounded' does not support relative tol...         0.085943  
+35  Method 'bounded' does not support relative tol...         0.086082  
+
+CELL 4 | OUTPUT 25
+--------------------------------------------------------------------------------
+
+================================================================================
+STEP 26 COMPLETE
+SPATIAL ECONOMETRIC ESTIMATION COMPLETE
+================================================================================
+Matched observations: 318
+District 8 observations: 32
+OLS benchmarks: 6
+SAR models: 18
+SEM models: 18
+Total econometric models: 42
+Spatial impact estimates: 276
+Fitted tract observations: 13356
+Innovation Moran tests: 54
+CSV exports: 15
+Visualizations: 5
+Model summaries: 36
+Master dataset modified: No
+Numerical validation: PASSED
+Archive integrity: PASSED
+SHA256 verification: PASSED
+Archived files: 82
+Archive size MB: 6.88
+Elapsed seconds: 7.18
+Archive location: /Users/e-money/Documents/MSBA 503 PROJ/MSBA503_Spatial_Econometrics_Final_Handoff.zip
+
+FINAL PRIMARY MODEL COMPARISON
+
+
+CELL 4 | OUTPUT 26
+--------------------------------------------------------------------------------
+  Family Weights        Model  Observations  Predictors  Spatial_Parameter  \
+0    OLS    None  S2_Combined           318          10                NaN   
+1    SAR   Queen  S2_Combined           318          10             0.9301   
+2    SEM   Queen  S2_Combined           318          10             0.9743   
+
+   Log_Likelihood  Parameter_Count        AIC        BIC  Fitted_R2  \
+0      -1196.2688               12  2416.5377  2461.6823     0.6055   
+1       -866.5081               13  1759.0163  1807.9229     0.8001   
+2       -879.9261               13  1785.8523  1834.7589     0.0103   
+
+   Fitted_RMSE  Fitted_MAE  Fitted_Bias  Structural_RMSE  Moran_I  \
+0      10.4115      8.0822      -0.0000          10.4115   0.6266   
+1       7.4115      5.9639      -0.5617           3.2287  -0.0297   
+2      16.4907     13.6641      -2.0188          16.4907  -0.0179   
+
+   Descriptive_Permutation_P  Delta_AIC  Absolute_Moran_Reduction_Pct  
+0                     0.0001   657.5214                        0.0000  
+1                     0.4190     0.0000                       95.2535  
+2                     0.6575    26.8360                       97.1505  
+
+CELL 4 | OUTPUT 27
+--------------------------------------------------------------------------------
+
+FINAL POLLUTANT COEFFICIENTS
+
+
+CELL 4 | OUTPUT 28
+--------------------------------------------------------------------------------
+    Family Weights        Model Variable  Coefficient        SE   P_Value  \
+14     OLS    None  S2_Combined       pm     6.974078  1.672006  0.000030   
+17     OLS    None  S2_Combined  RSEIhaz    -3.986444  1.740325  0.021985   
+18     OLS    None  S2_Combined      edu    10.483914  1.224808  0.000000   
+20     OLS    None  S2_Combined      pov     3.308779  1.231986  0.007237   
+82     SAR   Queen  S2_Combined       pm     0.113662  0.425240  0.789247   
+85     SAR   Queen  S2_Combined  RSEIhaz    -0.112461  0.418136  0.787962   
+86     SAR   Queen  S2_Combined      edu     1.171245  0.349600  0.000807   
+88     SAR   Queen  S2_Combined      pov     0.703336  0.345091  0.041538   
+91     SAR   Queen  S2_Combined      rho     0.930088  0.015392  0.000000   
+94     SEM   Queen  S2_Combined       pm     0.222088  0.943669  0.813941   
+97     SEM   Queen  S2_Combined  RSEIhaz     0.672385  1.136698  0.554169   
+98     SEM   Queen  S2_Combined      edu     0.562723  0.427577  0.188149   
+100    SEM   Queen  S2_Combined      pov     0.628329  0.339791  0.064434   
+103    SEM   Queen  S2_Combined   lambda     0.974320  0.009060  0.000000   
+
+     CI_Lower   CI_Upper       Inference  
+14   3.697007  10.251150             HC3  
+17  -7.397418  -0.575470             HC3  
+18   8.083334  12.884494             HC3  
+20   0.894131   5.723427             HC3  
+82  -0.719810   0.947133  ML model-based  
+85  -0.932008   0.707086  ML model-based  
+86   0.486030   1.856460  ML model-based  
+88   0.026957   1.379715  ML model-based  
+91   0.899919   0.960257  ML model-based  
+94  -1.627503   2.071678  ML model-based  
+97  -1.555542   2.900313  ML model-based  
+98  -0.275328   1.400774  ML model-based  
+100 -0.037662   1.294319  ML model-based  
+103  0.956562   0.992078  ML model-based  
+
+CELL 4 | OUTPUT 29
+--------------------------------------------------------------------------------
+
+FINAL PRIMARY SAR IMPACTS
+
+
+CELL 4 | OUTPUT 30
+--------------------------------------------------------------------------------
+   Weights        Model              Geography Variable  Coefficient     Rho  \
+22   Queen  S2_Combined               Citywide       pm       0.1137  0.9301   
+23   Queen  S2_Combined  District 8 recipients       pm       0.1137  0.9301   
+28   Queen  S2_Combined               Citywide  RSEIhaz      -0.1125  0.9301   
+29   Queen  S2_Combined  District 8 recipients  RSEIhaz      -0.1125  0.9301   
+30   Queen  S2_Combined               Citywide      edu       1.1712  0.9301   
+31   Queen  S2_Combined  District 8 recipients      edu       1.1712  0.9301   
+34   Queen  S2_Combined               Citywide      pov       0.7033  0.9301   
+35   Queen  S2_Combined  District 8 recipients      pov       0.7033  0.9301   
+
+    Direct_Impact  Indirect_Impact  Total_Impact  
+22         0.1755           1.4503        1.6258  
+23         0.1974           1.4284        1.6258  
+28        -0.1736          -1.4350       -1.6086  
+29        -0.1953          -1.4133       -1.6086  
+30         1.8081          14.9451       16.7532  
+31         2.0340          14.7191       16.7532  
+34         1.0858           8.9746       10.0603  
+35         1.2214           8.8389       10.0603  
+
+CELL 4 | OUTPUT 31
+--------------------------------------------------------------------------------
+
+NEXT: INTEGRATED POLICY SYNTHESIS

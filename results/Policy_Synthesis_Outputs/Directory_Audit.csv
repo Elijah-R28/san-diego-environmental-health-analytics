@@ -1,0 +1,11 @@
+Directory,Total_Files,CSV,JSON,PNG,GeoJSON,Size_MB
+Cleaned_Data,14,12,0,0,2,8.79
+EDA_Outputs,72,46,1,25,0,10.48
+EDA_Outputs copy,72,46,1,25,0,10.48
+Modeling_Handoff,11,8,1,1,0,0.18
+Modeling_Handoff copy,11,8,1,1,0,0.18
+Policy_Synthesis_Outputs,0,0,0,0,0,0.0
+Random_Forest_Outputs,98,66,4,26,0,39.43
+Spatial_Econometrics_Outputs,82,32,3,9,2,14.1
+Spatial_Framework,12,8,1,2,1,3.75
+calenviroscreen50results_F_070126.shp,5,0,0,0,0,64.56
